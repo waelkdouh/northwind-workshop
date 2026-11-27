@@ -1,0 +1,450 @@
+== ASM-01
+  files: ['README.md', 'backlog-dotnet.md', 'product-requirements.md', 'releases/dotnet-r2.md', 'traceability.md']
+  text : BR-04 "always up to date" means the current Order Desk status; Picking and Shipped may lag up to one nightly sync (02:00). Acceptance criteria state that freshness. Confirmed and Delivered are staff actions.
+  files: ['business-requirements.md']
+  text : The status shown is the current status held in Order Desk; Confirmed and Delivered are set by Order Desk staff; Picking and Shipped arrive through the nightly StockPilot exchange (02:00), so they can be up to one night late.
+== ASM-02
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `mve-dotnet.md`, `product-requirements.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'mve-azure.md', 'product-requirements.md']
+  text : Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; shared needs are split per ES-30.
+  files: ['business-requirements.md']
+  text : Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs split per ES-30 (see the ownership table in section 5.3).
+  files: ['mve-dotnet.md']
+  text : Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs split per ES-30.
+== ASM-04
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'business-requirements.md', 'product-requirements.md']
+  text : Staff Entra sign-in is a `track-dotnet` story; the Azure-side prerequisites are `track-azure` stories.
+== ASM-05
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r2.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r2.md']
+  text : `track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.
+  files: ['business-requirements.md']
+  text : `track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code. SMTP is the Simple Mail Transfer Protocol used for e-mail.
+  files: ['mve-azure.md']
+  text : `track-azure` owns invoice and Simple Mail Transfer Protocol (SMTP) connectivity and storage; `track-dotnet` owns code.
+== ASM-06
+  files: ['README.md', 'mve-azure.md', 'product-requirements.md', 'traceability.md']
+  text : NFR-01, NFR-03, NFR-05 and NFR-06 also apply to the portal; cost for both is tracked under `track-azure`.
+  files: ['business-requirements.md']
+  text : NFR-01, NFR-03, NFR-05, NFR-06 also apply to the portal; cost for both is tracked under `track-azure`.
+== ASM-07
+  files: ['README.md']
+  text : `backlog-azure.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r1.md`, `traceability.md`
+  files: ['backlog-azure.md', 'mve-azure.md', 'product-requirements.md', 'releases/azure-r1.md', 'traceability.md']
+  text : The availability, recovery, private-endpoint and observability set is affordable within C-04 (unvalidated; MVE-AZ-01).
+  files: ['business-requirements.md']
+  text : The availability/recovery/private-endpoint/observability set is affordable within C-04 (unvalidated).
+== ASM-08
+  files: ['README.md']
+  text : `backlog-azure.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r2.md`, `traceability.md`
+  files: ['backlog-azure.md', 'mve-azure.md', 'product-requirements.md', 'releases/azure-r2.md', 'traceability.md']
+  text : Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.
+  files: ['business-requirements.md']
+  text : Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window.
+== ASM-09
+  files: ['README.md', 'backlog.md', 'product-requirements.md', 'releases/dotnet-r1.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md']
+  text : Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at `dotnet-r2`; general availability at `dotnet-r3`; dates to be confirmed.
+  files: ['business-requirements.md']
+  text : Release split: 3 per track (see the PRD release plan); intake's pilot=`dotnet-r1` replaced by pilot=`dotnet-r2`; GA = `dotnet-r3`; dates to be confirmed.
+  files: ['mve-dotnet.md']
+  text : Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at `dotnet-r2`; general availability (GA) at `dotnet-r3`; dates to be confirmed (TBC).
+== ASM-10
+  files: ['README.md', 'backlog-azure.md', 'backlog-dotnet.md', 'mve-azure.md', 'product-requirements.md', 'releases/azure-r3.md', 'releases/dotnet-r2.md', 'traceability.md']
+  text : Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about 115) plus the 60 internal peak users (CS-03), about 175 at once. A placeholder, not a source figure.
+  files: ['business-requirements.md']
+  text : Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) plus the 60 internal peak users (CS-03) ≈ 175 concurrent. Placeholder only, not a source figure.
+== ASM-11
+  files: ['README.md']
+  text : `backlog-azure.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'business-requirements.md', 'product-requirements.md', 'releases/azure-r3.md', 'traceability.md']
+  text : Only NWWEB01 and NWSQL01 count for SM-07 (baseline 2).
+== ASM-12
+  files: ['README.md', 'mve-azure.md', 'product-requirements.md']
+  text : The "riskiest assumptions" chosen for the MVEs are chosen by the authors; desk and local tests only.
+  files: ['mve-dotnet.md']
+  text : MVE "riskiest assumptions" are chosen by authors; desk/local tests only.
+== ASM-13
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `releases/dotnet-r1.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'releases/dotnet-r1.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Enabler stories trace to CS and ES items; the traceability table shows "no BR/NFR" for them.
+== ASM-14
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r1.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'releases/dotnet-r1.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Git tags `product/<track>-r<n>` are written as "pending approval"; none is created (the folder is not a Git repository).
+  files: ['business-requirements.md']
+  text : Git tags `product/<track>-r<n>` are written as "pending approval"; none created (repo is not a Git repository).
+== ASM-15
+  files: ['README.md', 'backlog-dotnet.md', 'product-requirements.md', 'releases/dotnet-r2.md', 'traceability.md']
+  text : NFR-08 "channel" means the channel of the change source (Portal, staff channel or StockPilot) on every status change, not only at creation.
+  files: ['business-requirements.md']
+  text : NFR-08 "channel" means the channel of the change source (Portal, staff channel, or StockPilot) on every status change, not only creation.
+== ASM-17
+  files: ['README.md']
+  text : `backlog-dotnet.md`, `business-requirements.md`, `product-requirements.md`, `traceability.md`
+  files: ['backlog-dotnet.md', 'business-requirements.md', 'product-requirements.md', 'traceability.md']
+  text : Portal statuses for customers use the existing six statuses unchanged.
+== ASM-19
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `mve-dotnet.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r1.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'mve-azure.md', 'mve-dotnet.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'releases/dotnet-r1.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Release dates are indicative.
+  files: ['business-requirements.md']
+  text : Release dates in section 14 are indicative.
+== ASM-20
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : The folder year in `\\NWFS01\invoices\{year}` is the invoice year; the code uses the order year.
+  files: ['business-requirements.md']
+  text : Invoice folder year in `\\NWFS01\invoices\{year}` is the invoice year; the code uses the order year (`OrdersController.cs`, `InvoiceStore.cs`).
+== ASM-202
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog.md`, `mve-azure.md`, `mve-dotnet.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r1.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`
+  files: ['backlog-azure.md', 'backlog.md', 'mve-azure.md', 'releases/azure-r1.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'releases/dotnet-r1.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md']
+  text : An MVE outcome is an input to approving the release that depends on it: MVE-AZ-01 for `azure-r1`, MVE-NET-01 for `dotnet-r2`. An MVE is a gate inside its own track and never a wait on another track.
+  files: ['mve-dotnet.md']
+  text : An MVE outcome is an input to approving the release that depends on it: MVE-AZ-01 for `azure-r1`, MVE-NET-01 for `dotnet-r2`. An MVE is a gate inside its own track and never a wait on another track. In this document MVE-NET-01 rehearses the `dotnet-r1` modernisation: a PASS informs the approval of `dotnet-r1` and of the portal work built on it in `dotnet-r2`, and a FAIL means `dotnet-r1` content m
+  files: ['product-requirements.md']
+  text : An MVE outcome is an input to approving the release that depends on it. MVE-AZ-01 informs the approval of `azure-r1`. MVE-NET-01 rehearses the `dotnet-r1` modernisation, so a PASS informs the approval of `dotnet-r1` and of the portal work built on it in `dotnet-r2`; a FAIL means `dotnet-r1` content must be revisited before `dotnet-r2` is approved. Each MVE is a gate inside its own track and never 
+== ASM-21
+  files: ['README.md', 'backlog-azure.md', 'mve-azure.md', 'product-requirements.md', 'releases/azure-r2.md']
+  text : The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `docs/architecture/`; compatibility is not proven in the sources.
+  files: ['business-requirements.md']
+  text : Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/architecture/`; compatibility is not proven in the sources.
+== ASM-22
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog.md', 'mve-azure.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'traceability.md']
+  text : The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 June 2027 as fallbacks.
+  files: ['business-requirements.md']
+  text : Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as fallbacks.
+== ASM-23
+  files: ['README.md']
+  text : `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/dotnet-r2.md`, `traceability.md`
+  files: ['backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/dotnet-r2.md']
+  text : NFR are Must in the release that first exposes them (the business case gives NFR no priority).
+  files: ['business-requirements.md']
+  text : NFRs are Must in the release that first exposes them (BC gives NFR no priority).
+  files: ['traceability.md']
+  text : NFRs are Must in the release that first exposes them (the business case gives NFRs no priority).
+== ASM-24
+  files: ['README.md', 'product-requirements.md']
+  text : P-01 implies that the remaining 38 % of orders (not phone or e-mail) arrive by the PDF form (the three channels sum to 100 %).
+  files: ['business-requirements.md']
+  text : P-01 implies the remaining 38 % of orders (not phone/e-mail) arrive by the PDF form (three channels sum to 100 %).
+== ASM-305
+  files: ['README.md', 'backlog-azure.md', 'releases/azure-r1.md']
+  text : The service categories in the bill of materials and the starting sizes from today's servers (`NWWEB01`, `NWSQL01`) are a candidate set for pricing, not a platform or size decision. The `tst` environment is sized at the minimum that runs the same services.
+  files: ['mve-azure.md']
+  text : The service categories in the bill of materials (6.2) and the starting sizes from today's servers (`NWWEB01`, `NWSQL01`) are a candidate set for pricing, not a platform or size decision. The `tst` environment is sized at the minimum that runs the same services.
+== ASM-307
+  files: ['README.md', 'backlog-azure.md', 'releases/azure-r1.md']
+  text : `az bicep build` only compiles. Fetching published modules (for example AVM) from a public registry is a read, not a deployment, and is acceptable under ES-27. If the owner disagrees, plain resource declarations are used.
+  files: ['mve-azure.md']
+  text : `az bicep build` only compiles. Fetching published modules (for example AVM) from a public registry is a read, not a deployment, and is acceptable under ES-27. If the runner disagrees, plain resource declarations are used.
+== ASM-504
+  files: ['README.md', 'backlog-azure.md']
+  text : This workshop deploys nothing, so a story whose full proof would need a running Azure resource is accepted at design level: the artefact (Bicep code, runbook, test script, decision record) is reviewed and validated locally, and the criterion names its test double or stand-in value. Running it in a real `tst` environment is a later, human-gated step.
+  files: ['releases/azure-r1.md', 'releases/azure-r2.md', 'releases/azure-r3.md']
+  text : This workshop deploys nothing, so a story whose full proof would need a running Azure resource is accepted at design level: the artefact is reviewed and validated locally, and the criterion names its test double or stand-in value.
+== ASM-513
+  files: ['README.md', 'backlog-azure.md']
+  text : Resource abbreviations other than `app` (given in ES-23) follow the abbreviation list published by Microsoft, and platform naming limits apply (for example, a storage account name has only lowercase letters and digits and 3 to 24 characters). Platform knowledge, not in the sources.
+  files: ['releases/azure-r1.md']
+  text : Resource abbreviations other than `app` (given in ES-23) follow the abbreviation list published by Microsoft, and platform naming limits apply. Platform knowledge, not in the sources.
+== OPN-01
+  files: ['README.md']
+  text : `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/dotnet-r2.md`, `traceability.md`
+  files: ['backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/dotnet-r2.md', 'traceability.md']
+  text : Is a nightly delay for Picking and Shipped acceptable for BR-04 and SM-02? What sets Delivered (staff today)?
+  files: ['business-requirements.md']
+  text : Is a nightly delay acceptable for BR-04 and SM-02, and what sets Delivered?
+  files: ['releases/dotnet-r2.md']
+  text : Is a nightly delay for Picking and Shipped acceptable for BR-04 and SM-02, and what sets Delivered?
+== OPN-02
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r3.md`, `releases/dotnet-r1.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r3.md', 'releases/dotnet-r1.md', 'traceability.md']
+  text : Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 build unmodified?
+  files: ['backlog-azure.md', 'backlog-dotnet.md']
+  text : `track-azure` and `track-dotnet`
+  files: ['backlog.md', 'releases/dotnet-r1.md']
+  text : Who owns CS-13 to CS-17 and the Entra staff sign-in changes, and must `azure-r1` run the existing .NET Framework 4.8 build unmodified
+  files: ['business-requirements.md']
+  text : Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .NET Framework 4.8 build unmodified (Windows auth cannot reach on-premises Active Directory (AD) from platform as a service (PaaS) without further setup)?
+  files: ['mve-azure.md']
+  text : Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .NET Framework 4.8 build unmodified (Windows auth cannot reach on-premises Active Directory (AD) from PaaS without further setup)?
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-02, owner Ahmed Benali):** who owns CS-13 to CS-17 and Entra staff sign-in changes, and must `azure-r1` run the existing .NET Framework 4.8 build unmodified (Windows authentication cannot reach on-premises Active Directory from platform services without further setup)?
+  files: ['releases/azure-r1.md']
+  text : **OPEN (OPN-02, owner Ahmed Benali):** who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 build unmodified? (US-AZ-010 takes the runtime as a parameter.)
+  files: ['releases/azure-r3.md']
+  text : **OPEN (OPN-02, owner Ahmed Benali):** who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 build unmodified?
+== OPN-03
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r3.md`, `releases/dotnet-r2.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r3.md']
+  text : May the portal pilot depend on the Azure test environment? What is the Azure cutover date inside Q2 2027?
+  files: ['backlog-azure.md', 'backlog-dotnet.md']
+  text : `track-dotnet` to `track-azure`
+  files: ['backlog.md', 'releases/dotnet-r2.md']
+  text : May the portal pilot depend on the Azure test environment, and what is the Azure cutover date inside Q2 2027
+  files: ['business-requirements.md', 'releases/dotnet-r2.md']
+  text : May the portal pilot depend on the Azure test environment? What is the Azure cutover date inside Q2 2027? (cross-track `track-dotnet` → `track-azure`)
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-03, owner Marc Dubois, Ahmed Benali):** may the portal pilot depend on the Azure test environment, and what is the Azure cutover date inside Q2 2027?
+  files: ['releases/azure-r1.md', 'releases/azure-r3.md']
+  text : **OPEN (OPN-03, owner Marc Dubois, Ahmed Benali):** may the portal pilot depend on the Azure test environment? What is the Azure cutover date inside Q2 2027?
+== OPN-04
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'mve-azure.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azure?
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md']
+  text : `track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure` (`dotnet-r3`)
+  files: ['business-requirements.md']
+  text : Are invoice PDFs moved to Azure or read over VPN (virtual private network)? Is the SMTP relay `smtp.northwind.local` reachable from Azure?
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-04, owner Ahmed Benali, Julien Moreau):** are invoice PDFs moved to Azure or read over VPN, and is the SMTP relay `smtp.northwind.local` reachable from Azure?
+  files: ['releases/azure-r1.md']
+  text : Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azure? (Cited as a reason for an unplanned item.)
+  files: ['releases/azure-r2.md']
+  text : **OPEN (OPN-04, owner Ahmed Benali, Julien Moreau):** are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azure? (US-AZ-040 keeps `invoiceSource` as a parameter.)
+  files: ['releases/azure-r3.md']
+  text : **OPEN (OPN-04, owner Ahmed Benali, Julien Moreau):** are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azure?
+  files: ['releases/dotnet-r3.md']
+  text : Are invoice PDFs moved to Azure or read over VPN, and is the SMTP relay `smtp.northwind.local` reachable from Azure?
+== OPN-05
+  files: ['README.md']
+  text : `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-dotnet.md`, `product-requirements.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : What are "portal launch" and general availability (dates)? Are SM-01 to SM-04 measured from the pilot or from general availability?
+  files: ['business-requirements.md', 'mve-dotnet.md']
+  text : What are "portal launch" and general availability (dates)? Are SM-01..SM-04 measured from pilot or GA?
+  files: ['releases/dotnet-r3.md']
+  text : What are "portal launch" and general availability (dates), and are SM-01 to SM-04 measured from the pilot or from general availability?
+== OPN-06
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-dotnet.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the first release; OQ-03 customer administrators for all customers: answered before `dotnet-r2` or `dotnet-r3` approval, or kept open?
+  files: ['backlog-azure.md', 'backlog-dotnet.md']
+  text : `track-azure` and `track-dotnet`
+  files: ['backlog.md']
+  text : Identity provider (OQ-01), Dutch (OQ-02) and customer administrators (OQ-03)
+  files: ['business-requirements.md', 'mve-dotnet.md']
+  text : OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; OQ-03 customer admins for all customers: answered before `dotnet-r2`/`dotnet-r3` approval or kept OPEN?
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-06, owner Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03)):** identity provider (OQ-01), Dutch (OQ-02) and customer administrators (OQ-03): answered before `dotnet-r2` or `dotnet-r3` approval, or kept open?
+  files: ['releases/azure-r1.md']
+  text : OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the first release; OQ-03 customer administrators for all customers: answered before `dotnet-r2` or `dotnet-r3` approval, or kept open? (Cited as a reason for an unplanned item.)
+  files: ['releases/azure-r2.md']
+  text : **OPEN (OPN-06, owner Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03)):** identity provider, Dutch and customer administrators; answered before `dotnet-r2` or `dotnet-r3` approval, or kept open?
+  files: ['releases/dotnet-r2.md']
+  text : OQ-01 is decided before the customer sign-in is built for real; OQ-02 and OQ-03 are answered or kept open.
+  files: ['releases/dotnet-r3.md']
+  text : OQ-03: do customer administrators (BR-08) exist for every customer or only for large ones?
+== OPN-07
+  files: ['README.md']
+  text : `backlog-azure.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'business-requirements.md', 'product-requirements.md', 'releases/azure-r3.md', 'traceability.md']
+  text : SM-07 baseline: do `NWFS01` and the SFTP host count as servers past end of support?
+== OPN-08
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r3.md`, `releases/dotnet-r2.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r3.md', 'releases/dotnet-r2.md', 'traceability.md']
+  text : Real peak concurrency and request profile for the portal (NFR-01 and NFR-02 tests).
+  files: ['backlog.md']
+  text : Both track files cite OPN-08 and hold its text; no pairing key.
+  files: ['business-requirements.md', 'mve-azure.md']
+  text : Real peak concurrency and request profile for the portal (NFR-01, NFR-02 tests).
+== OPN-10
+  files: ['README.md', 'backlog-dotnet.md', 'product-requirements.md', 'traceability.md']
+  text : Where does the user-to-company mapping live without a second order database (C-05): Order Desk database tables or the identity provider?
+  files: ['business-requirements.md']
+  text : Where does the user→company mapping live without a "second order database" (C-05)? Order Desk database (DB) tables vs the identity provider.
+  files: ['mve-dotnet.md']
+  text : Where does the user→company mapping live without a "second order database" (C-05)? Order Desk DB tables vs the identity provider.
+== OPN-11
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'business-requirements.md', 'product-requirements.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Should the Shipped e-mail (BR-09) use the existing relay or a new service?
+  files: ['backlog-dotnet.md']
+  text : `track-dotnet` from `track-azure`
+  files: ['backlog.md']
+  text : Shipped e-mail: existing relay or a new service
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-11, owner Ahmed Benali):** should the Shipped e-mail (BR-09) use the existing relay or a new service?
+  files: ['releases/azure-r1.md', 'releases/azure-r2.md', 'releases/azure-r3.md']
+  text : Should the Shipped e-mail (BR-09) use the existing relay or a new service? (Cited as a reason for an unplanned item.)
+  files: ['releases/dotnet-r3.md']
+  text : The mail settings `SmtpHost`, `SmtpPort`, `OrderConfirmationFrom` and a fake sender (US-NET-068).
+== OPN-12
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r3.md`, `releases/dotnet-r1.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r3.md', 'releases/dotnet-r1.md', 'traceability.md']
+  text : Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenant and app-registration settings for Entra sign-in.
+  files: ['backlog-azure.md', 'backlog-dotnet.md']
+  text : `track-azure` from `track-dotnet`
+  files: ['backlog.md']
+  text : Which build (4.8 or `net10.0`) `azure-r3` cuts over; Entra tenant and app-registration settings
+  files: ['business-requirements.md', 'mve-azure.md']
+  text : Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` cut over? Tenant/app-registration settings for Entra sign-in.
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-12, owner Ahmed Benali):** which build (4.8 or `net10.0`) does `azure-r3` cut over, and what are the tenant and app-registration settings for Entra sign-in?
+  files: ['releases/azure-r1.md']
+  text : **OPEN (OPN-12, owner Ahmed Benali):** cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenant and app-registration settings for Entra sign-in. (US-AZ-016 and US-AZ-017 use stand-in values.)
+  files: ['releases/azure-r3.md']
+  text : **OPEN (OPN-12, owner Ahmed Benali):** cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenant and app-registration settings for Entra sign-in. (US-AZ-049 fails the build if the runtime is left empty.)
+  files: ['releases/dotnet-r1.md']
+  text : Entra tenant and app-registration settings for staff sign-in, and which build (4.8 or `net10.0`) `azure-r3` cuts over.
+== OPN-14
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r1.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/azure-r3.md', 'releases/dotnet-r1.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is not broken).
+  files: ['backlog-azure.md', 'backlog-dotnet.md']
+  text : `track-azure` and `track-dotnet`
+  files: ['backlog.md']
+  text : Who fixes the audit gaps in the export and import procedures
+  files: ['business-requirements.md']
+  text : Who fixes the audit gaps in the StockPilot export and import scripts (`database/003-stockpilot-exchange.sql`)? They are Order Desk SQL, not StockPilot (C-03 not violated).
+  files: ['mve-azure.md']
+  text : Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Desk SQL, not StockPilot (C-03 not violated).
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-14, owner Ahmed Benali):** who fixes the audit gaps in the export and import procedures of `database/003-stockpilot-exchange.sql`?
+  files: ['releases/azure-r2.md']
+  text : **OPEN (OPN-14, owner Ahmed Benali):** who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is not broken).
+  files: ['releases/dotnet-r2.md']
+  text : Who fixes the audit gaps in the export and import procedures (Order Desk SQL, not StockPilot)?
+== OPN-15
+  files: ['README.md']
+  text : `backlog-azure.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r1.md`, `traceability.md`
+  files: ['backlog-azure.md', 'product-requirements.md', 'releases/azure-r1.md', 'traceability.md']
+  text : Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving against C-04.
+  files: ['business-requirements.md', 'mve-azure.md']
+  text : Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving against C-04.
+== OPN-16
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'business-requirements.md', 'product-requirements.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends them, and does BR-09 reuse it?
+  files: ['backlog-dotnet.md']
+  text : `track-dotnet` from `track-azure`
+  files: ['backlog.md']
+  text : Which system sends order confirmations, and does BR-09 reuse it
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-16, owner Ahmed Benali):** which system sends the order confirmations that CS-12 describes (no code in `src/` sends mail), and does BR-09 reuse it?
+  files: ['releases/azure-r1.md', 'releases/azure-r2.md', 'releases/azure-r3.md']
+  text : CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends them, and does BR-09 reuse it? (Cited as a reason for an unplanned item.)
+  files: ['releases/dotnet-r3.md']
+  text : Which system sends the order confirmations that CS-12 describes (no code in `src/` sends mail), and does BR-09 reuse it?
+== OPN-17
+  files: ['README.md', 'backlog-dotnet.md', 'product-requirements.md', 'traceability.md']
+  text : What is the largest 24-month order list of one customer (rows per customer), so paging and the NFR-02 test can be sized?
+  files: ['business-requirements.md']
+  text : What is the largest 24-month order list of one customer (rows per customer) so that paging and the NFR-02 test are sized?
+== OPN-18
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `mve-azure.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r2.md']
+  text : Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL01` today), and the owner of the exact file contract.
+  files: ['backlog-azure.md']
+  text : `track-azure` (Azure only, listed for information)
+  files: ['backlog.md']
+  text : Hosting of the Antwerp-side SFTP and sync, and the owner of the file contract
+  files: ['business-requirements.md', 'mve-azure.md']
+  text : Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Windows task on NWSQL01) and the exact file contract owner.
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-18, owner Ahmed Benali, with Pieter Janssens as warehouse contact):** hosting of the Antwerp-side SFTP and sync after the SQL host disappears, and the owner of the exact file contract.
+  files: ['releases/azure-r2.md']
+  text : **OPEN (OPN-18, owner Ahmed Benali, with Pieter Janssens as warehouse contact):** hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL01` today), and the owner of the exact file contract. (US-AZ-038 uses a stand-in SFTP stub.)
+== OPN-19
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `business-requirements.md`, `product-requirements.md`, `releases/azure-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'business-requirements.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : The invoice-year rule (see ASM-20), and whether the finance system can write to Azure storage.
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'releases/dotnet-r3.md']
+  text : `track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3`)
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-19, owner Julien Moreau):** the invoice-year rule, and whether the finance system can write to Azure storage.
+  files: ['releases/azure-r2.md']
+  text : **OPEN (OPN-19, owner Julien Moreau):** the invoice-year rule (see ASM-20), and whether the finance system can write to Azure storage. (US-AZ-042 has a fallback.)
+== OPN-201
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `releases/dotnet-r2.md`, `releases/dotnet-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r3.md', 'releases/dotnet-r2.md', 'releases/dotnet-r3.md', 'traceability.md']
+  text : Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today.
+  files: ['backlog-azure.md', 'backlog-dotnet.md']
+  text : `track-azure` from `track-dotnet`
+  files: ['backlog.md']
+  text : Which release carries the Azure side of customer identity
+  files: ['product-requirements.md', 'releases/azure-r3.md']
+  text : **OPEN (OPN-201, owner Ahmed Benali):** once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today.
+  files: ['releases/azure-r1.md', 'releases/azure-r2.md']
+  text : Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today. (Cited as a reason for an unplanned item.)
+  files: ['releases/dotnet-r2.md']
+  text : Which release carries the Azure side of customer identity (unplanned today)?
+== OPN-301
+  files: ['README.md', 'mve-azure.md']
+  text : By which date must the result be ready so that `azure-r1` can be approved in time? The sources give no approval date.
+  files: ['releases/azure-r1.md']
+  text : By which date must the MVE-AZ-01 result be ready so that `azure-r1` can be approved in time?
+== OPN-303
+  files: ['README.md', 'backlog-azure.md', 'mve-azure.md', 'releases/azure-r2.md', 'traceability.md']
+  text : If the result is mixed or a fail, which may be relaxed or raised: C-04, NFR-01, NFR-06, ES-25 or ES-26 on `tst`? This is not answered in advance.
+  files: ['releases/azure-r1.md']
+  text : If the result is mixed or a fail, which may be relaxed or raised: C-04, NFR-01, NFR-06, ES-25 or ES-26 on `tst`?
+== OPN-305
+  files: ['README.md', 'backlog-azure.md', 'releases/azure-r2.md', 'releases/azure-r3.md']
+  text : What is the usable bandwidth from Lyon to Azure for the cutover? Only the Lyon-to-Antwerp VPN is described.
+  files: ['mve-azure.md']
+  text : What is the usable bandwidth from Lyon to Azure for the cutover (appendix A)? Only the Lyon-to-Antwerp VPN is described.
+== OPN-502
+  files: ['README.md', 'backlog-azure.md']
+  text : What are the values of the tags `owner` and `costCenter`? The sources name the tags but not the values.
+  files: ['releases/azure-r1.md']
+  text : What are the values of the tags `owner` and `costCenter`?
+== OPN-503
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/azure-r2.md`, `releases/azure-r3.md`, `traceability.md`
+  files: ['backlog-azure.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/azure-r2.md', 'traceability.md']
+  text : Is a secondary EU region needed to meet RTO 4 hours, or are in-region redundancy and backup enough?
+  files: ['releases/azure-r3.md']
+  text : Is a secondary EU region needed to meet RTO 4 hours, or are in-region redundancy and backup enough? (Cited as a reason for an unplanned item.)
+== OPN-505
+  files: ['README.md', 'backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/dotnet-r1.md']
+  text : If the target database stays in UTC, who changes the code that uses `DateTime.Now` and `GETDATE()` (a `track-dotnet` change), and in which release? See also OPN-601 (track-dotnet, same question; OPN-701 asks whether to merge them).
+  files: ['backlog-azure.md']
+  text : `track-azure` to `track-dotnet`
+  files: ['backlog.md']
+  text : Cross-referenced on both sides: the text of OPN-505 (US-AZ-031 and the Azure files) and of OPN-601 (US-NET-022 AC4 and the .NET files) each ends with a "See also" that names the other and OPN-701. **OPEN (OPN-701)** asks whether to merge them into one item with one owner.
+  files: ['backlog.md']
+  text : Who changes the code that uses `DateTime.Now` and `GETDATE()` if the target database stays in UTC
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-505, owner Ahmed Benali):** who changes the code that uses `DateTime.Now` and `GETDATE()` if the target database stays in UTC, and in which release? See also OPN-601 (track-dotnet, same question; OPN-701 asks whether to merge them).
+  files: ['releases/azure-r2.md']
+  text : **OPEN (OPN-505, owner Ahmed Benali):** if the target database stays in UTC, who changes the code that uses `DateTime.Now` and `GETDATE()` (a `track-dotnet` change), and in which release? See also OPN-601 (track-dotnet, same question; OPN-701 asks whether to merge them). (US-AZ-031 records the Azure side without waiting.)
+== OPN-506
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `product-requirements.md`, `releases/azure-r1.md`, `releases/dotnet-r1.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r1.md', 'releases/dotnet-r1.md']
+  text : What does the `.NET` build hand to the deploy pipeline (artefact name and format)?
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'releases/dotnet-r1.md']
+  text : `track-azure` and `track-dotnet` (`azure-r1`); `track-azure` from `track-dotnet` (`dotnet-r1`)
+  files: ['product-requirements.md']
+  text : **OPEN (OPN-506, owner Ahmed Benali):** what does the .NET build hand to the deploy pipeline (artefact name and format)?
+  files: ['releases/azure-r1.md']
+  text : **OPEN (OPN-506, owner Ahmed Benali):** what does the `.NET` build hand to the deploy pipeline (artefact name and format)? (US-AZ-024 uses the stand-in `orderdesk-web.zip`.)
+== OPN-701
+  files: ['README.md']
+  text : `backlog-azure.md`, `backlog-dotnet.md`, `backlog.md`, `product-requirements.md`, `releases/azure-r2.md`, `releases/dotnet-r1.md`
+  files: ['backlog-azure.md', 'backlog-dotnet.md', 'backlog.md', 'product-requirements.md', 'releases/azure-r2.md', 'releases/dotnet-r1.md']
+  text : OPN-505 and OPN-601 ask the same question and now cross-refer; should they be merged into one item with one owner?

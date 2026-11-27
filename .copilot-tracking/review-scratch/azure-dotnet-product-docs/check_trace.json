@@ -1,0 +1,2149 @@
+{
+ "rows": {
+  "BR-01": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-025",
+    "US-NET-026",
+    "US-NET-027",
+    "US-NET-028",
+    "US-NET-029",
+    "US-NET-030",
+    "US-NET-031"
+   ],
+   "citing": [
+    "US-NET-025",
+    "US-NET-026",
+    "US-NET-027",
+    "US-NET-028",
+    "US-NET-029",
+    "US-NET-030",
+    "US-NET-031"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "BR-02": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-032",
+    "US-NET-033"
+   ],
+   "citing": [
+    "US-NET-032",
+    "US-NET-033"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "BR-03": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-034",
+    "US-NET-035"
+   ],
+   "citing": [
+    "US-NET-034",
+    "US-NET-035"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "BR-04": {
+   "status": "Partly covered",
+   "listed": [
+    "US-AZ-039",
+    "US-NET-031",
+    "US-NET-036",
+    "US-NET-037",
+    "US-NET-053",
+    "US-NET-074"
+   ],
+   "citing": [
+    "US-AZ-039",
+    "US-NET-031",
+    "US-NET-036",
+    "US-NET-037",
+    "US-NET-053",
+    "US-NET-074"
+   ],
+   "release_cell": "dotnet-r2; azure-r2 (supporting)"
+  },
+  "BR-05": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-030",
+    "US-NET-038",
+    "US-NET-039",
+    "US-NET-040"
+   ],
+   "citing": [
+    "US-NET-030",
+    "US-NET-038",
+    "US-NET-039",
+    "US-NET-040"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "BR-06": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-043",
+    "US-NET-045"
+   ],
+   "citing": [
+    "US-NET-043",
+    "US-NET-045"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "BR-07": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-059",
+    "US-NET-060",
+    "US-NET-061",
+    "US-NET-062"
+   ],
+   "citing": [
+    "US-NET-059",
+    "US-NET-060",
+    "US-NET-061",
+    "US-NET-062"
+   ],
+   "release_cell": "dotnet-r3"
+  },
+  "BR-08": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-063",
+    "US-NET-064",
+    "US-NET-065",
+    "US-NET-066"
+   ],
+   "citing": [
+    "US-NET-063",
+    "US-NET-064",
+    "US-NET-065",
+    "US-NET-066"
+   ],
+   "release_cell": "dotnet-r3"
+  },
+  "BR-09": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-067",
+    "US-NET-068",
+    "US-NET-069"
+   ],
+   "citing": [
+    "US-NET-067",
+    "US-NET-068",
+    "US-NET-069"
+   ],
+   "release_cell": "dotnet-r3"
+  },
+  "BR-10": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-035",
+    "US-NET-044",
+    "US-NET-046",
+    "US-NET-047",
+    "US-NET-049",
+    "US-NET-070"
+   ],
+   "citing": [
+    "US-NET-035",
+    "US-NET-044",
+    "US-NET-046",
+    "US-NET-047",
+    "US-NET-049",
+    "US-NET-070"
+   ],
+   "release_cell": "dotnet-r2; dotnet-r3 (supporting)"
+  },
+  "BR-11": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-051",
+    "US-NET-052",
+    "US-NET-053",
+    "US-NET-073",
+    "US-NET-074"
+   ],
+   "citing": [
+    "US-NET-051",
+    "US-NET-052",
+    "US-NET-053",
+    "US-NET-073",
+    "US-NET-074"
+   ],
+   "release_cell": "dotnet-r2 (French and English)"
+  },
+  "BR-12": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-034",
+    "US-NET-041",
+    "US-NET-042"
+   ],
+   "citing": [
+    "US-NET-034",
+    "US-NET-041",
+    "US-NET-042"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "BR-13": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-026",
+    "US-AZ-027",
+    "US-AZ-028",
+    "US-AZ-029",
+    "US-AZ-030",
+    "US-AZ-031",
+    "US-AZ-032",
+    "US-AZ-033",
+    "US-AZ-034",
+    "US-AZ-035",
+    "US-AZ-036",
+    "US-AZ-037",
+    "US-AZ-038",
+    "US-AZ-039",
+    "US-AZ-043",
+    "US-AZ-047",
+    "US-AZ-048",
+    "US-AZ-050",
+    "US-AZ-061",
+    "US-AZ-062",
+    "US-AZ-063",
+    "US-AZ-064",
+    "US-AZ-065",
+    "US-AZ-066"
+   ],
+   "citing": [
+    "US-AZ-026",
+    "US-AZ-027",
+    "US-AZ-028",
+    "US-AZ-029",
+    "US-AZ-030",
+    "US-AZ-031",
+    "US-AZ-032",
+    "US-AZ-033",
+    "US-AZ-034",
+    "US-AZ-035",
+    "US-AZ-036",
+    "US-AZ-037",
+    "US-AZ-038",
+    "US-AZ-039",
+    "US-AZ-043",
+    "US-AZ-047",
+    "US-AZ-048",
+    "US-AZ-050",
+    "US-AZ-061",
+    "US-AZ-062",
+    "US-AZ-063",
+    "US-AZ-064",
+    "US-AZ-065",
+    "US-AZ-066"
+   ],
+   "release_cell": "azure-r2 (rehearsal, partly); azure-r3"
+  },
+  "C-01": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-001",
+    "US-AZ-008",
+    "US-AZ-009",
+    "US-AZ-029",
+    "US-AZ-032",
+    "US-AZ-033",
+    "US-AZ-040",
+    "US-AZ-043",
+    "US-AZ-048",
+    "US-AZ-062",
+    "US-AZ-064",
+    "US-AZ-066",
+    "US-AZ-067",
+    "US-AZ-070"
+   ],
+   "citing": [
+    "US-AZ-001",
+    "US-AZ-008",
+    "US-AZ-009",
+    "US-AZ-029",
+    "US-AZ-032",
+    "US-AZ-033",
+    "US-AZ-040",
+    "US-AZ-043",
+    "US-AZ-048",
+    "US-AZ-062",
+    "US-AZ-064",
+    "US-AZ-066",
+    "US-AZ-067",
+    "US-AZ-070"
+   ],
+   "release_cell": "azure-r1, azure-r2, azure-r3"
+  },
+  "C-02": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-023",
+    "US-AZ-026",
+    "US-AZ-067",
+    "US-AZ-068"
+   ],
+   "citing": [
+    "US-AZ-023",
+    "US-AZ-026",
+    "US-AZ-067",
+    "US-AZ-068"
+   ],
+   "release_cell": "azure-r1, azure-r2, azure-r3"
+  },
+  "C-03": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-009",
+    "US-AZ-034",
+    "US-AZ-035",
+    "US-AZ-036",
+    "US-AZ-037",
+    "US-AZ-038",
+    "US-AZ-048",
+    "US-AZ-063",
+    "US-NET-037",
+    "US-NET-075",
+    "US-NET-076"
+   ],
+   "citing": [
+    "US-AZ-009",
+    "US-AZ-034",
+    "US-AZ-035",
+    "US-AZ-036",
+    "US-AZ-037",
+    "US-AZ-038",
+    "US-AZ-048",
+    "US-AZ-063",
+    "US-NET-037",
+    "US-NET-075",
+    "US-NET-076"
+   ],
+   "release_cell": "azure-r1, azure-r2, azure-r3; dotnet-r2 (protected)"
+  },
+  "C-04": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-004",
+    "US-AZ-021",
+    "US-AZ-022",
+    "US-AZ-023",
+    "US-AZ-027",
+    "US-AZ-040",
+    "US-AZ-060",
+    "US-AZ-071"
+   ],
+   "citing": [
+    "US-AZ-004",
+    "US-AZ-021",
+    "US-AZ-022",
+    "US-AZ-023",
+    "US-AZ-027",
+    "US-AZ-040",
+    "US-AZ-060",
+    "US-AZ-071"
+   ],
+   "release_cell": "azure-r1, azure-r2, azure-r3"
+  },
+  "C-05": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-017",
+    "US-NET-023",
+    "US-NET-024",
+    "US-NET-027",
+    "US-NET-030",
+    "US-NET-043"
+   ],
+   "citing": [
+    "US-NET-017",
+    "US-NET-023",
+    "US-NET-024",
+    "US-NET-027",
+    "US-NET-030",
+    "US-NET-043"
+   ],
+   "release_cell": "dotnet-r1; dotnet-r2"
+  },
+  "C-06": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-006",
+    "US-AZ-024",
+    "US-AZ-027"
+   ],
+   "citing": [
+    "US-AZ-006",
+    "US-AZ-024",
+    "US-AZ-027"
+   ],
+   "release_cell": "azure-r1; azure-r2"
+  },
+  "NFR-01": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-010",
+    "US-AZ-012",
+    "US-AZ-020",
+    "US-AZ-032",
+    "US-AZ-049",
+    "US-AZ-051",
+    "US-AZ-056",
+    "US-AZ-062",
+    "US-AZ-065"
+   ],
+   "citing": [
+    "US-AZ-010",
+    "US-AZ-012",
+    "US-AZ-020",
+    "US-AZ-032",
+    "US-AZ-049",
+    "US-AZ-051",
+    "US-AZ-056",
+    "US-AZ-062",
+    "US-AZ-065"
+   ],
+   "release_cell": "azure-r1 (design, partly); azure-r2 (cutover runbook and rehearsal); azure-r3"
+  },
+  "NFR-02": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-033",
+    "US-NET-057",
+    "US-NET-058"
+   ],
+   "citing": [
+    "US-NET-033",
+    "US-NET-057",
+    "US-NET-058"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "NFR-03": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-001",
+    "US-AZ-002",
+    "US-AZ-011",
+    "US-AZ-027",
+    "US-AZ-028",
+    "US-AZ-041",
+    "US-AZ-049",
+    "US-AZ-067",
+    "US-AZ-071"
+   ],
+   "citing": [
+    "US-AZ-001",
+    "US-AZ-002",
+    "US-AZ-011",
+    "US-AZ-027",
+    "US-AZ-028",
+    "US-AZ-041",
+    "US-AZ-049",
+    "US-AZ-067",
+    "US-AZ-071"
+   ],
+   "release_cell": "azure-r1, azure-r2, azure-r3"
+  },
+  "NFR-04": {
+   "status": "Partly covered",
+   "listed": [
+    "US-AZ-016",
+    "US-AZ-017",
+    "US-AZ-054",
+    "US-AZ-069",
+    "US-NET-019",
+    "US-NET-020",
+    "US-NET-021",
+    "US-NET-023",
+    "US-NET-025",
+    "US-NET-026",
+    "US-NET-027",
+    "US-NET-072"
+   ],
+   "citing": [
+    "US-AZ-016",
+    "US-AZ-017",
+    "US-AZ-054",
+    "US-AZ-069",
+    "US-NET-019",
+    "US-NET-020",
+    "US-NET-021",
+    "US-NET-023",
+    "US-NET-025",
+    "US-NET-026",
+    "US-NET-027",
+    "US-NET-072"
+   ],
+   "release_cell": "dotnet-r1 (staff); dotnet-r2 (customers); azure-r1 and azure-r3 (Azure prerequisites, partly)"
+  },
+  "NFR-05": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-006",
+    "US-AZ-008",
+    "US-AZ-013",
+    "US-AZ-014",
+    "US-AZ-015",
+    "US-AZ-017",
+    "US-AZ-019",
+    "US-AZ-025",
+    "US-AZ-028",
+    "US-AZ-035",
+    "US-AZ-038",
+    "US-AZ-041",
+    "US-AZ-047",
+    "US-AZ-052",
+    "US-AZ-053",
+    "US-AZ-069",
+    "US-NET-010",
+    "US-NET-011",
+    "US-NET-012"
+   ],
+   "citing": [
+    "US-AZ-006",
+    "US-AZ-008",
+    "US-AZ-013",
+    "US-AZ-014",
+    "US-AZ-015",
+    "US-AZ-017",
+    "US-AZ-019",
+    "US-AZ-025",
+    "US-AZ-028",
+    "US-AZ-035",
+    "US-AZ-038",
+    "US-AZ-041",
+    "US-AZ-047",
+    "US-AZ-052",
+    "US-AZ-053",
+    "US-AZ-069",
+    "US-NET-010",
+    "US-NET-011",
+    "US-NET-012"
+   ],
+   "release_cell": "azure-r1, azure-r2, azure-r3; dotnet-r1"
+  },
+  "NFR-06": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-027",
+    "US-AZ-044",
+    "US-AZ-045",
+    "US-AZ-058",
+    "US-AZ-059",
+    "US-AZ-071"
+   ],
+   "citing": [
+    "US-AZ-027",
+    "US-AZ-044",
+    "US-AZ-045",
+    "US-AZ-058",
+    "US-AZ-059",
+    "US-AZ-071"
+   ],
+   "release_cell": "azure-r2 (design and restore test, partly); azure-r3"
+  },
+  "NFR-07": {
+   "status": "Covered",
+   "listed": [
+    "US-NET-054",
+    "US-NET-055",
+    "US-NET-056"
+   ],
+   "citing": [
+    "US-NET-054",
+    "US-NET-055",
+    "US-NET-056"
+   ],
+   "release_cell": "dotnet-r2"
+  },
+  "NFR-08": {
+   "status": "Partly covered",
+   "listed": [
+    "US-AZ-030",
+    "US-AZ-031",
+    "US-AZ-037",
+    "US-AZ-046",
+    "US-AZ-058",
+    "US-AZ-067",
+    "US-NET-020",
+    "US-NET-044",
+    "US-NET-048",
+    "US-NET-049",
+    "US-NET-050",
+    "US-NET-075",
+    "US-NET-076"
+   ],
+   "citing": [
+    "US-AZ-030",
+    "US-AZ-031",
+    "US-AZ-037",
+    "US-AZ-046",
+    "US-AZ-058",
+    "US-AZ-067",
+    "US-NET-020",
+    "US-NET-044",
+    "US-NET-048",
+    "US-NET-049",
+    "US-NET-050",
+    "US-NET-075",
+    "US-NET-076"
+   ],
+   "release_cell": "azure-r2 and azure-r3 (retention); dotnet-r1 (names on the audit row); dotnet-r2 (audit coverage)"
+  },
+  "SM-01": {
+   "status": "Covered (as a measure)",
+   "listed": [
+    "US-NET-070"
+   ],
+   "citing": [
+    "US-NET-070"
+   ],
+   "release_cell": "dotnet-r3"
+  },
+  "SM-02": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-071"
+   ],
+   "citing": [
+    "US-NET-071"
+   ],
+   "release_cell": "dotnet-r3"
+  },
+  "SM-03": {
+   "status": "Not covered: measure, no story",
+   "listed": [],
+   "citing": [],
+   "release_cell": "none"
+  },
+  "SM-04": {
+   "status": "Partly covered",
+   "listed": [
+    "US-NET-061",
+    "US-NET-071"
+   ],
+   "citing": [
+    "US-NET-061",
+    "US-NET-071"
+   ],
+   "release_cell": "dotnet-r3"
+  },
+  "SM-07": {
+   "status": "Covered",
+   "listed": [
+    "US-AZ-067",
+    "US-AZ-068"
+   ],
+   "citing": [
+    "US-AZ-067",
+    "US-AZ-068"
+   ],
+   "release_cell": "azure-r3"
+  }
+ },
+ "mismatch": [],
+ "ba03_cited_by_stories": {},
+ "stories_absent_from_traceability": [],
+ "phantom_story_ids_in_traceability": [],
+ "section8": [
+  "BR-01",
+  "BR-04",
+  "BR-07",
+  "BR-08",
+  "BR-09",
+  "BR-11",
+  "NFR-02",
+  "NFR-04",
+  "NFR-08",
+  "SM-02",
+  "SM-03",
+  "SM-04"
+ ],
+ "rows_not_covered": [
+  "BR-01",
+  "BR-04",
+  "BR-07",
+  "BR-08",
+  "BR-09",
+  "BR-11",
+  "NFR-02",
+  "NFR-04",
+  "NFR-08",
+  "SM-02",
+  "SM-03",
+  "SM-04"
+ ],
+ "release_coverage": {
+  "NFR-03": [
+   [
+    "azure-r1",
+    "full"
+   ],
+   [
+    "azure-r2",
+    "full"
+   ],
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "NFR-05": [
+   [
+    "azure-r1",
+    "full"
+   ],
+   [
+    "azure-r3",
+    "full"
+   ],
+   [
+    "dotnet-r1",
+    "full"
+   ]
+  ],
+  "NFR-01": [
+   [
+    "azure-r1",
+    "partly"
+   ],
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "NFR-04": [
+   [
+    "azure-r1",
+    "partly"
+   ],
+   [
+    "dotnet-r1",
+    "partly"
+   ],
+   [
+    "dotnet-r2",
+    "partly"
+   ]
+  ],
+  "C-04": [
+   [
+    "azure-r1",
+    "partly"
+   ],
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "C-06": [
+   [
+    "azure-r1",
+    "full"
+   ]
+  ],
+  "BR-13": [
+   [
+    "azure-r2",
+    "partly"
+   ],
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "NFR-06": [
+   [
+    "azure-r2",
+    "partly"
+   ],
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "NFR-08": [
+   [
+    "azure-r2",
+    "partly"
+   ],
+   [
+    "dotnet-r2",
+    "partly"
+   ]
+  ],
+  "C-03": [
+   [
+    "azure-r2",
+    "full"
+   ]
+  ],
+  "SM-07": [
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "C-01": [
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "C-02": [
+   [
+    "azure-r3",
+    "full"
+   ]
+  ],
+  "BR-01": [
+   [
+    "dotnet-r2",
+    "partly"
+   ]
+  ],
+  "BR-02": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "BR-03": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "BR-04": [
+   [
+    "dotnet-r2",
+    "partly"
+   ]
+  ],
+  "BR-05": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "BR-06": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "BR-10": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "BR-11": [
+   [
+    "dotnet-r2",
+    "partly"
+   ]
+  ],
+  "BR-12": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "NFR-02": [
+   [
+    "dotnet-r2",
+    "partly"
+   ]
+  ],
+  "NFR-07": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "C-05": [
+   [
+    "dotnet-r2",
+    "full"
+   ]
+  ],
+  "BR-07": [
+   [
+    "dotnet-r3",
+    "partly"
+   ]
+  ],
+  "BR-08": [
+   [
+    "dotnet-r3",
+    "partly"
+   ]
+  ],
+  "BR-09": [
+   [
+    "dotnet-r3",
+    "partly"
+   ]
+  ],
+  "SM-01": [
+   [
+    "dotnet-r3",
+    "full"
+   ]
+  ],
+  "SM-02": [
+   [
+    "dotnet-r3",
+    "partly"
+   ]
+  ],
+  "SM-04": [
+   [
+    "dotnet-r3",
+    "partly"
+   ]
+  ]
+ },
+ "broken_links": [],
+ "plan_id_hits": [],
+ "ft_us_cited_in_prd": [
+  [
+   113,
+   "FT-NET-30"
+  ],
+  [
+   114,
+   "FT-NET-29"
+  ],
+  [
+   114,
+   "FT-AZ-25"
+  ],
+  [
+   115,
+   "FT-AZ-26"
+  ],
+  [
+   116,
+   "FT-AZ-27"
+  ],
+  [
+   117,
+   "FT-NET-31"
+  ],
+  [
+   118,
+   "FT-AZ-25"
+  ],
+  [
+   118,
+   "FT-AZ-26"
+  ],
+  [
+   118,
+   "FT-AZ-27"
+  ],
+  [
+   118,
+   "FT-NET-29"
+  ],
+  [
+   118,
+   "FT-NET-30"
+  ],
+  [
+   118,
+   "FT-NET-31"
+  ],
+  [
+   156,
+   "FT-AZ-26"
+  ],
+  [
+   160,
+   "FT-NET-31"
+  ],
+  [
+   168,
+   "FT-AZ-25"
+  ],
+  [
+   168,
+   "FT-AZ-27"
+  ],
+  [
+   168,
+   "FT-NET-29"
+  ],
+  [
+   168,
+   "FT-NET-31"
+  ],
+  [
+   177,
+   "FT-AZ-26"
+  ],
+  [
+   182,
+   "FT-AZ-25"
+  ],
+  [
+   184,
+   "FT-AZ-27"
+  ],
+  [
+   199,
+   "FT-NET-29"
+  ],
+  [
+   204,
+   "FT-NET-30"
+  ],
+  [
+   206,
+   "FT-NET-31"
+  ],
+  [
+   261,
+   "FT-NET-31"
+  ],
+  [
+   280,
+   "FT-AZ-25"
+  ],
+  [
+   280,
+   "FT-AZ-26"
+  ],
+  [
+   280,
+   "FT-AZ-27"
+  ],
+  [
+   281,
+   "FT-AZ-25"
+  ],
+  [
+   281,
+   "FT-AZ-26"
+  ],
+  [
+   281,
+   "FT-AZ-27"
+  ],
+  [
+   282,
+   "FT-AZ-25"
+  ],
+  [
+   282,
+   "FT-AZ-26"
+  ],
+  [
+   282,
+   "FT-AZ-27"
+  ],
+  [
+   283,
+   "FT-NET-29"
+  ],
+  [
+   283,
+   "FT-NET-30"
+  ],
+  [
+   283,
+   "FT-NET-31"
+  ],
+  [
+   284,
+   "FT-NET-29"
+  ],
+  [
+   284,
+   "FT-NET-30"
+  ],
+  [
+   284,
+   "FT-NET-31"
+  ],
+  [
+   285,
+   "FT-NET-30"
+  ],
+  [
+   285,
+   "FT-NET-29"
+  ],
+  [
+   285,
+   "FT-NET-31"
+  ],
+  [
+   297,
+   "FT-AZ-25"
+  ],
+  [
+   297,
+   "FT-AZ-26"
+  ],
+  [
+   297,
+   "FT-AZ-27"
+  ],
+  [
+   305,
+   "FT-AZ-25"
+  ],
+  [
+   305,
+   "FT-AZ-26"
+  ],
+  [
+   305,
+   "FT-AZ-27"
+  ],
+  [
+   306,
+   "US-NET-022"
+  ],
+  [
+   312,
+   "FT-AZ-25"
+  ],
+  [
+   312,
+   "FT-AZ-26"
+  ],
+  [
+   312,
+   "FT-AZ-27"
+  ],
+  [
+   313,
+   "US-NET-019"
+  ],
+  [
+   313,
+   "US-NET-021"
+  ],
+  [
+   320,
+   "FT-NET-29"
+  ],
+  [
+   320,
+   "FT-NET-30"
+  ],
+  [
+   320,
+   "FT-NET-31"
+  ],
+  [
+   328,
+   "FT-NET-30"
+  ],
+  [
+   328,
+   "FT-NET-29"
+  ],
+  [
+   328,
+   "FT-NET-31"
+  ],
+  [
+   338,
+   "FT-NET-30"
+  ],
+  [
+   338,
+   "FT-NET-29"
+  ],
+  [
+   338,
+   "FT-NET-31"
+  ],
+  [
+   349,
+   "FT-NET-29"
+  ],
+  [
+   349,
+   "FT-AZ-25"
+  ],
+  [
+   351,
+   "FT-NET-30"
+  ],
+  [
+   354,
+   "FT-AZ-26"
+  ],
+  [
+   356,
+   "FT-NET-30"
+  ],
+  [
+   360,
+   "FT-AZ-27"
+  ],
+  [
+   361,
+   "FT-NET-29"
+  ],
+  [
+   361,
+   "FT-AZ-25"
+  ],
+  [
+   363,
+   "FT-AZ-27"
+  ],
+  [
+   365,
+   "FT-NET-31"
+  ],
+  [
+   433,
+   "US-NET-019"
+  ],
+  [
+   433,
+   "US-NET-021"
+  ],
+  [
+   436,
+   "US-NET-022"
+  ],
+  [
+   453,
+   "US-NET-022"
+  ],
+  [
+   554,
+   "US-NET-022"
+  ],
+  [
+   556,
+   "US-NET-022"
+  ]
+ ],
+ "claim_hits": [
+  [
+   "mve-dotnet.md",
+   15,
+   "is built",
+   "| Experiment status | **Designed — not executed. No result is claimed.** Nothing is built, deployed or tagged (source: ES-27) |"
+  ],
+  [
+   "mve-dotnet.md",
+   47,
+   "is deployed",
+   "| ES-27 | Nothing is deployed from this workshop. | ES-27 |"
+  ],
+  [
+   "mve-dotnet.md",
+   143,
+   "is deployed",
+   "**Environment.** One macOS machine with the .NET software development kit (SDK) 10.0.403, the version that `dotnet --list-sdks` listed on the author's machine on 2026-11-25 (derived). `tools/ready.sh` checks only that so"
+  ],
+  [
+   "mve-dotnet.md",
+   184,
+   "is deployed",
+   "7. **Desk-review the SQL-level scoping (M11).** The scoping tests above run on `InMemoryOrderDesk`, so they cannot show a leak in the SQL itself. Read, as text, every query in `src/Northwind.OrderDesk.Core/Data/SqlOrderD"
+  ],
+  [
+   "mve-dotnet.md",
+   193,
+   "is deployed",
+   "| `SqlOrderDeskStore` on a real database, including date and time handling, because the audit insert uses `GETUTCDATE()` while NFR-01 is stated in CET (derived) | No SQL Server is available and nothing is deployed (ES-27"
+  ],
+  [
+   "mve-dotnet.md",
+   194,
+   "is deployed",
+   "| The SQL-level company filter on a real database (M11 is a text review only; the queries are not run against SQL Server) | No SQL Server is available and nothing is deployed (ES-27). A filter that reads correctly can st"
+  ],
+  [
+   "mve-dotnet.md",
+   231,
+   "is deployed",
+   "| Cloud and licence cost | EUR 0. Nothing is deployed and no paid service is used (source: ES-27). Labour is internal and not priced, because no rate is in `knowledge-docs` (**ASSUMPTION**, ASM-402) | ES-27 |"
+  ],
+  [
+   "traceability.md",
+   4,
+   "has been built",
+   "> Nothing described here has been built, deployed, committed, tagged or published. (source: ES-27, ES-31)"
+  ],
+  [
+   "traceability.md",
+   247,
+   "is tagged",
+   "| R9 | PRD section 9.8; `azure-r3` release file | C-03 | PRD: `azure-r2` only. The `azure-r3` release file says US-AZ-048 and US-AZ-063 are \"covered in azure-r2\". | C-03 is cited in `azure-r1` (US-AZ-009), `azure-r2` (US"
+  ],
+  [
+   "README.md",
+   21,
+   "has been built",
+   "**Status: Draft for review — not approved.** Business case status: Approved for discovery. Not yet approved for build. Nothing described here has been built, deployed or published to any tool. All six releases were appro"
+  ],
+  [
+   "README.md",
+   21,
+   "is tagged",
+   "**Status: Draft for review — not approved.** Business case status: Approved for discovery. Not yet approved for build. Nothing described here has been built, deployed or published to any tool. All six releases were appro"
+  ],
+  [
+   "README.md",
+   81,
+   "was tagged",
+   "**Git tags are created.** On 2026-11-26 the requesting user approved all six releases. A local Git repository was created, the product documents were committed, and each release was tagged `product/<track>-r<n>` on that "
+  ],
+  [
+   "README.md",
+   186,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "product-requirements.md",
+   4,
+   "has been built",
+   "> Nothing described here has been built, deployed, committed or tagged."
+  ],
+  [
+   "product-requirements.md",
+   276,
+   "tag created",
+   "Git tag status for every release: approved on 2026-11-26, tag created locally and not pushed; see the release file. (source: ES-31)"
+  ],
+  [
+   "product-requirements.md",
+   416,
+   "is deployed",
+   "| Nothing is deployed | IaC is validated locally and reviewed, not applied. | Fixed by ES-27. | (source: ES-27) |"
+  ],
+  [
+   "product-requirements.md",
+   421,
+   "is deployed",
+   "One MVE per business area tests the assumption most likely to break it. Both are designed to be run on a desk or on a local machine. Nothing is deployed (ES-27). Both are \"designed, not executed\": no result is claimed. ("
+  ],
+  [
+   "backlog-azure.md",
+   4,
+   "has been built",
+   "> Nothing described here has been built, deployed, committed or tagged. (source: ES-27, ES-31)"
+  ],
+  [
+   "backlog-azure.md",
+   27,
+   "is deployed",
+   "* Nothing is deployed from this workshop (ES-27). A story that creates infrastructure as code (IaC) is accepted when the Bicep code is validated locally with `az bicep build` (and `az bicep build-params` for `.bicepparam"
+  ],
+  [
+   "backlog-azure.md",
+   149,
+   "is built",
+   "* AC3. Given the layout is written, when the module is built with `az bicep build`, then it compiles with zero errors and is reviewed but not applied. (source: ES-22, ES-27)"
+  ],
+  [
+   "backlog-azure.md",
+   211,
+   "is built",
+   "* AC1. Given a shared `tags` parameter object with the four required keys, when any module in the skeleton is built, then it passes `tags` to its resource and the `environment` value equals `tst` or `prd`. (source: ES-24"
+  ],
+  [
+   "backlog-azure.md",
+   257,
+   "is deployed",
+   "As the IT Manager, I want a short, repeatable local check list for the Bicep code (build, parameter build, naming, tags, region, no secret, no Kubernetes), so that code is reviewed before anyone could apply it and nothin"
+  ],
+  [
+   "backlog-azure.md",
+   303,
+   "is built",
+   "* AC1. Given the stand-in range for `tst`, when the module is built, then it has an app-integration subnet and a private-endpoint subnet, and private DNS zones for the database, blob storage and Key Vault services linked"
+  ],
+  [
+   "backlog-azure.md",
+   342,
+   "is built",
+   "* AC2. Given the Lyon connection is removed from the template, when the template is built again, then the Antwerp connection and its routes still compile and do not reference any Lyon resource. (source: C-01, C-03)"
+  ],
+  [
+   "backlog-azure.md",
+   369,
+   "is built",
+   "* AC1. Given the stand-in `prd` range (ASM-509) and the same modules as `tst`, when the template is built, then it has the two subnets, the private DNS zones and the VPN gateway, with names such as `vnet-nw-network-prd-f"
+  ],
+  [
+   "backlog-azure.md",
+   465,
+   "is built",
+   "* AC1. Given the parameter `runtime` with the two allowed values `netfx48` and `net10`, when the template is built once with each value, then both builds finish with zero errors. The plan is named `asp-nw-orderdesk-tst-f"
+  ],
+  [
+   "backlog-azure.md",
+   485,
+   "is built",
+   "* AC1. Given the stand-in host name `orderdesk-tst.example.invalid` (a reserved name that cannot exist), when the template is built, then HTTPS-only is on, the minimum TLS version is a parameter with the value `1.2`, and"
+  ],
+  [
+   "backlog-azure.md",
+   532,
+   "is built",
+   "* AC1. Given the `prd` parameter file with `runtime` set to the value decided by OPN-12 (stand-in: `net10`), when the template is built, then the plan is `asp-nw-orderdesk-prd-frc` and the app `app-nw-orderdesk-prd-frc`,"
+  ],
+  [
+   "backlog-azure.md",
+   533,
+   "is built",
+   "* AC2. Given the `prd` parameter file leaves `runtime` empty, when the template is built, then the build fails, so that production is never built on a silent guess about the .NET build. (source: OPN-12)"
+  ],
+  [
+   "backlog-azure.md",
+   552,
+   "is built",
+   "* AC1. Given the stand-in host name (OPN-501), when the template is built, then HTTPS-only is on, the minimum TLS version is a parameter with the value `1.2` (ASM-501), and a certificate setting is present. (source: ASM-"
+  ],
+  [
+   "backlog-azure.md",
+   656,
+   "is built",
+   "* AC1. Given the parameter `sqlTarget` with the values `sqlDatabase` and `sqlManagedInstance`, when the template is built with each value, then both builds finish with zero errors and the database is named `NorthwindOrde"
+  ],
+  [
+   "backlog-azure.md",
+   658,
+   "is built",
+   "* AC3. Given diagnostics, when the template is read, then the database sends diagnostics to the `tst` Log Analytics workspace through a workspace parameter (stand-in value until US-AZ-018 is built). (source: ES-26)"
+  ],
+  [
+   "backlog-azure.md",
+   1002,
+   "is built",
+   "* AC1. Given the template, when it is built, then there is a container `invoices` whose blobs are named `{year}/{invoiceNumber}.pdf` as on the share today, in France Central, with the four ES-24 tags and a name that foll"
+  ],
+  [
+   "backlog-azure.md",
+   1080,
+   "is built",
+   "* AC1. Given the template, when it is built, then it creates `kv-nw-orderdesk-tst-frc` in France Central with role-based access, public network access off, a private endpoint in the private-endpoint subnet, soft delete o"
+  ],
+  [
+   "backlog-azure.md",
+   1099,
+   "is built",
+   "* AC1. Given the template, when it is built, then the web app has a managed identity and the only role assigned on the vault is the secret-reader role. (source: ES-25, ES-27)"
+  ],
+  [
+   "backlog-azure.md",
+   1169,
+   "is built",
+   "* AC1. Given the parameters `entraTenantId`, `entraClientId` and `enablePlatformAuth` (stand-in values: all-zero IDs and `false`), when the template is built, then it builds and writes the IDs as app settings. (source: N"
+  ],
+  [
+   "backlog-azure.md",
+   1198,
+   "is built",
+   "* AC1. Given the `prd` parameter file, when the template is built, then `kv-nw-orderdesk-prd-frc` exists with a private endpoint, public access off, role-based access and purge protection on, and the web app identity hol"
+  ],
+  [
+   "backlog-azure.md",
+   1269,
+   "is built",
+   "* AC1. Given a provider-neutral set of settings (issuer address, client ID, redirect hosts, and the tenant or user-flow name, with stand-in values), when the template is built, then it builds for any provider, and no pro"
+  ],
+  [
+   "backlog-azure.md",
+   1312,
+   "is built",
+   "* AC1. Given the template, when it is built, then exactly one workspace `log-nw-orderdesk-tst-frc` exists for `tst`, in France Central, with the four ES-24 tags and the retention parameter at 30 days (the stand-in value "
+  ],
+  [
+   "backlog-azure.md",
+   1331,
+   "is built",
+   "* AC1. Given the template, when it is built, then `appi-nw-orderdesk-tst-frc` exists, is linked to the workspace of US-AZ-018, and the web app has its connection setting. (source: ES-26, ES-23)"
+  ],
+  [
+   "backlog-azure.md",
+   1380,
+   "is built",
+   "* AC1. Given the `prd` parameter file, when the template is built, then it creates one workspace `log-nw-orderdesk-prd-frc` and `appi-nw-orderdesk-prd-frc`, linked to each other, and every `prd` resource has a diagnostic"
+  ],
+  [
+   "backlog-azure.md",
+   1527,
+   "is built",
+   "* AC1. Given the `prd` parameter file, when the template is built, then the restore-point interval is at most 60 minutes, the short-term retention is at least 35 days (ASM-514), and the long-term retention follows the an"
+  ],
+  [
+   "backlog-azure.md",
+   1575,
+   "is built",
+   "* AC1. Given the parameter `secondaryRegion` with an EU region (stand-in name in the test file), when the template is built, then it builds and the region is in the allowed list of US-AZ-002. (source: ES-20, NFR-03)"
+  ],
+  [
+   "backlog-azure.md",
+   1619,
+   "is built",
+   "* AC3. Given the log volume is not in any source, when the model is built, then it shows three volumes (low, base, high) as sensitivity and the base case decides the verdict (ASM-301, MVE-AZ-01). (source: ES-26)"
+  ],
+  [
+   "backlog-azure.md",
+   1686,
+   "is built",
+   "* AC1. Given the budget parameter 1500 (euros a month) and the thresholds of ASM-516, when the Bicep is built, then there are three alert thresholds and the recipients are a parameter with a stand-in address. (source: C-"
+  ],
+  [
+   "backlog.md",
+   4,
+   "has been built",
+   "> Nothing described here has been built, deployed, committed, tagged or published to any tool. (source: ES-27, ES-31, ES-39)"
+  ],
+  [
+   "backlog.md",
+   129,
+   "is built",
+   "* Nothing is built, deployed or published from this workshop. IaC is validated locally and reviewed, not applied. (source: ES-27)"
+  ],
+  [
+   "backlog.md",
+   138,
+   "is published",
+   "This section documents how the backlog would be published. **Nothing is published.** Publishing writes to an external tool, so it needs the explicit approval of the product owner and is done in a separate, reviewed pass "
+  ],
+  [
+   "backlog.md",
+   270,
+   "was tagged",
+   "ASM-14 (no repository, tags pending) described the draft state. It was resolved at approval on 2026-11-26: a local repository was created and each release was tagged. Each release file holds the detailed note. (source: E"
+  ],
+  [
+   "backlog.md",
+   341,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "business-requirements.md",
+   39,
+   "has been built",
+   "Status: Draft for review — not approved. Business case status: Approved for discovery. Not yet approved for build. Nothing described here has been built, deployed or tagged."
+  ],
+  [
+   "business-requirements.md",
+   261,
+   "is built",
+   "| X-08 | BR-13 says staff keep working through the move. C-03 says StockPilot does not change. The nightly exchange is built from Order Desk database scripts that use server-local folders and a Windows command. Research "
+  ],
+  [
+   "mve-azure.md",
+   44,
+   "is deployed",
+   "| ES-27 | Nothing is deployed from this workshop. IaC is validated locally (for example `az bicep build`) and reviewed, not applied. | engineering-standards.md section 4 |"
+  ],
+  [
+   "mve-azure.md",
+   88,
+   "is deployed",
+   "* **We will test this by** building a priced bill of materials, mapping the requirements to published service features, estimating the restore time of the order database against the RTO and checking the backup frequency "
+  ],
+  [
+   "mve-azure.md",
+   124,
+   "is built",
+   "| Mini-MVP (minimum viable product, MVP) | Clear | Nothing is built or run. | ES-27 |"
+  ],
+  [
+   "mve-azure.md",
+   136,
+   "is deployed",
+   "**Rule: nothing is deployed and no Azure resource is created (ES-27).** Every step is a desk or local step. (source: ES-27)"
+  ],
+  [
+   "mve-azure.md",
+   276,
+   "is deployed",
+   "| Cost | No Azure spend, because nothing is deployed. Staff time only. Price-list and Learn pages are free to read. | ES-27, ASM-304 |"
+  ],
+  [
+   "mve-azure.md",
+   365,
+   "is deployed",
+   "| 10 | Everyone agrees nothing is deployed and no customer data is used. | No | ES-27, NFR-03 |"
+  ],
+  [
+   "backlog-dotnet.md",
+   4,
+   "has been built",
+   "> Nothing described here has been built, deployed, committed or tagged. (source: ES-27, ES-31)"
+  ],
+  [
+   "backlog-dotnet.md",
+   29,
+   "is built",
+   "* Nothing is built or deployed from this workshop. The stories describe what a developer builds later. **ASSUMPTION (ASM-602):** the stand-ins used in acceptance criteria are in-memory fakes such as `src/Northwind.OrderD"
+  ],
+  [
+   "backlog-dotnet.md",
+   2006,
+   "is built",
+   "* AC3. Given how the code learns of Shipped and where the \"notified\" marker lives are not decided, when the story is built, then both stay behind `IShippedOrderSource` so that either choice can be put in without changing"
+  ],
+  [
+   "backlog-dotnet.md",
+   2026,
+   "is built",
+   "* AC4. Given the relay and the sender are not settled, when the Shipped e-mail is built, then it sends only through the `IMailSender` seam with the settings `SmtpHost`, `SmtpPort` and `OrderConfirmationFrom`, and no rela"
+  ],
+  [
+   "backlog-dotnet.md",
+   2081,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r2.md",
+   4,
+   "has been built",
+   "> The release is approved and tagged `product/dotnet-r2` in the local Git repository (not pushed). Nothing described here has been built or deployed. (source: ES-27, ES-31)"
+  ],
+  [
+   "releases/dotnet-r2.md",
+   31,
+   "Tag created",
+   "| Tag created | yes, `product/dotnet-r2`, local only (not pushed) |"
+  ],
+  [
+   "releases/dotnet-r2.md",
+   156,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r2.md",
+   180,
+   "tag created",
+   "| Git tag created (`product/dotnet-r2`) | yes, local only (not pushed) |"
+  ],
+  [
+   "releases/dotnet-r3.md",
+   4,
+   "has been built",
+   "> The release is approved and tagged `product/dotnet-r3` in the local Git repository (not pushed). Nothing described here has been built or deployed. (source: ES-27, ES-31)"
+  ],
+  [
+   "releases/dotnet-r3.md",
+   31,
+   "Tag created",
+   "| Tag created | yes, `product/dotnet-r3`, local only (not pushed) |"
+  ],
+  [
+   "releases/dotnet-r3.md",
+   125,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r3.md",
+   152,
+   "tag created",
+   "| Git tag created (`product/dotnet-r3`) | yes, local only (not pushed) |"
+  ],
+  [
+   "releases/azure-r1.md",
+   4,
+   "has been built",
+   "> The release is approved and tagged `product/azure-r1` in the local Git repository (not pushed). Nothing described here has been built or deployed. (source: ES-27, ES-31)"
+  ],
+  [
+   "releases/azure-r1.md",
+   28,
+   "Tag created",
+   "| Tag created | yes, `product/azure-r1`, local only (not pushed) |"
+  ],
+  [
+   "releases/azure-r1.md",
+   175,
+   "tag created",
+   "| Git tag created (`product/azure-r1`) | yes, local only (not pushed) |"
+  ],
+  [
+   "releases/azure-r3.md",
+   4,
+   "has been built",
+   "> The release is approved and tagged `product/azure-r3` in the local Git repository (not pushed). Nothing described here has been built or deployed. The open items OPN-02 and OPN-12 must still be answered before this rel"
+  ],
+  [
+   "releases/azure-r3.md",
+   4,
+   "is built",
+   "> The release is approved and tagged `product/azure-r3` in the local Git repository (not pushed). Nothing described here has been built or deployed. The open items OPN-02 and OPN-12 must still be answered before this rel"
+  ],
+  [
+   "releases/azure-r3.md",
+   28,
+   "Tag created",
+   "| Tag created | yes, `product/azure-r3`, local only (not pushed) |"
+  ],
+  [
+   "releases/azure-r3.md",
+   171,
+   "is built",
+   "| Conditions or comments | None given. OPN-02 and OPN-12 must be answered before this release is built, as section 6 says. The open items in section 8 stay open. |"
+  ],
+  [
+   "releases/azure-r3.md",
+   172,
+   "tag created",
+   "| Git tag created (`product/azure-r3`) | yes, local only (not pushed) |"
+  ],
+  [
+   "releases/azure-r2.md",
+   4,
+   "has been built",
+   "> The release is approved and tagged `product/azure-r2` in the local Git repository (not pushed). Nothing described here has been built or deployed. (source: ES-27, ES-31)"
+  ],
+  [
+   "releases/azure-r2.md",
+   28,
+   "Tag created",
+   "| Tag created | yes, `product/azure-r2`, local only (not pushed) |"
+  ],
+  [
+   "releases/azure-r2.md",
+   173,
+   "tag created",
+   "| Git tag created (`product/azure-r2`) | yes, local only (not pushed) |"
+  ],
+  [
+   "releases/dotnet-r1.md",
+   4,
+   "has been built",
+   "> The release is approved and tagged `product/dotnet-r1` in the local Git repository (not pushed). Nothing described here has been built or deployed. (source: ES-27, ES-31)"
+  ],
+  [
+   "releases/dotnet-r1.md",
+   31,
+   "Tag created",
+   "| Tag created | yes, `product/dotnet-r1`, local only (not pushed) |"
+  ],
+  [
+   "releases/dotnet-r1.md",
+   120,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r1.md",
+   145,
+   "tag created",
+   "| Git tag created (`product/dotnet-r1`) | yes, local only (not pushed) |"
+  ]
+ ],
+ "positive_claims": [
+  [
+   "mve-dotnet.md",
+   143,
+   "is deployed",
+   "**Environment.** One macOS machine with the .NET software development kit (SDK) 10.0.403, the version that `dotnet --list-sdks` listed on the author's machine on 2026-11-25 (derived). `tools/ready.sh` checks only that so"
+  ],
+  [
+   "traceability.md",
+   247,
+   "is tagged",
+   "| R9 | PRD section 9.8; `azure-r3` release file | C-03 | PRD: `azure-r2` only. The `azure-r3` release file says US-AZ-048 and US-AZ-063 are \"covered in azure-r2\". | C-03 is cited in `azure-r1` (US-AZ-009), `azure-r2` (US"
+  ],
+  [
+   "README.md",
+   81,
+   "was tagged",
+   "**Git tags are created.** On 2026-11-26 the requesting user approved all six releases. A local Git repository was created, the product documents were committed, and each release was tagged `product/<track>-r<n>` on that "
+  ],
+  [
+   "README.md",
+   186,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "backlog-azure.md",
+   211,
+   "is built",
+   "* AC1. Given a shared `tags` parameter object with the four required keys, when any module in the skeleton is built, then it passes `tags` to its resource and the `environment` value equals `tst` or `prd`. (source: ES-24"
+  ],
+  [
+   "backlog-azure.md",
+   303,
+   "is built",
+   "* AC1. Given the stand-in range for `tst`, when the module is built, then it has an app-integration subnet and a private-endpoint subnet, and private DNS zones for the database, blob storage and Key Vault services linked"
+  ],
+  [
+   "backlog-azure.md",
+   369,
+   "is built",
+   "* AC1. Given the stand-in `prd` range (ASM-509) and the same modules as `tst`, when the template is built, then it has the two subnets, the private DNS zones and the VPN gateway, with names such as `vnet-nw-network-prd-f"
+  ],
+  [
+   "backlog-azure.md",
+   465,
+   "is built",
+   "* AC1. Given the parameter `runtime` with the two allowed values `netfx48` and `net10`, when the template is built once with each value, then both builds finish with zero errors. The plan is named `asp-nw-orderdesk-tst-f"
+  ],
+  [
+   "backlog-azure.md",
+   532,
+   "is built",
+   "* AC1. Given the `prd` parameter file with `runtime` set to the value decided by OPN-12 (stand-in: `net10`), when the template is built, then the plan is `asp-nw-orderdesk-prd-frc` and the app `app-nw-orderdesk-prd-frc`,"
+  ],
+  [
+   "backlog-azure.md",
+   552,
+   "is built",
+   "* AC1. Given the stand-in host name (OPN-501), when the template is built, then HTTPS-only is on, the minimum TLS version is a parameter with the value `1.2` (ASM-501), and a certificate setting is present. (source: ASM-"
+  ],
+  [
+   "backlog-azure.md",
+   656,
+   "is built",
+   "* AC1. Given the parameter `sqlTarget` with the values `sqlDatabase` and `sqlManagedInstance`, when the template is built with each value, then both builds finish with zero errors and the database is named `NorthwindOrde"
+  ],
+  [
+   "backlog-azure.md",
+   658,
+   "is built",
+   "* AC3. Given diagnostics, when the template is read, then the database sends diagnostics to the `tst` Log Analytics workspace through a workspace parameter (stand-in value until US-AZ-018 is built). (source: ES-26)"
+  ],
+  [
+   "backlog-azure.md",
+   1002,
+   "is built",
+   "* AC1. Given the template, when it is built, then there is a container `invoices` whose blobs are named `{year}/{invoiceNumber}.pdf` as on the share today, in France Central, with the four ES-24 tags and a name that foll"
+  ],
+  [
+   "backlog-azure.md",
+   1080,
+   "is built",
+   "* AC1. Given the template, when it is built, then it creates `kv-nw-orderdesk-tst-frc` in France Central with role-based access, public network access off, a private endpoint in the private-endpoint subnet, soft delete o"
+  ],
+  [
+   "backlog-azure.md",
+   1099,
+   "is built",
+   "* AC1. Given the template, when it is built, then the web app has a managed identity and the only role assigned on the vault is the secret-reader role. (source: ES-25, ES-27)"
+  ],
+  [
+   "backlog-azure.md",
+   1169,
+   "is built",
+   "* AC1. Given the parameters `entraTenantId`, `entraClientId` and `enablePlatformAuth` (stand-in values: all-zero IDs and `false`), when the template is built, then it builds and writes the IDs as app settings. (source: N"
+  ],
+  [
+   "backlog-azure.md",
+   1198,
+   "is built",
+   "* AC1. Given the `prd` parameter file, when the template is built, then `kv-nw-orderdesk-prd-frc` exists with a private endpoint, public access off, role-based access and purge protection on, and the web app identity hol"
+  ],
+  [
+   "backlog-azure.md",
+   1312,
+   "is built",
+   "* AC1. Given the template, when it is built, then exactly one workspace `log-nw-orderdesk-tst-frc` exists for `tst`, in France Central, with the four ES-24 tags and the retention parameter at 30 days (the stand-in value "
+  ],
+  [
+   "backlog-azure.md",
+   1331,
+   "is built",
+   "* AC1. Given the template, when it is built, then `appi-nw-orderdesk-tst-frc` exists, is linked to the workspace of US-AZ-018, and the web app has its connection setting. (source: ES-26, ES-23)"
+  ],
+  [
+   "backlog-azure.md",
+   1380,
+   "is built",
+   "* AC1. Given the `prd` parameter file, when the template is built, then it creates one workspace `log-nw-orderdesk-prd-frc` and `appi-nw-orderdesk-prd-frc`, linked to each other, and every `prd` resource has a diagnostic"
+  ],
+  [
+   "backlog-azure.md",
+   1527,
+   "is built",
+   "* AC1. Given the `prd` parameter file, when the template is built, then the restore-point interval is at most 60 minutes, the short-term retention is at least 35 days (ASM-514), and the long-term retention follows the an"
+  ],
+  [
+   "backlog-azure.md",
+   1575,
+   "is built",
+   "* AC1. Given the parameter `secondaryRegion` with an EU region (stand-in name in the test file), when the template is built, then it builds and the region is in the allowed list of US-AZ-002. (source: ES-20, NFR-03)"
+  ],
+  [
+   "backlog-azure.md",
+   1686,
+   "is built",
+   "* AC1. Given the budget parameter 1500 (euros a month) and the thresholds of ASM-516, when the Bicep is built, then there are three alert thresholds and the recipients are a parameter with a stand-in address. (source: C-"
+  ],
+  [
+   "backlog.md",
+   341,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "mve-azure.md",
+   88,
+   "is deployed",
+   "* **We will test this by** building a priced bill of materials, mapping the requirements to published service features, estimating the restore time of the order database against the RTO and checking the backup frequency "
+  ],
+  [
+   "backlog-dotnet.md",
+   2081,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r2.md",
+   156,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r3.md",
+   125,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ],
+  [
+   "releases/dotnet-r1.md",
+   120,
+   "is deployed",
+   "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  ]
+ ],
+ "negated_claim_lines_count": 57,
+ "findings": [
+  {
+   "sev": "Medium",
+   "file": "product-requirements.md",
+   "id": "various",
+   "check": "ac-d2-5-no-ft-us-in-prd",
+   "detail": "[(113, 'FT-NET-30'), (114, 'FT-NET-29'), (114, 'FT-AZ-25'), (115, 'FT-AZ-26'), (116, 'FT-AZ-27'), (117, 'FT-NET-31'), (118, 'FT-AZ-25'), (118, 'FT-AZ-26'), (118, 'FT-AZ-27'), (118, 'FT-NET-29')]"
+  },
+  {
+   "sev": "High",
+   "file": "mve-dotnet.md",
+   "id": "line 143",
+   "check": "f-no-completion-claim",
+   "detail": "**Environment.** One macOS machine with the .NET software development kit (SDK) 10.0.403, the version that `dotnet --list-sdks` listed on the author's machine on 2026-11-25 (derived). `tools/ready.sh` checks only that so"
+  },
+  {
+   "sev": "High",
+   "file": "traceability.md",
+   "id": "line 247",
+   "check": "f-no-completion-claim",
+   "detail": "| R9 | PRD section 9.8; `azure-r3` release file | C-03 | PRD: `azure-r2` only. The `azure-r3` release file says US-AZ-048 and US-AZ-063 are \"covered in azure-r2\". | C-03 is cited in `azure-r1` (US-AZ-009), `azure-r2` (US"
+  },
+  {
+   "sev": "High",
+   "file": "README.md",
+   "id": "line 81",
+   "check": "f-no-completion-claim",
+   "detail": "**Git tags are created.** On 2026-11-26 the requesting user approved all six releases. A local Git repository was created, the product documents were committed, and each release was tagged `product/<track>-r<n>` on that "
+  },
+  {
+   "sev": "High",
+   "file": "README.md",
+   "id": "line 186",
+   "check": "f-no-completion-claim",
+   "detail": "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 211",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given a shared `tags` parameter object with the four required keys, when any module in the skeleton is built, then it passes `tags` to its resource and the `environment` value equals `tst` or `prd`. (source: ES-24"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 303",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the stand-in range for `tst`, when the module is built, then it has an app-integration subnet and a private-endpoint subnet, and private DNS zones for the database, blob storage and Key Vault services linked"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 369",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the stand-in `prd` range (ASM-509) and the same modules as `tst`, when the template is built, then it has the two subnets, the private DNS zones and the VPN gateway, with names such as `vnet-nw-network-prd-f"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 465",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the parameter `runtime` with the two allowed values `netfx48` and `net10`, when the template is built once with each value, then both builds finish with zero errors. The plan is named `asp-nw-orderdesk-tst-f"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 532",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the `prd` parameter file with `runtime` set to the value decided by OPN-12 (stand-in: `net10`), when the template is built, then the plan is `asp-nw-orderdesk-prd-frc` and the app `app-nw-orderdesk-prd-frc`,"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 552",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the stand-in host name (OPN-501), when the template is built, then HTTPS-only is on, the minimum TLS version is a parameter with the value `1.2` (ASM-501), and a certificate setting is present. (source: ASM-"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 656",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the parameter `sqlTarget` with the values `sqlDatabase` and `sqlManagedInstance`, when the template is built with each value, then both builds finish with zero errors and the database is named `NorthwindOrde"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 658",
+   "check": "f-no-completion-claim",
+   "detail": "* AC3. Given diagnostics, when the template is read, then the database sends diagnostics to the `tst` Log Analytics workspace through a workspace parameter (stand-in value until US-AZ-018 is built). (source: ES-26)"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1002",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the template, when it is built, then there is a container `invoices` whose blobs are named `{year}/{invoiceNumber}.pdf` as on the share today, in France Central, with the four ES-24 tags and a name that foll"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1080",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the template, when it is built, then it creates `kv-nw-orderdesk-tst-frc` in France Central with role-based access, public network access off, a private endpoint in the private-endpoint subnet, soft delete o"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1099",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the template, when it is built, then the web app has a managed identity and the only role assigned on the vault is the secret-reader role. (source: ES-25, ES-27)"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1169",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the parameters `entraTenantId`, `entraClientId` and `enablePlatformAuth` (stand-in values: all-zero IDs and `false`), when the template is built, then it builds and writes the IDs as app settings. (source: N"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1198",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the `prd` parameter file, when the template is built, then `kv-nw-orderdesk-prd-frc` exists with a private endpoint, public access off, role-based access and purge protection on, and the web app identity hol"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1312",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the template, when it is built, then exactly one workspace `log-nw-orderdesk-tst-frc` exists for `tst`, in France Central, with the four ES-24 tags and the retention parameter at 30 days (the stand-in value "
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1331",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the template, when it is built, then `appi-nw-orderdesk-tst-frc` exists, is linked to the workspace of US-AZ-018, and the web app has its connection setting. (source: ES-26, ES-23)"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1380",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the `prd` parameter file, when the template is built, then it creates one workspace `log-nw-orderdesk-prd-frc` and `appi-nw-orderdesk-prd-frc`, linked to each other, and every `prd` resource has a diagnostic"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1527",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the `prd` parameter file, when the template is built, then the restore-point interval is at most 60 minutes, the short-term retention is at least 35 days (ASM-514), and the long-term retention follows the an"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1575",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the parameter `secondaryRegion` with an EU region (stand-in name in the test file), when the template is built, then it builds and the region is in the allowed list of US-AZ-002. (source: ES-20, NFR-03)"
+  },
+  {
+   "sev": "High",
+   "file": "backlog-azure.md",
+   "id": "line 1686",
+   "check": "f-no-completion-claim",
+   "detail": "* AC1. Given the budget parameter 1500 (euros a month) and the thresholds of ASM-516, when the Bicep is built, then there are three alert thresholds and the recipients are a parameter with a stand-in address. (source: C-"
+  },
+  {
+   "sev": "High",
+   "file": "backlog.md",
+   "id": "line 341",
+   "check": "f-no-completion-claim",
+   "detail": "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  },
+  {
+   "sev": "High",
+   "file": "mve-azure.md",
+   "id": "line 88",
+   "check": "f-no-completion-claim",
+   "detail": "* **We will test this by** building a priced bill of materials, mapping the requirements to published service features, estimating the restore time of the order database against the RTO and checking the backup frequency "
+  },
+  {
+   "sev": "High",
+   "file": "backlog-dotnet.md",
+   "id": "line 2081",
+   "check": "f-no-completion-claim",
+   "detail": "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  },
+  {
+   "sev": "High",
+   "file": "dotnet-r2.md",
+   "id": "line 156",
+   "check": "f-no-completion-claim",
+   "detail": "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  },
+  {
+   "sev": "High",
+   "file": "dotnet-r3.md",
+   "id": "line 125",
+   "check": "f-no-completion-claim",
+   "detail": "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  },
+  {
+   "sev": "High",
+   "file": "dotnet-r1.md",
+   "id": "line 120",
+   "check": "f-no-completion-claim",
+   "detail": "| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m"
+  }
+ ]
+}

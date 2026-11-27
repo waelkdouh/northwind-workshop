@@ -1,0 +1,514 @@
+{
+ "readme_register": {
+  "total": 150,
+  "ASM": 92,
+  "OPN": 58
+ },
+ "r1_cited_without_row": [],
+ "r2_cited_not_in_register": [],
+ "r3_text_mismatch": [
+  {
+   "id": "ASM-02",
+   "file": "business-requirements.md",
+   "reg": "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; shared needs are split ",
+   "row": "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; shared needs are split "
+  },
+  {
+   "id": "ASM-09",
+   "file": "business-requirements.md",
+   "reg": "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at `dotnet-r2`; general",
+   "row": "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at `dotnet-r2`; general"
+  },
+  {
+   "id": "ASM-20",
+   "file": "business-requirements.md",
+   "reg": "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order year.",
+   "row": "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order year. The code is i"
+  },
+  {
+   "id": "ASM-302",
+   "file": "mve-azure.md",
+   "reg": "Thresholds not in the knowledge documents: the EUR 1,350 pass line (10 % margin on C-04, derived 0.9 × 1,500);",
+   "row": "Thresholds not in the knowledge documents: the EUR 1,350 pass line (10 % margin on C-04, derived 0.9 × 1,500);"
+  },
+  {
+   "id": "ASM-305",
+   "file": "mve-azure.md",
+   "reg": "The service categories in the bill of materials and the starting sizes from today's servers (`NWWEB01`, `NWSQL",
+   "row": "The service categories in the bill of materials and the starting sizes from today's servers (`NWWEB01`, `NWSQL"
+  },
+  {
+   "id": "OPN-02",
+   "file": "backlog-azure.md",
+   "reg": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b",
+   "row": "`track-azure` and `track-dotnet`"
+  },
+  {
+   "id": "OPN-02",
+   "file": "backlog-dotnet.md",
+   "reg": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b",
+   "row": "`track-azure` and `track-dotnet`"
+  },
+  {
+   "id": "OPN-02",
+   "file": "business-requirements.md",
+   "reg": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b",
+   "row": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b"
+  },
+  {
+   "id": "OPN-02",
+   "file": "mve-azure.md",
+   "reg": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b",
+   "row": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b"
+  },
+  {
+   "id": "OPN-02",
+   "file": "product-requirements.md",
+   "reg": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b",
+   "row": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b"
+  },
+  {
+   "id": "OPN-02",
+   "file": "releases/azure-r1.md",
+   "reg": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b",
+   "row": "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing .NET Framework 4.8 b"
+  },
+  {
+   "id": "OPN-03",
+   "file": "backlog-azure.md",
+   "reg": "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, in the `azure-r1` tes",
+   "row": "`track-dotnet` to `track-azure`"
+  },
+  {
+   "id": "OPN-03",
+   "file": "backlog-dotnet.md",
+   "reg": "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, in the `azure-r1` tes",
+   "row": "`track-dotnet` to `track-azure`"
+  },
+  {
+   "id": "OPN-03",
+   "file": "business-requirements.md",
+   "reg": "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, in the `azure-r1` tes",
+   "row": "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, in the `azure-r1` tes"
+  },
+  {
+   "id": "OPN-04",
+   "file": "backlog-azure.md",
+   "reg": "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azur",
+   "row": "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure` (`dotnet-r3`)"
+  },
+  {
+   "id": "OPN-04",
+   "file": "backlog-dotnet.md",
+   "reg": "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azur",
+   "row": "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure` (`dotnet-r3`)"
+  },
+  {
+   "id": "OPN-04",
+   "file": "releases/azure-r1.md",
+   "reg": "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azur",
+   "row": "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azur"
+  },
+  {
+   "id": "OPN-04",
+   "file": "releases/azure-r2.md",
+   "reg": "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azur",
+   "row": "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local` reachable from Azur"
+  },
+  {
+   "id": "OPN-06",
+   "file": "backlog-azure.md",
+   "reg": "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the first release; OQ-03 ",
+   "row": "`track-azure` and `track-dotnet`"
+  },
+  {
+   "id": "OPN-06",
+   "file": "backlog-dotnet.md",
+   "reg": "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the first release; OQ-03 ",
+   "row": "`track-azure` and `track-dotnet`"
+  },
+  {
+   "id": "OPN-06",
+   "file": "releases/azure-r1.md",
+   "reg": "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the first release; OQ-03 ",
+   "row": "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the first release; OQ-03 "
+  },
+  {
+   "id": "OPN-11",
+   "file": "backlog-dotnet.md",
+   "reg": "Should the Shipped e-mail (BR-09) use the existing relay or a new service?",
+   "row": "`track-dotnet` from `track-azure`"
+  },
+  {
+   "id": "OPN-11",
+   "file": "releases/azure-r1.md",
+   "reg": "Should the Shipped e-mail (BR-09) use the existing relay or a new service?",
+   "row": "Should the Shipped e-mail (BR-09) use the existing relay or a new service? (Cited as a reason for an unplanned"
+  },
+  {
+   "id": "OPN-11",
+   "file": "releases/azure-r2.md",
+   "reg": "Should the Shipped e-mail (BR-09) use the existing relay or a new service?",
+   "row": "Should the Shipped e-mail (BR-09) use the existing relay or a new service? (Cited as a reason for an unplanned"
+  },
+  {
+   "id": "OPN-11",
+   "file": "releases/azure-r3.md",
+   "reg": "Should the Shipped e-mail (BR-09) use the existing relay or a new service?",
+   "row": "Should the Shipped e-mail (BR-09) use the existing relay or a new service? (Cited as a reason for an unplanned"
+  },
+  {
+   "id": "OPN-12",
+   "file": "backlog-azure.md",
+   "reg": "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenan",
+   "row": "`track-azure` from `track-dotnet`"
+  },
+  {
+   "id": "OPN-12",
+   "file": "backlog-dotnet.md",
+   "reg": "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenan",
+   "row": "`track-azure` from `track-dotnet`"
+  },
+  {
+   "id": "OPN-12",
+   "file": "releases/azure-r1.md",
+   "reg": "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenan",
+   "row": "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenan"
+  },
+  {
+   "id": "OPN-12",
+   "file": "releases/azure-r3.md",
+   "reg": "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenan",
+   "row": "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure-r3` cut over? Tenan"
+  },
+  {
+   "id": "OPN-14",
+   "file": "backlog-azure.md",
+   "reg": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is",
+   "row": "`track-azure` and `track-dotnet`"
+  },
+  {
+   "id": "OPN-14",
+   "file": "backlog-dotnet.md",
+   "reg": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is",
+   "row": "`track-azure` and `track-dotnet`"
+  },
+  {
+   "id": "OPN-14",
+   "file": "business-requirements.md",
+   "reg": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is",
+   "row": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is"
+  },
+  {
+   "id": "OPN-14",
+   "file": "mve-azure.md",
+   "reg": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is",
+   "row": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is"
+  },
+  {
+   "id": "OPN-14",
+   "file": "product-requirements.md",
+   "reg": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is",
+   "row": "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not StockPilot (C-03 is"
+  },
+  {
+   "id": "OPN-16",
+   "file": "backlog-dotnet.md",
+   "reg": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends",
+   "row": "`track-dotnet` from `track-azure`"
+  },
+  {
+   "id": "OPN-16",
+   "file": "releases/azure-r1.md",
+   "reg": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends",
+   "row": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends"
+  },
+  {
+   "id": "OPN-16",
+   "file": "releases/azure-r2.md",
+   "reg": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends",
+   "row": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends"
+  },
+  {
+   "id": "OPN-16",
+   "file": "releases/azure-r3.md",
+   "reg": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends",
+   "row": "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail. Which system sends"
+  },
+  {
+   "id": "OPN-18",
+   "file": "backlog-azure.md",
+   "reg": "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL0",
+   "row": "`track-azure` (Azure only, listed for information)"
+  },
+  {
+   "id": "OPN-18",
+   "file": "product-requirements.md",
+   "reg": "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL0",
+   "row": "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL0"
+  },
+  {
+   "id": "OPN-18",
+   "file": "releases/azure-r2.md",
+   "reg": "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL0",
+   "row": "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Windows task on `NWSQL0"
+  },
+  {
+   "id": "OPN-19",
+   "file": "backlog-azure.md",
+   "reg": "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure storage.",
+   "row": "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3`)"
+  },
+  {
+   "id": "OPN-19",
+   "file": "backlog-dotnet.md",
+   "reg": "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure storage.",
+   "row": "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3`)"
+  },
+  {
+   "id": "OPN-19",
+   "file": "releases/azure-r2.md",
+   "reg": "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure storage.",
+   "row": "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure storage. (US-AZ-042 has "
+  },
+  {
+   "id": "OPN-201",
+   "file": "backlog-azure.md",
+   "reg": "Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today.",
+   "row": "`track-azure` from `track-dotnet`"
+  },
+  {
+   "id": "OPN-201",
+   "file": "backlog-dotnet.md",
+   "reg": "Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today.",
+   "row": "`track-azure` from `track-dotnet`"
+  },
+  {
+   "id": "OPN-201",
+   "file": "releases/azure-r1.md",
+   "reg": "Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today.",
+   "row": "Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today. (Ci"
+  },
+  {
+   "id": "OPN-201",
+   "file": "releases/azure-r2.md",
+   "reg": "Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today.",
+   "row": "Once OPN-06 is answered, which release carries the Azure side of customer identity? It is unplanned today. (Ci"
+  },
+  {
+   "id": "OPN-301",
+   "file": "releases/azure-r1.md",
+   "reg": "By which date must the result be ready so that `azure-r1` can be approved in time? The sources give no approva",
+   "row": "By which date must the result be ready so that `azure-r1` can be approved in time? The sources give no approva"
+  },
+  {
+   "id": "OPN-305",
+   "file": "mve-azure.md",
+   "reg": "What is the usable bandwidth from Lyon to Azure for the cutover? Only the Lyon-to-Antwerp VPN is described.",
+   "row": "What is the usable bandwidth from Lyon to Azure for the cutover? Only the Lyon-to-Antwerp VPN is described. Se"
+  },
+  {
+   "id": "OPN-503",
+   "file": "releases/azure-r3.md",
+   "reg": "Is a secondary EU region needed to meet RTO 4 hours, or are in-region redundancy and backup enough?",
+   "row": "Is a secondary EU region needed to meet RTO 4 hours, or are in-region redundancy and backup enough? (Cited as "
+  },
+  {
+   "id": "OPN-505",
+   "file": "backlog-azure.md",
+   "reg": "If the target database stays in UTC, who changes the code that uses `DateTime.Now` and `GETDATE()` (a `track-d",
+   "row": "`track-azure` to `track-dotnet`"
+  },
+  {
+   "id": "OPN-505",
+   "file": "releases/azure-r2.md",
+   "reg": "If the target database stays in UTC, who changes the code that uses `DateTime.Now` and `GETDATE()` (a `track-d",
+   "row": "If the target database stays in UTC, who changes the code that uses `DateTime.Now` and `GETDATE()` (a `track-d"
+  },
+  {
+   "id": "OPN-506",
+   "file": "backlog-azure.md",
+   "reg": "What does the `.NET` build hand to the deploy pipeline (artefact name and format)?",
+   "row": "`track-azure` and `track-dotnet` (`azure-r1`); `track-azure` from `track-dotnet` (`dotnet-r1`)"
+  },
+  {
+   "id": "OPN-506",
+   "file": "backlog-dotnet.md",
+   "reg": "What does the `.NET` build hand to the deploy pipeline (artefact name and format)?",
+   "row": "`track-azure` and `track-dotnet` (`azure-r1`); `track-azure` from `track-dotnet` (`dotnet-r1`)"
+  },
+  {
+   "id": "OPN-506",
+   "file": "releases/azure-r1.md",
+   "reg": "What does the `.NET` build hand to the deploy pipeline (artefact name and format)?",
+   "row": "What does the `.NET` build hand to the deploy pipeline (artefact name and format)? (US-AZ-024 uses the stand-i"
+  }
+ ],
+ "r3_owner_mismatch": [
+  {
+   "id": "ASM-14",
+   "file": "business-requirements.md",
+   "reg_owner": "Lena Varga",
+   "row_cells_tail": "Lena Varga (product owner)"
+  },
+  {
+   "id": "OPN-02",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`azure-r1`, `azure-r3`"
+  },
+  {
+   "id": "OPN-02",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r1`"
+  },
+  {
+   "id": "OPN-03",
+   "file": "backlog-azure.md",
+   "reg_owner": "Marc Dubois, Ahmed Benali",
+   "row_cells_tail": "`azure-r1`, `azure-r3`"
+  },
+  {
+   "id": "OPN-03",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Marc Dubois, Ahmed Benali",
+   "row_cells_tail": "`dotnet-r2`"
+  },
+  {
+   "id": "OPN-04",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali, Julien Moreau",
+   "row_cells_tail": "`azure-r2`, `azure-r3`"
+  },
+  {
+   "id": "OPN-04",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali, Julien Moreau",
+   "row_cells_tail": "`dotnet-r3`"
+  },
+  {
+   "id": "OPN-06",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03)",
+   "row_cells_tail": "`azure-r2`"
+  },
+  {
+   "id": "OPN-06",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03)",
+   "row_cells_tail": "`dotnet-r2`, `dotnet-r3`"
+  },
+  {
+   "id": "OPN-06",
+   "file": "releases/azure-r2.md",
+   "reg_owner": "Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03)",
+   "row_cells_tail": "Ahmed Benali; Lena Varga"
+  },
+  {
+   "id": "OPN-06",
+   "file": "releases/dotnet-r3.md",
+   "reg_owner": "Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03)",
+   "row_cells_tail": "The administrator stories accept 0 or more administrators pe"
+  },
+  {
+   "id": "OPN-11",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r3`"
+  },
+  {
+   "id": "OPN-12",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`azure-r1`, `azure-r3`"
+  },
+  {
+   "id": "OPN-12",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r1`"
+  },
+  {
+   "id": "OPN-14",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`azure-r2`"
+  },
+  {
+   "id": "OPN-14",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r2`"
+  },
+  {
+   "id": "OPN-16",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r3`"
+  },
+  {
+   "id": "OPN-18",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali (with Pieter Janssens as warehouse contact)",
+   "row_cells_tail": "`azure-r2`"
+  },
+  {
+   "id": "OPN-18",
+   "file": "releases/azure-r2.md",
+   "reg_owner": "Ahmed Benali (with Pieter Janssens as warehouse contact)",
+   "row_cells_tail": "Ahmed Benali"
+  },
+  {
+   "id": "OPN-19",
+   "file": "backlog-azure.md",
+   "reg_owner": "Julien Moreau",
+   "row_cells_tail": "`azure-r2`"
+  },
+  {
+   "id": "OPN-19",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Julien Moreau",
+   "row_cells_tail": "`dotnet-r3`"
+  },
+  {
+   "id": "OPN-201",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`azure-r3`"
+  },
+  {
+   "id": "OPN-201",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r2`"
+  },
+  {
+   "id": "OPN-505",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`azure-r2`"
+  },
+  {
+   "id": "OPN-506",
+   "file": "backlog-azure.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`azure-r1`"
+  },
+  {
+   "id": "OPN-506",
+   "file": "backlog-dotnet.md",
+   "reg_owner": "Ahmed Benali",
+   "row_cells_tail": "`dotnet-r1`"
+  }
+ ],
+ "r4_rows_not_in_register": [],
+ "counts": {
+  "r3_text_mismatch": 56,
+  "r3_owner_mismatch": 26,
+  "r1": 0,
+  "r2": 0,
+  "r4": 0,
+  "distinct_cited": 150
+ }
+}

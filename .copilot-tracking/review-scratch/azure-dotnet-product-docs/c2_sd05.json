@@ -1,0 +1,258 @@
+{
+ "README.md": {
+  "sd05_exact": 2,
+  "br04_lines": 3,
+  "br04_line_nos": [
+   119,
+   209,
+   210
+  ],
+  "asm01_or_nightly_lines": [
+   13,
+   119,
+   209,
+   210
+  ]
+ },
+ "backlog-azure.md": {
+  "sd05_exact": 0,
+  "br04_lines": 5,
+  "br04_line_nos": [
+   889,
+   926,
+   930,
+   2059,
+   2076
+  ],
+  "asm01_or_nightly_lines": [
+   620,
+   782,
+   889,
+   919,
+   1829,
+   2059
+  ]
+ },
+ "backlog-dotnet.md": {
+  "sd05_exact": 5,
+  "br04_lines": 33,
+  "br04_line_nos": [
+   35,
+   162,
+   586,
+   912,
+   916,
+   918,
+   922,
+   924,
+   925,
+   962,
+   965,
+   1068,
+   1078,
+   1081,
+   1085,
+   1086,
+   1087,
+   1096,
+   1099,
+   1103
+  ],
+  "asm01_or_nightly_lines": [
+   20,
+   21,
+   918,
+   925,
+   965,
+   1087,
+   1089,
+   1103,
+   2066,
+   2109,
+   2159,
+   2170
+  ]
+ },
+ "backlog.md": {
+  "sd05_exact": 2,
+  "br04_lines": 4,
+  "br04_line_nos": [
+   244,
+   322,
+   330,
+   353
+  ],
+  "asm01_or_nightly_lines": [
+   20,
+   322,
+   330,
+   353
+  ]
+ },
+ "business-requirements.md": {
+  "sd05_exact": 4,
+  "br04_lines": 11,
+  "br04_line_nos": [
+   67,
+   89,
+   178,
+   194,
+   251,
+   260,
+   263,
+   271,
+   284,
+   305,
+   361
+  ],
+  "asm01_or_nightly_lines": [
+   157,
+   178,
+   213,
+   251,
+   260,
+   261,
+   271,
+   305,
+   361
+  ]
+ },
+ "mve-azure.md": {
+  "sd05_exact": 0,
+  "br04_lines": 0,
+  "br04_line_nos": [],
+  "asm01_or_nightly_lines": [
+   47,
+   76,
+   177
+  ]
+ },
+ "mve-dotnet.md": {
+  "sd05_exact": 0,
+  "br04_lines": 0,
+  "br04_line_nos": [],
+  "asm01_or_nightly_lines": []
+ },
+ "product-requirements.md": {
+  "sd05_exact": 4,
+  "br04_lines": 15,
+  "br04_line_nos": [
+   25,
+   200,
+   248,
+   281,
+   284,
+   304,
+   327,
+   329,
+   349,
+   400,
+   406,
+   453,
+   480,
+   497,
+   528
+  ],
+  "asm01_or_nightly_lines": [
+   26,
+   126,
+   248,
+   284,
+   304,
+   327,
+   329,
+   349,
+   400,
+   406,
+   453,
+   480,
+   497,
+   528
+  ]
+ },
+ "releases/azure-r1.md": {
+  "sd05_exact": 0,
+  "br04_lines": 0,
+  "br04_line_nos": [],
+  "asm01_or_nightly_lines": []
+ },
+ "releases/azure-r2.md": {
+  "sd05_exact": 0,
+  "br04_lines": 1,
+  "br04_line_nos": [
+   55
+  ],
+  "asm01_or_nightly_lines": [
+   55
+  ]
+ },
+ "releases/azure-r3.md": {
+  "sd05_exact": 0,
+  "br04_lines": 0,
+  "br04_line_nos": [],
+  "asm01_or_nightly_lines": []
+ },
+ "releases/dotnet-r1.md": {
+  "sd05_exact": 0,
+  "br04_lines": 0,
+  "br04_line_nos": [],
+  "asm01_or_nightly_lines": []
+ },
+ "releases/dotnet-r2.md": {
+  "sd05_exact": 3,
+  "br04_lines": 11,
+  "br04_line_nos": [
+   16,
+   18,
+   51,
+   56,
+   57,
+   73,
+   84,
+   91,
+   128,
+   142,
+   156
+  ],
+  "asm01_or_nightly_lines": [
+   16,
+   57,
+   84,
+   91,
+   128,
+   130,
+   142,
+   156
+  ]
+ },
+ "releases/dotnet-r3.md": {
+  "sd05_exact": 0,
+  "br04_lines": 0,
+  "br04_line_nos": [],
+  "asm01_or_nightly_lines": []
+ },
+ "traceability.md": {
+  "sd05_exact": 4,
+  "br04_lines": 9,
+  "br04_line_nos": [
+   71,
+   85,
+   128,
+   205,
+   242,
+   252,
+   267,
+   287,
+   295
+  ],
+  "asm01_or_nightly_lines": [
+   85,
+   128,
+   205,
+   213,
+   267,
+   287,
+   295
+  ]
+ }
+}

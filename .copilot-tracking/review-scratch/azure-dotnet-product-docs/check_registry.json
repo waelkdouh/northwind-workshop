@@ -1,0 +1,2178 @@
+{
+ "per_file": {
+  "README.md": {
+   "cited": 149,
+   "rows": 149,
+   "cited_without_row": []
+  },
+  "backlog-azure.md": {
+   "cited": 69,
+   "rows": 69,
+   "cited_without_row": []
+  },
+  "backlog-dotnet.md": {
+   "cited": 67,
+   "rows": 67,
+   "cited_without_row": []
+  },
+  "backlog.md": {
+   "cited": 39,
+   "rows": 39,
+   "cited_without_row": []
+  },
+  "business-requirements.md": {
+   "cited": 44,
+   "rows": 44,
+   "cited_without_row": []
+  },
+  "mve-azure.md": {
+   "cited": 35,
+   "rows": 35,
+   "cited_without_row": []
+  },
+  "mve-dotnet.md": {
+   "cited": 23,
+   "rows": 1,
+   "cited_without_row": [
+    "ASM-02",
+    "ASM-09",
+    "ASM-12",
+    "ASM-16",
+    "ASM-19",
+    "ASM-401",
+    "ASM-402",
+    "ASM-403",
+    "ASM-404",
+    "ASM-405",
+    "ASM-406",
+    "ASM-407",
+    "ASM-408",
+    "ASM-409",
+    "OPN-05",
+    "OPN-06",
+    "OPN-10",
+    "OPN-401",
+    "OPN-402",
+    "OPN-403",
+    "OPN-404",
+    "OPN-405"
+   ]
+  },
+  "product-requirements.md": {
+   "cited": 51,
+   "rows": 51,
+   "cited_without_row": []
+  },
+  "releases/azure-r1.md": {
+   "cited": 34,
+   "rows": 34,
+   "cited_without_row": []
+  },
+  "releases/azure-r2.md": {
+   "cited": 35,
+   "rows": 35,
+   "cited_without_row": []
+  },
+  "releases/azure-r3.md": {
+   "cited": 31,
+   "rows": 31,
+   "cited_without_row": []
+  },
+  "releases/dotnet-r1.md": {
+   "cited": 16,
+   "rows": 16,
+   "cited_without_row": []
+  },
+  "releases/dotnet-r2.md": {
+   "cited": 19,
+   "rows": 19,
+   "cited_without_row": []
+  },
+  "releases/dotnet-r3.md": {
+   "cited": 20,
+   "rows": 20,
+   "cited_without_row": []
+  },
+  "traceability.md": {
+   "cited": 49,
+   "rows": 44,
+   "cited_without_row": [
+    "ASM-801",
+    "ASM-802",
+    "OPN-801",
+    "OPN-802",
+    "OPN-803"
+   ]
+  }
+ },
+ "missing_row_in_file": [
+  [
+   "mve-dotnet.md",
+   "ASM-02"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-09"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-12"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-16"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-19"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-401"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-402"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-403"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-404"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-405"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-406"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-407"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-408"
+  ],
+  [
+   "mve-dotnet.md",
+   "ASM-409"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-05"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-06"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-10"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-401"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-402"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-403"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-404"
+  ],
+  [
+   "mve-dotnet.md",
+   "OPN-405"
+  ],
+  [
+   "traceability.md",
+   "ASM-801"
+  ],
+  [
+   "traceability.md",
+   "ASM-802"
+  ],
+  [
+   "traceability.md",
+   "OPN-801"
+  ],
+  [
+   "traceability.md",
+   "OPN-802"
+  ],
+  [
+   "traceability.md",
+   "OPN-803"
+  ]
+ ],
+ "missing_in_register": [],
+ "text_conflicts": [
+  [
+   "OPN-01",
+   {
+    "assumption (asm-01): the status shown is the current status held in or": [
+     "README.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "business-requirements.md",
+     "product-requirements.md",
+     "releases/dotnet-r2.md",
+     "traceability.md"
+    ],
+    "business decision (lena varga)": [
+     "releases/dotnet-r2.md"
+    ]
+   }
+  ],
+  [
+   "OPN-02",
+   {
+    "who owns cs-13 to cs-17 and entra staff sign-in changes? must azure-r1": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "mve-azure.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r1.md",
+     "traceability.md"
+    ],
+    "track-azure and track-dotnet": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r1.md"
+    ]
+   }
+  ],
+  [
+   "OPN-03",
+   {
+    "where does the 20-customer portal pilot (dotnet-r2) run: on the on-pre": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r2.md"
+    ],
+    "track-dotnet to track-azure": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r2.md"
+    ]
+   }
+  ],
+  [
+   "OPN-04",
+   {
+    "are invoice pdfs moved to azure or read over vpn? is the smtp relay sm": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "mve-azure.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "track-dotnet to track-azure (azure-r2, azure-r3); track-dotnet from tr": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r3.md"
+    ]
+   }
+  ],
+  [
+   "OPN-05",
+   {
+    "what are \"portal launch\" and general availability (dates)? are sm-01 t": [
+     "README.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "business-requirements.md",
+     "product-requirements.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "business decision (lena varga)": [
+     "releases/dotnet-r3.md"
+    ]
+   }
+  ],
+  [
+   "OPN-06",
+   {
+    "oq-01 identity provider (microsoft entra external id or invitations); ": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r2.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "track-azure and track-dotnet": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/dotnet-r2.md",
+     "releases/dotnet-r3.md"
+    ]
+   }
+  ],
+  [
+   "OPN-11",
+   {
+    "should the shipped e-mail (br-09) use the existing relay or a new serv": [
+     "releases/azure-r1.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md"
+    ],
+    "track-dotnet from track-azure": [
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/dotnet-r3.md"
+    ]
+   }
+  ],
+  [
+   "OPN-12",
+   {
+    "cross-track, track-azure from track-dotnet: which build (4.8 or net10.": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "mve-azure.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r1.md",
+     "traceability.md"
+    ],
+    "track-azure from track-dotnet": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r1.md"
+    ]
+   }
+  ],
+  [
+   "OPN-14",
+   {
+    "who fixes the audit gaps in the export and import procedures? they are": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "mve-azure.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r1.md",
+     "releases/dotnet-r2.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "track-azure and track-dotnet": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/dotnet-r2.md"
+    ]
+   }
+  ],
+  [
+   "OPN-16",
+   {
+    "cs-12 says order confirmations go through the smtp relay, but no code ": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "track-dotnet from track-azure": [
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/dotnet-r3.md"
+    ]
+   }
+  ],
+  [
+   "OPN-18",
+   {
+    "hosting of the antwerp-side sftp and sync after the sql host disappear": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "mve-azure.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r2.md"
+    ],
+    "track-azure (azure only, listed for information)": [
+     "backlog-azure.md",
+     "product-requirements.md",
+     "releases/azure-r2.md"
+    ]
+   }
+  ],
+  [
+   "OPN-19",
+   {
+    "the invoice-year rule (see asm-20), and whether the finance system can": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "business-requirements.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "track-dotnet to track-azure (azure-r2); track-dotnet and track-azure (": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/dotnet-r3.md"
+    ]
+   }
+  ],
+  [
+   "OPN-201",
+   {
+    "once opn-06 is answered, which release carries the azure side of custo": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/azure-r2.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r2.md",
+     "releases/dotnet-r3.md",
+     "traceability.md"
+    ],
+    "track-azure from track-dotnet": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r3.md",
+     "releases/dotnet-r2.md"
+    ]
+   }
+  ],
+  [
+   "OPN-505",
+   {
+    "if the target database stays in utc, who changes the code that uses da": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "product-requirements.md",
+     "releases/azure-r2.md",
+     "releases/dotnet-r1.md"
+    ],
+    "track-azure to track-dotnet": [
+     "backlog-azure.md",
+     "product-requirements.md",
+     "releases/azure-r2.md"
+    ]
+   }
+  ],
+  [
+   "OPN-506",
+   {
+    "what does the .net build hand to the deploy pipeline (artefact name an": [
+     "README.md",
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "backlog.md",
+     "backlog.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/dotnet-r1.md"
+    ],
+    "track-azure and track-dotnet (azure-r1); track-azure from track-dotnet": [
+     "backlog-azure.md",
+     "backlog-dotnet.md",
+     "product-requirements.md",
+     "releases/azure-r1.md",
+     "releases/dotnet-r1.md"
+    ]
+   }
+  ]
+ ],
+ "research_drift": [
+  [
+   "ASM-01",
+   "README.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-01",
+   "backlog-dotnet.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-01",
+   "backlog.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-01",
+   "business-requirements.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-01",
+   "product-requirements.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-01",
+   "releases/dotnet-r2.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-01",
+   "traceability.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "BR-04 \"always up to date\" means the current Order Desk status; Picking and Shipped may lag"
+  ],
+  [
+   "ASM-02",
+   "README.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-02",
+   "backlog-azure.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-02",
+   "backlog-dotnet.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-02",
+   "backlog.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-02",
+   "business-requirements.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-02",
+   "mve-azure.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-02",
+   "product-requirements.md",
+   "Code changes go to `track-dotnet`; hosting, data, network and IaC go to `track-azure`; sha",
+   "Code changes → `track-dotnet`; hosting, data, network, IaC → `track-azure`; shared needs s"
+  ],
+  [
+   "ASM-05",
+   "README.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "backlog-azure.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "backlog-dotnet.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "backlog.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "business-requirements.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code. SM",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "mve-azure.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code. SM",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "product-requirements.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-05",
+   "releases/azure-r2.md",
+   "`track-azure` owns invoice and SMTP connectivity and storage; `track-dotnet` owns code.",
+   "`track-azure` owns invoice and SMTP connectivity/storage; `track-dotnet` owns code."
+  ],
+  [
+   "ASM-06",
+   "README.md",
+   "NFR-01, NFR-03, NFR-05 and NFR-06 also apply to the portal; cost for both is tracked under",
+   "NFR-01, NFR-03, NFR-05, NFR-06 also apply to the portal; cost for both is tracked under `t"
+  ],
+  [
+   "ASM-06",
+   "business-requirements.md",
+   "NFR-01, NFR-03, NFR-05 and NFR-06 also apply to the portal; cost for both is tracked under",
+   "NFR-01, NFR-03, NFR-05, NFR-06 also apply to the portal; cost for both is tracked under `t"
+  ],
+  [
+   "ASM-06",
+   "mve-azure.md",
+   "NFR-01, NFR-03, NFR-05 and NFR-06 also apply to the portal; cost for both is tracked under",
+   "NFR-01, NFR-03, NFR-05, NFR-06 also apply to the portal; cost for both is tracked under `t"
+  ],
+  [
+   "ASM-06",
+   "product-requirements.md",
+   "NFR-01, NFR-03, NFR-05 and NFR-06 also apply to the portal; cost for both is tracked under",
+   "NFR-01, NFR-03, NFR-05, NFR-06 also apply to the portal; cost for both is tracked under `t"
+  ],
+  [
+   "ASM-06",
+   "traceability.md",
+   "NFR-01, NFR-03, NFR-05 and NFR-06 also apply to the portal; cost for both is tracked under",
+   "NFR-01, NFR-03, NFR-05, NFR-06 also apply to the portal; cost for both is tracked under `t"
+  ],
+  [
+   "ASM-07",
+   "README.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-07",
+   "backlog-azure.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-07",
+   "business-requirements.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-07",
+   "mve-azure.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-07",
+   "product-requirements.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-07",
+   "releases/azure-r1.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-07",
+   "traceability.md",
+   "The availability, recovery, private-endpoint and observability set is affordable within C-",
+   "The availability/recovery/private-endpoint/observability set is affordable within C-04 (un"
+  ],
+  [
+   "ASM-08",
+   "README.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-08",
+   "backlog-azure.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-08",
+   "business-requirements.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-08",
+   "mve-azure.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-08",
+   "product-requirements.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-08",
+   "releases/azure-r2.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-08",
+   "traceability.md",
+   "Cutover (48 GB database, optional 120 GB share) fits the Sunday 06:00 to 12:00 window.",
+   "Cutover (48 GB DB, optional 120 GB share) fits the Sunday 06:00-12:00 window."
+  ],
+  [
+   "ASM-09",
+   "README.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-09",
+   "backlog.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-09",
+   "business-requirements.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-09",
+   "product-requirements.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-09",
+   "releases/dotnet-r1.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-09",
+   "releases/dotnet-r2.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-09",
+   "releases/dotnet-r3.md",
+   "Release split: three per track; the intake's pilot at `dotnet-r1` is replaced by pilot at ",
+   "Release split: 3 per track (section 4.2); intake's pilot=`dotnet-r1` replaced by pilot=`do"
+  ],
+  [
+   "ASM-10",
+   "README.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "backlog-azure.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "backlog-dotnet.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "business-requirements.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "mve-azure.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "product-requirements.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "releases/azure-r3.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "releases/dotnet-r2.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-10",
+   "traceability.md",
+   "Provisional load model: portal peak of about 10 % of 1,150 active customers at once (about",
+   "Provisional load model: portal peak ≈ 10 % of 1,150 active customers concurrent (≈ 115) pl"
+  ],
+  [
+   "ASM-12",
+   "README.md",
+   "The \"riskiest assumptions\" chosen for the MVEs are chosen by the authors; desk and local t",
+   "MVE \"riskiest assumptions\" in section 5 are chosen by authors; desk/local tests only."
+  ],
+  [
+   "ASM-12",
+   "mve-azure.md",
+   "The \"riskiest assumptions\" chosen for the MVEs are chosen by the authors; desk and local t",
+   "MVE \"riskiest assumptions\" in section 5 are chosen by authors; desk/local tests only."
+  ],
+  [
+   "ASM-12",
+   "product-requirements.md",
+   "The \"riskiest assumptions\" chosen for the MVEs are chosen by the authors; desk and local t",
+   "MVE \"riskiest assumptions\" in section 5 are chosen by authors; desk/local tests only."
+  ],
+  [
+   "ASM-13",
+   "README.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "backlog-azure.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "backlog-dotnet.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "backlog.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "releases/dotnet-r1.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "releases/dotnet-r2.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "releases/dotnet-r3.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-13",
+   "traceability.md",
+   "Enabler stories trace to CS and ES items; the traceability table shows \"no BR/NFR\" for the",
+   "Enabler stories trace to CS/ES items; traceability shows \"no BR/NFR\" for them."
+  ],
+  [
+   "ASM-19",
+   "README.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "backlog-azure.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "backlog-dotnet.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "backlog.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "business-requirements.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "mve-azure.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "product-requirements.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "releases/azure-r1.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "releases/azure-r2.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "releases/azure-r3.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "releases/dotnet-r1.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "releases/dotnet-r2.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "releases/dotnet-r3.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-19",
+   "traceability.md",
+   "Release dates are indicative.",
+   "Release dates in section 4.2 are indicative."
+  ],
+  [
+   "ASM-20",
+   "README.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "backlog-azure.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "backlog-dotnet.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "backlog.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "business-requirements.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "product-requirements.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "releases/azure-r2.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "releases/dotnet-r3.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-20",
+   "traceability.md",
+   "The folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; the code uses the order",
+   "Invoice folder year in `\\\\NWFS01\\invoices\\{year}` is the invoice year; code uses order yea"
+  ],
+  [
+   "ASM-21",
+   "README.md",
+   "The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `doc",
+   "Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/ar"
+  ],
+  [
+   "ASM-21",
+   "backlog-azure.md",
+   "The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `doc",
+   "Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/ar"
+  ],
+  [
+   "ASM-21",
+   "business-requirements.md",
+   "The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `doc",
+   "Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/ar"
+  ],
+  [
+   "ASM-21",
+   "mve-azure.md",
+   "The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `doc",
+   "Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/ar"
+  ],
+  [
+   "ASM-21",
+   "product-requirements.md",
+   "The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `doc",
+   "Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/ar"
+  ],
+  [
+   "ASM-21",
+   "releases/azure-r2.md",
+   "The Azure SQL target (Database or Managed Instance) is chosen by a decision record in `doc",
+   "Azure SQL target (Database vs Managed Instance) is chosen by a decision record in `docs/ar"
+  ],
+  [
+   "ASM-22",
+   "README.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "backlog-azure.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "backlog.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "business-requirements.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "mve-azure.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "product-requirements.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "releases/azure-r2.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "releases/azure-r3.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-22",
+   "traceability.md",
+   "The cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20 and 27 J",
+   "Cutover target is no later than the 30 May 2027 Sunday window, leaving 13, 20, 27 June as "
+  ],
+  [
+   "ASM-23",
+   "README.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-23",
+   "backlog-dotnet.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-23",
+   "backlog.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-23",
+   "business-requirements.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-23",
+   "product-requirements.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-23",
+   "releases/dotnet-r2.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-23",
+   "traceability.md",
+   "NFR are Must in the release that first exposes them (the business case gives NFR no priori",
+   "NFRs are Must in the release that first exposes them (BC gives NFR no priority)."
+  ],
+  [
+   "ASM-24",
+   "README.md",
+   "P-01 implies that the remaining 38 % of orders (not phone or e-mail) arrive by the PDF for",
+   "P-01 implies the remaining 38 % of orders (not phone/e-mail) arrive by the PDF form (three"
+  ],
+  [
+   "ASM-24",
+   "business-requirements.md",
+   "P-01 implies that the remaining 38 % of orders (not phone or e-mail) arrive by the PDF for",
+   "P-01 implies the remaining 38 % of orders (not phone/e-mail) arrive by the PDF form (three"
+  ],
+  [
+   "ASM-24",
+   "product-requirements.md",
+   "P-01 implies that the remaining 38 % of orders (not phone or e-mail) arrive by the PDF for",
+   "P-01 implies the remaining 38 % of orders (not phone/e-mail) arrive by the PDF form (three"
+  ],
+  [
+   "OPN-01",
+   "README.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "backlog-dotnet.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "backlog.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "business-requirements.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "product-requirements.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "releases/dotnet-r2.md",
+   "business decision (Lena Varga)",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "releases/dotnet-r2.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-01",
+   "traceability.md",
+   "**ASSUMPTION (ASM-01):** the status shown is the current status held in Order Desk; Confir",
+   "Is a nightly delay for Picking/Shipped acceptable for BR-04 and SM-02? What sets Delivered"
+  ],
+  [
+   "OPN-02",
+   "README.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "backlog-azure.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "backlog-azure.md",
+   "`track-azure` and `track-dotnet`",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "backlog-dotnet.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "backlog-dotnet.md",
+   "`track-azure` and `track-dotnet`",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "backlog.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "backlog.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "business-requirements.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "mve-azure.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "product-requirements.md",
+   "`track-azure` and `track-dotnet`",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "product-requirements.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "releases/azure-r1.md",
+   "`track-azure` and `track-dotnet`",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "releases/azure-r1.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "releases/azure-r3.md",
+   "`track-azure` and `track-dotnet`",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "releases/azure-r3.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "releases/dotnet-r1.md",
+   "`track-azure` and `track-dotnet`",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "releases/dotnet-r1.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-02",
+   "traceability.md",
+   "Who owns CS-13 to CS-17 and Entra staff sign-in changes? Must `azure-r1` run the existing ",
+   "Who owns CS-13..CS-17 and Entra staff sign-in changes; must `azure-r1` run the existing .N"
+  ],
+  [
+   "OPN-03",
+   "README.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "backlog-azure.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "backlog-azure.md",
+   "`track-dotnet` to `track-azure`",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "backlog-dotnet.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "backlog-dotnet.md",
+   "`track-dotnet` to `track-azure`",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "backlog.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "backlog.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "business-requirements.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "product-requirements.md",
+   "`track-dotnet` to `track-azure`",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "product-requirements.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "releases/azure-r1.md",
+   "`track-dotnet` to `track-azure`",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "releases/azure-r1.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "releases/azure-r3.md",
+   "`track-dotnet` to `track-azure`",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "releases/azure-r3.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "releases/dotnet-r2.md",
+   "`track-dotnet` to `track-azure`",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-03",
+   "releases/dotnet-r2.md",
+   "Where does the 20-customer portal pilot (`dotnet-r2`) run: on the on-premises `NWWEB01`, i",
+   "May the portal pilot depend on the Azure test environment? What is the Azure cutover date "
+  ],
+  [
+   "OPN-04",
+   "backlog-azure.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure",
+   "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local`"
+  ],
+  [
+   "OPN-04",
+   "backlog-dotnet.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure",
+   "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local`"
+  ],
+  [
+   "OPN-04",
+   "product-requirements.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure",
+   "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local`"
+  ],
+  [
+   "OPN-04",
+   "releases/azure-r2.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure",
+   "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local`"
+  ],
+  [
+   "OPN-04",
+   "releases/azure-r3.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure",
+   "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local`"
+  ],
+  [
+   "OPN-04",
+   "releases/dotnet-r3.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`, `azure-r3`); `track-dotnet` from `track-azure",
+   "Are invoice PDFs moved to Azure or read over VPN? Is the SMTP relay `smtp.northwind.local`"
+  ],
+  [
+   "OPN-05",
+   "releases/dotnet-r3.md",
+   "business decision (Lena Varga)",
+   "What are \"portal launch\" and general availability (dates)? Are SM-01..SM-04 measured from "
+  ],
+  [
+   "OPN-06",
+   "README.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "backlog-azure.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "backlog-azure.md",
+   "`track-azure` and `track-dotnet`",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "backlog-dotnet.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "backlog-dotnet.md",
+   "`track-azure` and `track-dotnet`",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "backlog.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "backlog.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "business-requirements.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "product-requirements.md",
+   "`track-azure` and `track-dotnet`",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "product-requirements.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/azure-r1.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/azure-r2.md",
+   "`track-azure` and `track-dotnet`",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/azure-r2.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/azure-r3.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/dotnet-r2.md",
+   "`track-azure` and `track-dotnet`",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/dotnet-r2.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/dotnet-r3.md",
+   "`track-azure` and `track-dotnet`",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "releases/dotnet-r3.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-06",
+   "traceability.md",
+   "OQ-01 identity provider (Microsoft Entra External ID or invitations); OQ-02 Dutch in the f",
+   "OQ-01 identity provider (Entra External ID vs invitations); OQ-02 Dutch in first release; "
+  ],
+  [
+   "OPN-10",
+   "README.md",
+   "Where does the user-to-company mapping live without a second order database (C-05): Order ",
+   "Where does the user→company mapping live without a \"second order database\" (C-05)? Order D"
+  ],
+  [
+   "OPN-10",
+   "backlog-dotnet.md",
+   "Where does the user-to-company mapping live without a second order database (C-05): Order ",
+   "Where does the user→company mapping live without a \"second order database\" (C-05)? Order D"
+  ],
+  [
+   "OPN-10",
+   "business-requirements.md",
+   "Where does the user-to-company mapping live without a second order database (C-05): Order ",
+   "Where does the user→company mapping live without a \"second order database\" (C-05)? Order D"
+  ],
+  [
+   "OPN-10",
+   "product-requirements.md",
+   "Where does the user-to-company mapping live without a second order database (C-05): Order ",
+   "Where does the user→company mapping live without a \"second order database\" (C-05)? Order D"
+  ],
+  [
+   "OPN-10",
+   "traceability.md",
+   "Where does the user-to-company mapping live without a second order database (C-05): Order ",
+   "Where does the user→company mapping live without a \"second order database\" (C-05)? Order D"
+  ],
+  [
+   "OPN-11",
+   "backlog-dotnet.md",
+   "`track-dotnet` from `track-azure`",
+   "Should the Shipped e-mail (BR-09) use the existing relay or a new service?"
+  ],
+  [
+   "OPN-11",
+   "product-requirements.md",
+   "`track-dotnet` from `track-azure`",
+   "Should the Shipped e-mail (BR-09) use the existing relay or a new service?"
+  ],
+  [
+   "OPN-11",
+   "releases/dotnet-r3.md",
+   "`track-dotnet` from `track-azure`",
+   "Should the Shipped e-mail (BR-09) use the existing relay or a new service?"
+  ],
+  [
+   "OPN-12",
+   "README.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "backlog-azure.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "backlog-azure.md",
+   "`track-azure` from `track-dotnet`",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "backlog-dotnet.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "backlog-dotnet.md",
+   "`track-azure` from `track-dotnet`",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "backlog.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "backlog.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "business-requirements.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "mve-azure.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "product-requirements.md",
+   "`track-azure` from `track-dotnet`",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "product-requirements.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "releases/azure-r1.md",
+   "`track-azure` from `track-dotnet`",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "releases/azure-r1.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "releases/azure-r3.md",
+   "`track-azure` from `track-dotnet`",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "releases/azure-r3.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "releases/dotnet-r1.md",
+   "`track-azure` from `track-dotnet`",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "releases/dotnet-r1.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-12",
+   "traceability.md",
+   "Cross-track, `track-azure` from `track-dotnet`: which build (4.8 or `net10.0`) does `azure",
+   "Cross-track, `track-azure` ← `track-dotnet`: which build (4.8 or net10.0) does `azure-r3` "
+  ],
+  [
+   "OPN-14",
+   "README.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "backlog-azure.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "backlog-azure.md",
+   "`track-azure` and `track-dotnet`",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "backlog-dotnet.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "backlog-dotnet.md",
+   "`track-azure` and `track-dotnet`",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "backlog.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "backlog.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "business-requirements.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "mve-azure.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "product-requirements.md",
+   "`track-azure` and `track-dotnet`",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "product-requirements.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/azure-r2.md",
+   "`track-azure` and `track-dotnet`",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/azure-r2.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/azure-r3.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/dotnet-r1.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/dotnet-r2.md",
+   "`track-azure` and `track-dotnet`",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/dotnet-r2.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "releases/dotnet-r3.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-14",
+   "traceability.md",
+   "Who fixes the audit gaps in the export and import procedures? They are Order Desk SQL, not",
+   "Who fixes the audit gaps in `usp_Export...` and `usp_Import...` (E-14)? They are Order Des"
+  ],
+  [
+   "OPN-15",
+   "README.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-15",
+   "backlog-azure.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-15",
+   "business-requirements.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-15",
+   "mve-azure.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-15",
+   "product-requirements.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-15",
+   "releases/azure-r1.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-15",
+   "traceability.md",
+   "Current annual cost of the data centre, Windows and SQL licences and ESU, to show a saving",
+   "Current annual cost of the data centre, Windows/SQL licences and ESU, to show a saving aga"
+  ],
+  [
+   "OPN-16",
+   "backlog-dotnet.md",
+   "`track-dotnet` from `track-azure`",
+   "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail"
+  ],
+  [
+   "OPN-16",
+   "product-requirements.md",
+   "`track-dotnet` from `track-azure`",
+   "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail"
+  ],
+  [
+   "OPN-16",
+   "releases/dotnet-r3.md",
+   "`track-dotnet` from `track-azure`",
+   "CS-12 says order confirmations go through the SMTP relay, but no code in `src/` sends mail"
+  ],
+  [
+   "OPN-18",
+   "README.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "backlog-azure.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "backlog-azure.md",
+   "`track-azure` (Azure only, listed for information)",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "backlog-dotnet.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "backlog.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "backlog.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "business-requirements.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "mve-azure.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "product-requirements.md",
+   "`track-azure` (Azure only, listed for information)",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "product-requirements.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "releases/azure-r1.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "releases/azure-r2.md",
+   "`track-azure` (Azure only, listed for information)",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-18",
+   "releases/azure-r2.md",
+   "Hosting of the Antwerp-side SFTP and sync after the SQL host disappears (the sync is a Win",
+   "Hosting of the Antwerp-side SFTP/sync after the SQL host disappears (script header: Window"
+  ],
+  [
+   "OPN-19",
+   "README.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "backlog-azure.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "backlog-azure.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "backlog-dotnet.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "backlog-dotnet.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "backlog.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "backlog.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "business-requirements.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "product-requirements.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "product-requirements.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "releases/azure-r2.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "releases/azure-r2.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "releases/dotnet-r3.md",
+   "`track-dotnet` to `track-azure` (`azure-r2`); `track-dotnet` and `track-azure` (`dotnet-r3",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "releases/dotnet-r3.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ],
+  [
+   "OPN-19",
+   "traceability.md",
+   "The invoice-year rule (see ASM-20), and whether the finance system can write to Azure stor",
+   "The invoice-year rule (see ASM-20) and whether the finance system can write to Azure stora"
+  ]
+ ],
+ "register_size": 149,
+ "all_cited_count": 149,
+ "rows_defined_anywhere": 149
+}

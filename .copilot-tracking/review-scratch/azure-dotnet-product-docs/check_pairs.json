@@ -1,0 +1,216 @@
+{
+ "PAIR-01": {
+  "az_in_index": [
+   "US-AZ-016",
+   "US-AZ-017",
+   "US-AZ-054",
+   "US-AZ-069"
+  ],
+  "net_in_index": [
+   "US-NET-019",
+   "US-NET-020",
+   "US-NET-021",
+   "US-NET-023",
+   "US-NET-025",
+   "US-NET-026",
+   "US-NET-027",
+   "US-NET-028",
+   "US-NET-029",
+   "US-NET-030",
+   "US-NET-031",
+   "US-NET-072"
+  ],
+  "named_by_story": [
+   "US-AZ-016",
+   "US-AZ-017",
+   "US-AZ-054",
+   "US-AZ-069",
+   "US-NET-019",
+   "US-NET-020",
+   "US-NET-021",
+   "US-NET-023",
+   "US-NET-025",
+   "US-NET-026",
+   "US-NET-027",
+   "US-NET-028",
+   "US-NET-029",
+   "US-NET-030",
+   "US-NET-031",
+   "US-NET-072"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-02": {
+  "az_in_index": [
+   "US-AZ-014",
+   "US-AZ-052",
+   "US-AZ-053"
+  ],
+  "net_in_index": [
+   "US-NET-010",
+   "US-NET-011",
+   "US-NET-012"
+  ],
+  "named_by_story": [
+   "US-AZ-014",
+   "US-AZ-052",
+   "US-AZ-053",
+   "US-NET-010",
+   "US-NET-011",
+   "US-NET-012"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-03": {
+  "az_in_index": [
+   "US-AZ-018",
+   "US-AZ-019",
+   "US-AZ-055"
+  ],
+  "net_in_index": [
+   "US-NET-013",
+   "US-NET-014",
+   "US-NET-015"
+  ],
+  "named_by_story": [
+   "US-AZ-018",
+   "US-AZ-019",
+   "US-AZ-055",
+   "US-NET-013",
+   "US-NET-014",
+   "US-NET-015"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-04": {
+  "az_in_index": [
+   "US-AZ-040",
+   "US-AZ-041",
+   "US-AZ-042",
+   "US-AZ-043"
+  ],
+  "net_in_index": [
+   "US-NET-059",
+   "US-NET-060",
+   "US-NET-061",
+   "US-NET-062"
+  ],
+  "named_by_story": [
+   "US-AZ-040",
+   "US-AZ-041",
+   "US-AZ-042",
+   "US-AZ-043",
+   "US-NET-059",
+   "US-NET-060",
+   "US-NET-061",
+   "US-NET-062"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-05": {
+  "az_in_index": [
+   "US-AZ-070"
+  ],
+  "net_in_index": [
+   "US-NET-067",
+   "US-NET-068",
+   "US-NET-069"
+  ],
+  "named_by_story": [
+   "US-AZ-070",
+   "US-NET-067",
+   "US-NET-068",
+   "US-NET-069"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-06": {
+  "az_in_index": [
+   "US-AZ-024",
+   "US-AZ-025"
+  ],
+  "net_in_index": [
+   "US-NET-005",
+   "US-NET-006"
+  ],
+  "named_by_story": [
+   "US-AZ-024",
+   "US-AZ-025",
+   "US-NET-005",
+   "US-NET-006"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-07": {
+  "az_in_index": [
+   "US-AZ-012"
+  ],
+  "net_in_index": [
+   "US-NET-016",
+   "US-NET-017",
+   "US-NET-018"
+  ],
+  "named_by_story": [
+   "US-AZ-012",
+   "US-NET-016",
+   "US-NET-017",
+   "US-NET-018"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-08": {
+  "az_in_index": [
+   "US-AZ-046",
+   "US-AZ-058"
+  ],
+  "net_in_index": [
+   "US-NET-048",
+   "US-NET-049",
+   "US-NET-050"
+  ],
+  "named_by_story": [
+   "US-AZ-046",
+   "US-AZ-058",
+   "US-NET-048",
+   "US-NET-049",
+   "US-NET-050"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ },
+ "PAIR-09": {
+  "az_in_index": [
+   "US-AZ-034",
+   "US-AZ-035",
+   "US-AZ-036",
+   "US-AZ-037",
+   "US-AZ-038",
+   "US-AZ-039",
+   "US-AZ-063"
+  ],
+  "net_in_index": [
+   "US-NET-075",
+   "US-NET-076"
+  ],
+  "named_by_story": [
+   "US-AZ-034",
+   "US-AZ-035",
+   "US-AZ-036",
+   "US-AZ-037",
+   "US-AZ-038",
+   "US-AZ-039",
+   "US-AZ-063",
+   "US-NET-075",
+   "US-NET-076"
+  ],
+  "named_not_in_index": [],
+  "index_not_named": []
+ }
+}

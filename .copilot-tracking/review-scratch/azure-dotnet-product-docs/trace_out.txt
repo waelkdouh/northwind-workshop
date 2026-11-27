@@ -1,0 +1,282 @@
+SEVERITY {'High': 37, 'Medium': 1} TOTAL 38
+rows 32 in_scope 32
+status {'BR-01': 'Partly covered', 'BR-02': 'Covered', 'BR-03': 'Covered', 'BR-04': 'Partly covered', 'BR-05': 'Covered', 'BR-06': 'Covered', 'BR-07': 'Covered', 'BR-08': 'Partly covered', 'BR-09': 'Partly covered', 'BR-10': 'Covered', 'BR-11': 'Partly covered', 'BR-12': 'Covered', 'BR-13': 'Covered', 'C-01': 'Covered', 'C-02': 'Covered', 'C-03': 'Covered', 'C-04': 'Covered', 'C-05': 'Covered', 'C-06': 'Covered', 'NFR-01': 'Covered', 'NFR-02': 'Partly covered', 'NFR-03': 'Covered', 'NFR-04': 'Partly covered', 'NFR-05': 'Covered', 'NFR-06': 'Covered', 'NFR-07': 'Covered', 'NFR-08': 'Partly covered', 'SM-01': 'Covered (as a ', 'SM-02': 'Partly covered', 'SM-03': 'Not covered: m', 'SM-04': 'Partly covered', 'SM-07': 'Covered'}
+section8 ['BR-01', 'BR-04', 'BR-08', 'BR-09', 'BR-11', 'NFR-02', 'NFR-04', 'NFR-08', 'SM-02', 'SM-03', 'SM-04']
+not_covered_rows ['BR-01', 'BR-04', 'BR-08', 'BR-09', 'BR-11', 'NFR-02', 'NFR-04', 'NFR-08', 'SM-02', 'SM-03', 'SM-04']
+stories_absent_from_traceability []
+phantom []
+ba03_cited {}
+broken_links []
+plan_id_hits 1 [('traceability.md', 17, 'P02-T02', '| Sources read | The per-story `Source:` lines of [backlog-azure.md](./backlog-azure.md) (71 stories) and [backlog-dotnet.md](./backlog-dotnet.md) (76 stories),')]
+claims 77 [('mve-dotnet.md', 15, 'is built', '| Experiment status | **Designed — not executed. No result is claimed.** Nothing is built, deployed or tagged (source: ES-27) |'), ('mve-dotnet.md', 46, 'is deployed', '| ES-27 | Nothing is deployed from this workshop. | ES-27 |'), ('mve-dotnet.md', 142, 'is deployed', "**Environment.** One macOS machine with the .NET software development kit (SDK) 10.0.403, the version that `dotnet --list-sdks` listed on the author's machine on 2026-11-25 (derived). `tools/ready.sh` checks only that so"), ('mve-dotnet.md', 191, 'is deployed', '| `SqlOrderDeskStore` on a real database, including date and time handling, because the audit insert uses `GETUTCDATE()` while NFR-01 is stated in CET (derived) | No SQL Server is available and nothing is deployed (ES-27'), ('mve-dotnet.md', 227, 'is deployed', '| Cloud and licence cost | EUR 0. Nothing is deployed and no paid service is used (source: ES-27). Labour is internal and not priced, because no rate is in `knowledge-docs` (**ASSUMPTION**, ASM-402) | ES-27 |'), ('traceability.md', 4, 'has been built', '> Nothing described here has been built, deployed, committed, tagged or published. (source: ES-27, ES-31)'), ('traceability.md', 246, 'is tagged', '| R9 | PRD section 9.8; `azure-r3` release file | C-03 | PRD: `azure-r2` only. The `azure-r3` release file says US-AZ-048 and US-AZ-063 are "covered in azure-r2". | C-03 is cited in `azure-r1` (US-AZ-009), `azure-r2` (US'), ('README.md', 20, 'has been built', '**Status: Draft for review — not approved.** Business case status: Approved for discovery. Not yet approved for build. Nothing described here has been built, deployed, committed, tagged or published to any tool. Each rel'), ('README.md', 182, 'is deployed', '| ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m'), ('product-requirements.md', 4, 'has been built', '> Nothing described here has been built, deployed, committed or tagged.')]
+ft_us_in_prd [(111, 'FT-NET-30'), (112, 'FT-NET-29'), (112, 'FT-AZ-25'), (113, 'FT-AZ-26'), (114, 'FT-AZ-27'), (115, 'FT-NET-31'), (116, 'FT-AZ-25'), (116, 'FT-AZ-26'), (116, 'FT-AZ-27'), (116, 'FT-NET-29')]
+release coverage map {
+"NFR-03": [
+[
+"azure-r1",
+"full"
+],
+[
+"azure-r2",
+"full"
+],
+[
+"azure-r3",
+"full"
+]
+],
+"NFR-05": [
+[
+"azure-r1",
+"full"
+],
+[
+"azure-r3",
+"full"
+],
+[
+"dotnet-r1",
+"full"
+]
+],
+"NFR-01": [
+[
+"azure-r1",
+"partly"
+],
+[
+"azure-r3",
+"full"
+]
+],
+"NFR-04": [
+[
+"azure-r1",
+"partly"
+],
+[
+"dotnet-r1",
+"partly"
+],
+[
+"dotnet-r2",
+"partly"
+]
+],
+"C-04": [
+[
+"azure-r1",
+"partly"
+],
+[
+"azure-r3",
+"full"
+]
+],
+"C-06": [
+[
+"azure-r1",
+"full"
+]
+],
+"BR-13": [
+[
+"azure-r2",
+"partly"
+],
+[
+"azure-r3",
+"full"
+]
+],
+"NFR-06": [
+[
+"azure-r2",
+"partly"
+],
+[
+"azure-r3",
+"full"
+]
+],
+"NFR-08": [
+[
+"azure-r2",
+"partly"
+],
+[
+"dotnet-r2",
+"partly"
+]
+],
+"C-03": [
+[
+"azure-r2",
+"full"
+]
+],
+"SM-07": [
+[
+"azure-r3",
+"full"
+]
+],
+"C-01": [
+[
+"azure-r3",
+"full"
+]
+],
+"C-02": [
+[
+"azure-r3",
+"full"
+]
+],
+"BR-01": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-02": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-03": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-04": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-05": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-06": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-10": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-11": [
+[
+"dotnet-r2",
+"partly"
+]
+],
+"BR-12": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"NFR-02": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"NFR-07": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"C-05": [
+[
+"dotnet-r2",
+"full"
+]
+],
+"BR-07": [
+[
+"dotnet-r3",
+"full"
+]
+],
+"BR-08": [
+[
+"dotnet-r3",
+"full"
+]
+],
+"BR-09": [
+[
+"dotnet-r3",
+"full"
+]
+],
+"SM-01": [
+[
+"dotnet-r3",
+"full"
+]
+],
+"SM-02": [
+[
+"dotnet-r3",
+"partly"
+]
+],
+"SM-04": [
+[
+"dotnet-r3",
+"partly"
+]
+]
+}
+[High] traceability.md BR-09 b-listed-story-cites-id: ['US-AZ-070'] Source lacks BR-09
+[High] traceability.md line 17 f-no-plan-ids: P02-T02: | Sources read | The per-story `Source:` lines of [backlog-azure.md](./backlog-azure.md) (71 stories) and [backlog-dotnet.md](./backlog-dotnet.md) (76 stories),
+[Medium] product-requirements.md various ac-d2-5-no-ft-us-in-prd: [(111, 'FT-NET-30'), (112, 'FT-NET-29'), (112, 'FT-AZ-25'), (113, 'FT-AZ-26'), (114, 'FT-AZ-27'), (115, 'FT-NET-31'), (116, 'FT-AZ-25'), (116, 'FT-AZ-26'), (116, 'FT-AZ-27'), (116, 'FT-NET-29')]
+[High] mve-dotnet.md line 142 f-no-completion-claim: **Environment.** One macOS machine with the .NET software development kit (SDK) 10.0.403, the version that `dotnet --list-sdks` listed on the author's machine on 2026-11-25 (derived). `tools/ready.sh` checks only that so
+[High] traceability.md line 246 f-no-completion-claim: | R9 | PRD section 9.8; `azure-r3` release file | C-03 | PRD: `azure-r2` only. The `azure-r3` release file says US-AZ-048 and US-AZ-063 are "covered in azure-r2". | C-03 is cited in `azure-r1` (US-AZ-009), `azure-r2` (US
+[High] README.md line 182 f-no-completion-claim: | ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m
+[High] backlog-azure.md line 212 f-no-completion-claim: * AC1. Given a shared `tags` parameter object with the four required keys, when any module in the skeleton is built, then it passes `tags` to its resource and the `environment` value equals `tst` or `prd`. (source: ES-24
+[High] backlog-azure.md line 304 f-no-completion-claim: * AC1. Given the stand-in range for `tst`, when the module is built, then it has an app-integration subnet and a private-endpoint subnet, and private DNS zones for the database, blob storage and Key Vault services linked
+[High] backlog-azure.md line 370 f-no-completion-claim: * AC1. Given the stand-in `prd` range (ASM-509) and the same modules as `tst`, when the template is built, then it has the two subnets, the private DNS zones and the VPN gateway, with names such as `vnet-nw-network-prd-f
+[High] backlog-azure.md line 466 f-no-completion-claim: * AC1. Given the parameter `runtime` with the two allowed values `netfx48` and `net10`, when the template is built once with each value, then both builds finish with zero errors. The plan is named `asp-nw-orderdesk-tst-f
+[High] backlog-azure.md line 533 f-no-completion-claim: * AC1. Given the `prd` parameter file with `runtime` set to the value decided by OPN-12 (stand-in: `net10`), when the template is built, then the plan is `asp-nw-orderdesk-prd-frc` and the app `app-nw-orderdesk-prd-frc`,
+[High] backlog-azure.md line 553 f-no-completion-claim: * AC1. Given the stand-in host name (OPN-501), when the template is built, then HTTPS-only is on, the minimum TLS version is a parameter with the value `1.2` (ASM-501), and a certificate setting is present. (source: ASM-
+[High] backlog-azure.md line 657 f-no-completion-claim: * AC1. Given the parameter `sqlTarget` with the values `sqlDatabase` and `sqlManagedInstance`, when the template is built with each value, then both builds finish with zero errors and the database is named `NorthwindOrde
+[High] backlog-azure.md line 659 f-no-completion-claim: * AC3. Given diagnostics, when the template is read, then the database sends diagnostics to the `tst` Log Analytics workspace through a workspace parameter (stand-in value until US-AZ-018 is built). (source: ES-26)
+[High] backlog-azure.md line 999 f-no-completion-claim: * AC1. Given the template, when it is built, then there is a container `invoices` whose blobs are named `{year}/{invoiceNumber}.pdf` as on the share today, in France Central, with the four ES-24 tags and a name that foll
+[High] backlog-azure.md line 1077 f-no-completion-claim: * AC1. Given the template, when it is built, then it creates `kv-nw-orderdesk-tst-frc` in France Central with role-based access, public network access off, a private endpoint in the private-endpoint subnet, soft delete o
+[High] backlog-azure.md line 1096 f-no-completion-claim: * AC1. Given the template, when it is built, then the web app has a managed identity and the only role assigned on the vault is the secret-reader role. (source: ES-25, ES-27)
+[High] backlog-azure.md line 1166 f-no-completion-claim: * AC1. Given the parameters `entraTenantId`, `entraClientId` and `enablePlatformAuth` (stand-in values: all-zero IDs and `false`), when the template is built, then it builds and writes the IDs as app settings. (source: N
+[High] backlog-azure.md line 1195 f-no-completion-claim: * AC1. Given the `prd` parameter file, when the template is built, then `kv-nw-orderdesk-prd-frc` exists with a private endpoint, public access off, role-based access and purge protection on, and the web app identity hol
+[High] backlog-azure.md line 1309 f-no-completion-claim: * AC1. Given the template, when it is built, then exactly one workspace `log-nw-orderdesk-tst-frc` exists for `tst`, in France Central, with the four ES-24 tags and the retention parameter at 30 days. (source: ES-26, ES-
+[High] backlog-azure.md line 1328 f-no-completion-claim: * AC1. Given the template, when it is built, then `appi-nw-orderdesk-tst-frc` exists, is linked to the workspace of US-AZ-018, and the web app has its connection setting. (source: ES-26, ES-23)
+[High] backlog-azure.md line 1377 f-no-completion-claim: * AC1. Given the `prd` parameter file, when the template is built, then it creates one workspace `log-nw-orderdesk-prd-frc` and `appi-nw-orderdesk-prd-frc`, linked to each other, and every `prd` resource has a diagnostic
+[High] backlog-azure.md line 1524 f-no-completion-claim: * AC1. Given the `prd` parameter file, when the template is built, then the restore-point interval is at most 60 minutes, the short-term retention is at least 35 days (ASM-514), and the long-term retention follows the an
+[High] backlog-azure.md line 1572 f-no-completion-claim: * AC1. Given the parameter `secondaryRegion` with an EU region (stand-in name in the test file), when the template is built, then it builds and the region is in the allowed list of US-AZ-002. (source: ES-20, NFR-03)
+[High] backlog-azure.md line 1683 f-no-completion-claim: * AC1. Given the budget parameter 1500 (euros a month) and the thresholds of ASM-516, when the Bicep is built, then there are three alert thresholds and the recipients are a parameter with a stand-in address. (source: C-
+[High] backlog.md line 340 f-no-completion-claim: | ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m
+[High] mve-azure.md line 89 f-no-completion-claim: * **We will test this by** building a priced bill of materials, mapping the requirements to published service features, compiling a minimal Bicep skeleton locally, and reviewing the StockPilot exchange script on paper. N
+[High] backlog-dotnet.md line 2077 f-no-completion-claim: | ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m
+[High] dotnet-r2.md line 123 f-no-completion-claim: | OPN-06 | `track-azure` and `track-dotnet` | OQ-01 is decided before the customer sign-in is built for real; OQ-02 and OQ-03 are answered or kept open. | Ahmed Benali (OQ-01); Lena Varga (OQ-02, OQ-03) | A provider-neut
+[High] dotnet-r2.md line 149 f-no-completion-claim: | ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m
+[High] dotnet-r2.md line 173 f-no-completion-claim: | Git tag created (`product/dotnet-r2`) | |
+[High] dotnet-r3.md line 118 f-no-completion-claim: | ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m
+[High] dotnet-r3.md line 145 f-no-completion-claim: | Git tag created (`product/dotnet-r3`) | |
+[High] azure-r1.md line 175 f-no-completion-claim: | Git tag created (`product/azure-r1`) | |
+[High] azure-r3.md line 168 f-no-completion-claim: | Git tag created (`product/azure-r3`) | |
+[High] azure-r2.md line 172 f-no-completion-claim: | Git tag created (`product/azure-r2`) | |
+[High] dotnet-r1.md line 119 f-no-completion-claim: | ASM-602 | Acceptance criteria are checked with stand-ins: in-memory fakes (`InMemoryOrderDesk`, `RecordingLogger`), an in-process test host, test authentication handlers, configuration values, temporary folders, fake m
+[High] dotnet-r1.md line 144 f-no-completion-claim: | Git tag created (`product/dotnet-r1`) | |

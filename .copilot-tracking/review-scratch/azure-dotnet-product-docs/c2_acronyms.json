@@ -1,0 +1,656 @@
+{
+ "README.md": [
+  [
+   "RPO",
+   "the runner's 4 for the restore-time and RPO desk calculation), "
+  ],
+  [
+   "RTO",
+   "  ,  ,  ,   | |   | Does   (RPO 1 hour, RTO 4 hours) cover the "
+  ],
+  [
+   "SFTP",
+   ",  ,   | |   |   baseline: do   and the SFTP host count as serve"
+  ],
+  [
+   "WCAG",
+   "taff only. | Lena Varga |   | |   | The WCAG 2.2 success-criteri"
+  ],
+  [
+   "IaC",
+   "ges go to  ; hosting, data, network and IaC go to  ; shared nee"
+  ],
+  [
+   "MVE",
+   "and   added;   and   aligned with their MVE files; counts recou"
+  ],
+  [
+   "AVM",
+   "Fetching published modules (for example AVM) from a public regi"
+  ],
+  [
+   "BRD",
+   "erion and business-goal families of the BRD template. Acceptanc"
+  ],
+  [
+   "PRD",
+   " where section 10 finds a disagreement: PRD section 9.8, the co"
+  ],
+  [
+   "ESU",
+   "ta centre, Windows and SQL licences and ESU, to show a saving a"
+  ],
+  [
+   "CET",
+   "dit insert uses  , while   is stated in CET), and in which rele"
+  ],
+  [
+   "VPN",
+   "s with it, so reading invoices over the VPN is at best a transi"
+  ],
+  [
+   "SMTP",
+   ",  ,  ,  ,   | |   |   owns invoice and SMTP connectivity and st"
+  ],
+  [
+   "SQL",
+   ",  ,  ,  ,  ,  ,  ,   | |   | The Azure SQL target (Database or"
+  ],
+  [
+   "DNS",
+   "eton. | Ahmed Benali |  ,   | |   | The DNS time-to-live is low"
+  ],
+  [
+   "TLS",
+   " Service, with HTTPS only and a minimum TLS version of 1.2. Pla"
+  ],
+  [
+   "UTC",
+   "hosts and Azure SQL Database default to UTC; Azure SQL Managed "
+  ],
+  [
+   "CI",
+   "hmed Benali |  ,  ,  ,  ,   | |   | The CI build only builds, "
+  ],
+  [
+   "IT",
+   " | |   | Ahmed Benali owns the MVE; two IT-team developers run"
+  ]
+ ],
+ "backlog-azure.md": [
+  [
+   "RPO",
+   "ngs, collation  , private endpoint ( ), RPO 1 hour and RTO 4 ho"
+  ],
+  [
+   "RTO",
+   " , private endpoint ( ), RPO 1 hour and RTO 4 hours ( ), cost i"
+  ],
+  [
+   "SFTP",
+   "e Antwerp warehouse (StockPilot and its SFTP server), which stay"
+  ],
+  [
+   "MVE",
+   " draft, 2026-11-25, review fix cycle 1: MVE gate wording ( ) al"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. Version 0.1 draft,"
+  ],
+  [
+   "CET",
+   "ay maintenance window of 06:00 to 12:00 CET. (source:  ,  ,  , "
+  ],
+  [
+   "VPN",
+   "e   network to Lyon with a site-to-site VPN  Tags: nw-workshop,"
+  ],
+  [
+   "SMTP",
+   "says order confirmations go through the SMTP relay, but no code "
+  ],
+  [
+   "SQL",
+   "( ) |  ,   | Audit coverage in code and SQL ( ) |   | |   | Sto"
+  ],
+  [
+   "CPU",
+   "R2, IIS 8.5, 4 vCPU, 16 GB RAM, average CPU 18 %, peak 55 %), s"
+  ],
+  [
+   "vCPU",
+   ",   (Windows Server 2012 R2, IIS 8.5, 4 vCPU, 16 GB RAM, average"
+  ],
+  [
+   "DNS",
+   "|   | Test-environment network, private DNS and links to Lyon a"
+  ],
+  [
+   "TLS",
+   " Service, with HTTPS only and a minimum TLS version of 1.2. Thi"
+  ],
+  [
+   "IIS",
+   " one server,   (Windows Server 2012 R2, IIS 8.5, 4 vCPU, 16 GB "
+  ],
+  [
+   "RAM",
+   " Server 2012 R2, IIS 8.5, 4 vCPU, 16 GB RAM, average CPU 18 %, "
+  ],
+  [
+   "UTC",
+   "hosts and Azure SQL Database default to UTC, and Azure SQL Mana"
+  ],
+  [
+   "IT",
+   "NFR:  ;     Release: azure-r1    As the IT Manager, I want a p"
+  ]
+ ],
+ "backlog-dotnet.md": [
+  [
+   "RPO",
+   " story of its own. *   (EU data) and   (RPO and RTO) are covere"
+  ],
+  [
+   "RTO",
+   "f its own. *   (EU data) and   (RPO and RTO) are covered by the"
+  ],
+  [
+   "SFTP",
+   "eed is \"host the StockPilot job and the SFTP path\" (  to  ,  ). "
+  ],
+  [
+   "WCAG",
+   " | Must |  ,  ,   |   (French, English, WCAG), unplanned (Dutch)"
+  ],
+  [
+   "IaC",
+   "ges go to  ; hosting, data, network and IaC go to  ; shared nee"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. | | Revision | 0.1"
+  ],
+  [
+   "VPN",
+   "nvoice PDFs moved to Azure or read over VPN, and is the SMTP re"
+  ],
+  [
+   "SMTP",
+   "d to Azure or read over VPN, and is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   "d fake mail or invoice sources. A local SQL Server container is"
+  ],
+  [
+   "API",
+   "oposes a fourth project (for example an API project for the por"
+  ],
+  [
+   "IT",
+   "not need the Azure resources.    As the IT Manager, I want an "
+  ]
+ ],
+ "backlog.md": [
+  [
+   "RTO",
+   "Is a secondary EU region needed to meet RTO 4 hours, or are in-"
+  ],
+  [
+   "SFTP",
+   "|   | |   | Hosting of the Antwerp-side SFTP and sync after the "
+  ],
+  [
+   "MoSCoW",
+   "(source:  ,  )  ### 3.4 Prioritisation: MoSCoW and Rank  MoSCoW (M"
+  ],
+  [
+   "PRD",
+   "six release files, traceability and the PRD. | | Revision | 0.1"
+  ],
+  [
+   "VPN",
+   "nvoice PDFs moved to Azure or read over VPN? Is the SMTP relay "
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   "gned | |   Audit gaps in the StockPilot SQL scripts |  ,   |   "
+  ],
+  [
+   "UTC",
+   "| |   | If the target database stays in UTC, who changes the co"
+  ],
+  [
+   "CI",
+   "on, StockPilot exchange, the   upgrade, CI and tests, staff si"
+  ]
+ ],
+ "business-requirements.md": [
+  [
+   "WCAG",
+   "3.2, BA-01,  ) | |   | The portal meets WCAG 2.2 level AA (Web C"
+  ],
+  [
+   "MoSCoW",
+   "7. Business requirements  Priority uses MoSCoW, a priority scale ("
+  ],
+  [
+   "VPN",
+   "nvoice PDFs moved to Azure or read over VPN? Is the SMTP relay "
+  ],
+  [
+   "SMTP",
+   "Ahmed Benali | |   |   owns invoice and SMTP connectivity and st"
+  ],
+  [
+   "SQL",
+   "ws Server 2012 R2 and its database runs SQL Server 2014 (SQL is"
+  ],
+  [
+   "CI",
+   "ghts are Azure monitoring services ( ); CI is continuous integ"
+  ]
+ ],
+ "mve-azure.md": [
+  [
+   "RPO",
+   "ckup-frequency check against the 1-hour RPO (M10) to the PASS r"
+  ],
+  [
+   "RTO",
+   "estore-time estimate against the 4-hour RTO (M9) and a backup-f"
+  ],
+  [
+   "SMTP",
+   "Ahmed Benali | |   |   owns invoice and SMTP connectivity and st"
+  ],
+  [
+   "SQL",
+   "Windows Server 2012 R2 and the database SQL Server 2014. Both a"
+  ],
+  [
+   "CPU",
+   "processing units (vCPU), 16 GB, average CPU 18 %, peak 55 %). T"
+  ]
+ ],
+ "mve-dotnet.md": [
+  [
+   "IaC",
+   "256-bit Secure Hash Algorithm checksum, IaC infrastructure as c"
+  ],
+  [
+   "CET",
+   "Language, SDK software development kit, CET Central European Ti"
+  ],
+  [
+   "SQL",
+   "echnology, COO chief operating officer, SQL Structured Query La"
+  ],
+  [
+   "COO",
+   "Other terms: IT information technology, COO chief operating off"
+  ],
+  [
+   "GA",
+   "m checksum, IaC infrastructure as code, GA general availabilit"
+  ],
+  [
+   "UTC",
+   "lopment kit, CET Central European Time, UTC Coordinated Univers"
+  ],
+  [
+   "IT",
+   "esearch notes of this run. Other terms: IT information technol"
+  ]
+ ],
+ "product-requirements.md": [
+  [
+   "SFTP",
+   " | | StockPilot SQL ( ) | Host the job, SFTP path ( ,  ) | None "
+  ],
+  [
+   "WCAG",
+   " | Feature | Must |   (French, English, WCAG); Dutch unplanned ("
+  ],
+  [
+   "MVE",
+   "g files, the six release files, the two MVE files and the trace"
+  ],
+  [
+   "MoSCoW",
+   "uld otherwise be hidden. Epic priority (MoSCoW: Must, Should, Coul"
+  ],
+  [
+   "VPN",
+   "nvoice PDFs moved to Azure or read over VPN, and e-mail relay r"
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "DR",
+   "any. | None. | RPO 1 hour, RTO 4 hours; DR never tested today "
+  ],
+  [
+   "SQL",
+   "ws Server 2012 R2 and the database runs SQL Server 2014. Both a"
+  ],
+  [
+   "CPU",
+   "  | Performance | Hosting sized from   (CPU 18 % average, 55 % "
+  ],
+  [
+   "UTC",
+   "   code if the target database stays in UTC). This release does"
+  ],
+  [
+   "CI",
+   "loy ( ) | Deployment pipeline and IaC | CI build and test | | "
+  ],
+  [
+   "IT",
+   "), Marc Dubois (sponsor), Ahmed Benali (IT manager and owner o"
+  ]
+ ],
+ "releases/azure-r1.md": [
+  [
+   "RTO",
+   "Is a secondary EU region needed to meet RTO 4 hours, or are in-"
+  ],
+  [
+   "SFTP",
+   "r1 | |   | Connect Azure to the Antwerp SFTP server without goin"
+  ],
+  [
+   "MVE",
+   "h another track\" with the agreed intro; MVE gate wording ( ) al"
+  ],
+  [
+   "AVM",
+   "Fetching published modules (for example AVM) from a public regi"
+  ],
+  [
+   "MoSCoW",
+   "source:  ,  )  | Story | Title | Type | MoSCoW | Epic | Source | T"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. Version 0.1 draft,"
+  ],
+  [
+   "ESU",
+   "ving from stopping the old licences and ESU payments | Enabler "
+  ],
+  [
+   "CET",
+   "t for Monday to Saturday 06:00 to 20:00 CET. Production hosting"
+  ],
+  [
+   "VPN",
+   "e   network to Lyon with a site-to-site VPN | Enabler | Must | "
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   "al cost of the data centre, Windows and SQL licences and ESU, t"
+  ],
+  [
+   "DNS",
+   "   virtual network, subnets and private DNS zones | Enabler | M"
+  ],
+  [
+   "TLS",
+   " Service, with HTTPS only and a minimum TLS version of 1.2. Pla"
+  ]
+ ],
+ "releases/azure-r2.md": [
+  [
+   "RPO",
+   "   | Design backup and recovery to meet RPO 1 hour and RTO 4 ho"
+  ],
+  [
+   "RTO",
+   "kup and recovery to meet RPO 1 hour and RTO 4 hours | Enabler |"
+  ],
+  [
+   "SFTP",
+   "s between the Azure job and the Antwerp SFTP server | Feature | "
+  ],
+  [
+   "MVE",
+   "e (UTC default,  ; proposed carrier  ); MVE gate wording ( ) al"
+  ],
+  [
+   "MoSCoW",
+   "source:  ,  )  | Story | Title | Type | MoSCoW | Epic | Source | T"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. Version 0.1 draft,"
+  ],
+  [
+   "VPN",
+   "oices in Azure storage or read over the VPN | Enabler | Must | "
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   "--|---|---| |   | Assess   for an Azure SQL target | Feature | "
+  ],
+  [
+   "UTC",
+   "ated not to wait for the   code change (UTC default,  ; propose"
+  ]
+ ],
+ "releases/azure-r3.md": [
+  [
+   "RPO",
+   "iod is OPEN ( ). |  ,  ,  ,  ,   | |   (RPO 1 hour, RTO 4 hours"
+  ],
+  [
+   "RTO",
+   "( ). |  ,  ,  ,  ,   | |   (RPO 1 hour, RTO 4 hours) | full | P"
+  ],
+  [
+   "SFTP",
+   " by 30 June 2027 ( ). Whether   and the SFTP host count is OPEN "
+  ],
+  [
+   "MVE",
+   "build stated (  and   before approval); MVE gate wording ( ) al"
+  ],
+  [
+   "MoSCoW",
+   "source:  ,  )  | Story | Title | Type | MoSCoW | Epic | Source | T"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. Version 0.1 draft,"
+  ],
+  [
+   "ESU",
+   " ,  ,  ,   | | C-02 (end of support and ESU) | full | Old serve"
+  ],
+  [
+   "CET",
+   "ide the Sunday window of 06:00 to 12:00 CET, with rollback and "
+  ],
+  [
+   "VPN",
+   "---| |   | Create the   network and the VPN to Lyon | Enabler |"
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   ". | | Audit-gap fixes in the Order Desk SQL scripts | No owner "
+  ],
+  [
+   "DNS",
+   "| |   | Serve   over HTTPS and plan the DNS switch for the cuto"
+  ],
+  [
+   "TLS",
+   " Service, with HTTPS only and a minimum TLS version of 1.2. Pla"
+  ]
+ ],
+ "releases/dotnet-r1.md": [
+  [
+   "WCAG",
+   "  ,  ,  ) |   | |   (response time),   (WCAG 2.2 level AA),   au"
+  ],
+  [
+   "MVE",
+   "e. | Marc Dubois, Lena Varga | |   | An MVE outcome is an input"
+  ],
+  [
+   "MoSCoW",
+   "source:  ,  )  | Story | Title | Type | MoSCoW | Epic | Source | T"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. | | Revision | 0.1"
+  ],
+  [
+   "SQL",
+   "identity, audit fixes in the StockPilot SQL scripts | Unplanned"
+  ],
+  [
+   "UTC",
+   "| |   | If the target database stays in UTC, who changes the co"
+  ],
+  [
+   "CI",
+   "eployed ( ). | Ahmed Benali | |   | The CI build only builds, "
+  ]
+ ],
+ "releases/dotnet-r2.md": [
+  [
+   "WCAG",
+   "ral part),  ,  ,   (French, English and WCAG),   (audit slice) a"
+  ],
+  [
+   "MVE",
+   "R no priority). | Lena Varga | |   | An MVE outcome is an input"
+  ],
+  [
+   "MoSCoW",
+   "source:  ,  )  | Story | Title | Type | MoSCoW | Epic | Source | T"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. | | Revision (revi"
+  ],
+  [
+   "SQL",
+   "tial because database time needs a real SQL Server ( ) and the "
+  ]
+ ],
+ "releases/dotnet-r3.md": [
+  [
+   "MVE",
+   " ,  ,  ,  )  ## 7. Intra-track gate  No MVE gates the approval "
+  ],
+  [
+   "MoSCoW",
+   "source:  ,  )  | Story | Title | Type | MoSCoW | Epic | Source | T"
+  ],
+  [
+   "PRD",
+   "against backlog index, traceability and PRD. | | Revision (revi"
+  ],
+  [
+   "VPN",
+   "nvoice PDFs moved to Azure or read over VPN? Is the SMTP relay "
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   " ,  ) | | Audit fixes in the StockPilot SQL scripts | Unplanned"
+  ]
+ ],
+ "traceability.md": [
+  [
+   "RPO",
+   "d, Won't. CET is Central European Time. RPO is recovery point o"
+  ],
+  [
+   "RTO",
+   "me. RPO is recovery point objective and RTO is recovery time ob"
+  ],
+  [
+   "SFTP",
+   "SUMPTION ( )**). Whether NWFS01 and the SFTP host also count is "
+  ],
+  [
+   "WCAG",
+   "ive and RTO is recovery time objective. WCAG is Web Content Acce"
+  ],
+  [
+   "IaC",
+   "ates. MVE is minimum viable experiment. IaC is infrastructure a"
+  ],
+  [
+   "MVE",
+   "ines. ESU is extended security updates. MVE is minimum viable e"
+  ],
+  [
+   "MoSCoW",
+   "s success measure. BA is business area. MoSCoW is the priority sca"
+  ],
+  [
+   "PRD",
+   "y's   line. Where a coverage table, the PRD or a release file d"
+  ],
+  [
+   "ESU",
+   "s Web Content Accessibility Guidelines. ESU is extended securit"
+  ],
+  [
+   "CET",
+   "ority scale Must, Should, Could, Won't. CET is Central European"
+  ],
+  [
+   "VPN",
+   "oices in Azure storage or read over the VPN | Enabler | track-a"
+  ],
+  [
+   "SMTP",
+   "moved to Azure or read over VPN? Is the SMTP relay   reachable f"
+  ],
+  [
+   "SQL",
+   "OPEN ( )**). Database time needs a real SQL Server test (**OPEN"
+  ],
+  [
+   "DNS",
+   "   virtual network, subnets and private DNS zones | Enabler | t"
+  ],
+  [
+   "CI",
+   " dotnet-r1 | none |   | |   | Tests and CI build | track-dotne"
+  ],
+  [
+   "IT",
+   " R11). (source: C-05,  ) | | C-06 | The IT team is small and k"
+  ]
+ ]
+}
