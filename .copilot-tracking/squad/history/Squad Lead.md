@@ -31,3 +31,27 @@ Each entry records a request this agent handled, the findings or outcome it retu
   "basis": "estimated"
 }
 ```
+
+### 2026-11-30T00:06:14Z Plan the preview-only stage for publishing the approved releases to Azure DevOps
+
+* Turn: 31
+* Request: Plan the preview-only stage for publishing the approved releases to Azure DevOps
+* Deliverable: `.copilot-tracking/plans/2026-11-29/azure-devops-publish-plan.md`
+* Outcome: Preview-stage plan with 20 ASSUMPTION defaults, batches, gates and 12 OPEN items; live publication blocked on approval
+
+#### Consumption
+
+```json
+{
+  "model": "claude-sonnet-5.5",
+  "model_source": "agent-pinned",
+  "priced_as": "Claude Sonnet 5.5",
+  "model_tier": "default",
+  "internal_turns": 15,
+  "input_tokens": 264000,
+  "cached_tokens": 1056000,
+  "cache_write_tokens": 116000,
+  "output_tokens": 30000,
+  "basis": "estimated"
+}
+```

@@ -2,7 +2,7 @@
 description: "Squad consumption ledger: members, models, estimated tokens, cost, and AI credits"
 ---
 
-# Squad Consumption Ledger (Run: run-01)
+# Squad Consumption Ledger (Run: azure-devops-publish-preview)
 
 ## Attribution
 
@@ -17,49 +17,54 @@ description: "Squad consumption ledger: members, models, estimated tokens, cost,
 | technical-writer |  | Squad Technical Writer | claude-haiku-5.5 | host-reported | native credits | fast |
 | experimenter |  | Experiment Designer | claude-sonnet-5.5 | host-reported | native credits | default |
 | intake-validator |  | PRD Quality Reviewer | claude-sonnet-5.5 | host-reported | native credits | default |
-| orchestration |  | Coordinator+Scribe | claude-sonnet-5.5 | host-reported | native credits | mixed |
+| backlog-executor |  | Squad Backlog Executor | claude-sonnet-5.5 | host-reported | native credits | default |
+| orchestration |  | Coordinator+Scribe | claude-haiku-5.5, claude-sonnet-5.5 | host-reported | native credits | mixed |
 
 ## Usage & Cost
 
 | Role | Requests | In Tokens | Cached | Cache Wr | Out Tokens | Exact Cost (USD) | Exact Credits | Basis |
 | ---- | -------- | --------- | ------ | -------- | ---------- | ---------------- | ------------- | ----- |
-| researcher | 16 | 34 | 1,389,978 | 148,087 | 46,213 | 0.9714 | 97.14 | exact-native |
-| lead | 13 | 30 | 1,200,206 | 138,992 | 59,831 | 1.0659 | 106.59 | exact-native |
-| tester | 146 | 296 | 31,300,763 | 672,531 | 275,071 | 2.5374 | 253.74 | exact-native |
+| researcher | 61 | 126 | 7,536,420 | 388,496 | 107,228 | 2.7974 | 279.74 | exact-native |
+| lead | 23 | 52 | 2,259,461 | 271,485 | 103,577 | 1.9405 | 194.05 | exact-native |
+| tester | 181 | 368 | 35,610,576 | 874,150 | 360,966 | 2.9734 | 297.34 | exact-native |
 | analyst | 38 | 80 | 3,689,799 | 208,411 | 68,563 | 1.5758 | 157.58 | exact-native |
 | analyst | 84 | 176 | 10,181,766 | 577,951 | 143,752 | 3.9009 | 390.09 | exact-native |
-| product-owner | 292 | 610 | 37,007,514 | 1,508,468 | 611,726 | 13.5904 | 1359.04 | exact-native |
+| product-owner | 384 | 802 | 48,083,174 | 2,160,175 | 796,223 | 18.1726 | 1817.26 | exact-native |
 | technical-writer | 341 | 690 | 80,185,818 | 1,584,623 | 817,779 | 6.6135 | 661.35 | exact-native |
 | experimenter | 112 | 240 | 8,910,513 | 592,266 | 161,466 | 3.9869 | 398.69 | exact-native |
 | intake-validator | 3 | 8 | 28,234 | 29,692 | 16,332 | 0.2404 | 24.04 | exact-native |
-| orchestration | 83 | 174 | 10,433,672 | 2,696,242 | 101,737 | 8.8017 | 880.17 | exact-native |
-| **Total** | **1,128** | **2,338** | **184,328,263** | **8,157,263** | **2,302,470** | **43.2842** | **4328.42** | **exact-native** |
+| backlog-executor | 210 | 436 | 34,803,369 | 1,635,615 | 272,790 | 10.2981 | 1029.81 | exact-native |
+| orchestration | 232 | 532 | 34,741,658 | 8,336,745 | 240,736 | 26.2705 | 2627.05 | exact-native |
+| **Total** | **1,669** | **3,510** | **266,030,788** | **16,659,609** | **3,089,412** | **78.7701** | **7877.01** | **exact-native** |
 
 ### Derivation
 
 ```text
+autopilot-run-azure-dotnet-product-docs.md — 0 block(s) — identities: (none)
 BRD Builder.md — 1 block(s) — identities: 8ee4d656
 Experiment Designer.md — 5 block(s) — identities: 5198d0a7,cb2fd270,09256975,e028083c,2e7ed14c
-Functional Planner.md — 10 block(s) — identities: 03a94c44,3c3e837a,f98d6a4a,d0ccaa79,d9ecd1c2,ece638bb,a7022bf1,ebba76e3,125d6c6b,9346ca20
+Functional Planner.md — 12 block(s) — identities: 03a94c44,3c3e837a,f98d6a4a,d0ccaa79,d9ecd1c2,ece638bb,a7022bf1,ebba76e3,125d6c6b,9346ca20,42666270,819a61aa
 PRD Builder.md — 4 block(s) — identities: cb4519b0,8293d5a5,8d67aec9,184de05a
 PRD Quality Reviewer.md — 1 block(s) — identities: 756905a2
-Squad Lead.md — 1 block(s) — identities: f2cc959c
-Squad Researcher.md — 1 block(s) — identities: ab6dbd9e
-Squad Reviewer.md — 1 block(s) — identities: c47251ae
-Squad Scribe.md — 29 block(s) — identities: 2b860461,135d2723,b823f003,8049f279,915f8f8b,f529caf8,1b436a4d,375d9582,edc0e429,438751d8,8e77995a,22818869,d85e2068,dd84894a,aeca59a4,4f1ac340,ba3573d6,d51303d2,52a7c78e,6ae61da4,03dbfc78,201e74b5,f26f732f,7ee70fc0,c80c1667,9947727e,1c09a47f,1e6d4a3b,97a61bbc
+Squad Backlog Executor.md — 8 block(s) — identities: 7a736b14,789b0daa,eb56626e,cd2e29ac,89440bea,c5a3e685,69ac448d,372464a6
+Squad Lead.md — 2 block(s) — identities: f2cc959c,89e060ae
+Squad Researcher.md — 2 block(s) — identities: ab6dbd9e,4c421c4e
+Squad Reviewer.md — 2 block(s) — identities: c47251ae,0ec0071f
+Squad Scribe.md — 42 block(s) — identities: 2b860461,135d2723,b823f003,8049f279,915f8f8b,f529caf8,1b436a4d,375d9582,edc0e429,438751d8,8e77995a,22818869,d85e2068,dd84894a,aeca59a4,4f1ac340,ba3573d6,d51303d2,52a7c78e,6ae61da4,03dbfc78,201e74b5,f26f732f,7ee70fc0,c80c1667,9947727e,1c09a47f,1e6d4a3b,97a61bbc,d038d0f8,d847c760,83e4d78a,26f26942,6dd0a3f6,c3ece098,fa729e16,62cfb29b,bd6a66c3,0520ebef,0674f8d7,3e3bab8d,65190ca8
 Squad Technical Writer.md — 4 block(s) — identities: d51d84da,c4c43936,814b4f1d,f2bb03d9
-Native usage snapshots — sessions: 2; records: 1128; through: 2026-11-26T04:55:50.300Z; digest: D7D19A55B8E9E0BF3B6E81004A205DA25BFB1A900D1AB0155DAA6548BDF72B31
-researcher         requests 16     input 34         cached 1389978    cache-write 148087     output 46213      nano-AIU 97141330000 = 97.14 credits / 0.9714 USD
-lead               requests 13     input 30         cached 1200206    cache-write 138992     output 59831      nano-AIU 106587060000 = 106.59 credits / 1.0659 USD
-tester             requests 146    input 296        cached 31300763   cache-write 672531     output 275071     nano-AIU 253735150500 = 253.74 credits / 2.5374 USD
+Native usage snapshots — sessions: 3; records: 1669; through: 2026-11-30T01:35:05.953Z; digest: B47C4DC5D089DAA5AA8782126DB17C04C0735A0934EC59B005254B5FB73CAE4F
+researcher         requests 61     input 126        cached 7536420    cache-write 388496     output 107228     nano-AIU 279741400000 = 279.74 credits / 2.7974 USD
+lead               requests 23     input 52         cached 2259461    cache-write 271485     output 103577     nano-AIU 194053260000 = 194.05 credits / 1.9405 USD
+tester             requests 181    input 368        cached 35610576   cache-write 874150     output 360966     nano-AIU 297341157000 = 297.34 credits / 2.9734 USD
 analyst            requests 38     input 80         cached 3689799    cache-write 208411     output 68563      nano-AIU 157579740000 = 157.58 credits / 1.5758 USD
 analyst            requests 84     input 176        cached 10181766   cache-write 577951     output 143752     nano-AIU 390092610000 = 390.09 credits / 3.9009 USD
-product-owner      requests 292    input 610        cached 37007514   cache-write 1508468    output 611726     nano-AIU 1359040140000 = 1359.04 credits / 13.5904 USD
+product-owner      requests 384    input 802        cached 48083174   cache-write 2160175    output 796223     nano-AIU 1817258890000 = 1817.26 credits / 18.1726 USD
 technical-writer   requests 341    input 690        cached 80185818   cache-write 1584623    output 817779     nano-AIU 661350809500 = 661.35 credits / 6.6135 USD
 experimenter       requests 112    input 240        cached 8910513    cache-write 592266     output 161466     nano-AIU 398685630000 = 398.69 credits / 3.9869 USD
 intake-validator   requests 3      input 8          cached 28234      cache-write 29692      output 16332      nano-AIU 24038940000 = 24.04 credits / 0.2404 USD
-orchestration      requests 83     input 174        cached 10433672   cache-write 2696242    output 101737     nano-AIU 880169020000 = 880.17 credits / 8.8017 USD
-total nano-AIU 4328420430000 = 4328.42 credits / 43.2842 USD
+backlog-executor   requests 210    input 436        cached 34803369   cache-write 1635615    output 272790     nano-AIU 1029814640000 = 1029.81 credits / 10.2981 USD
+orchestration      requests 232    input 532        cached 34741658   cache-write 8336745    output 240736     nano-AIU 2627052166000 = 2627.05 credits / 26.2705 USD
+total nano-AIU 7877009242500 = 7877.01 credits / 78.7701 USD
 ```
 
 > This is the initialization and fallback shape. Exact mode replaces `Turns` with
@@ -76,16 +81,16 @@ total nano-AIU 4328420430000 = 4328.42 credits / 43.2842 USD
 
 | Measure | Value | Label |
 | ------- | ----- | ----- |
-| Deliverables produced | 12 | derived |
+| Deliverables produced | 17 | derived |
 | Accepted by an independent review | 0 | derived |
 | Rejected | 0 | derived |
-| Unreviewed | 12 | derived |
-| Dispatches (excluding Scribe) | 28 | derived |
-| Rework dispatches | 15 | derived |
+| Unreviewed | 17 | derived |
+| Dispatches (excluding Scribe) | 41 | derived |
+| Rework dispatches | 22 | derived |
 | First-pass yield | n/a | derived |
 | Exact credits per accepted deliverable | n/a | measured |
 | Rework share of exact credits | n/a | unavailable without per-history-run identity |
-| Orchestration share of exact credits | 20.3% | measured |
+| Orchestration share of exact credits | 33.4% | measured |
 
 Value is counted only for deliverables an independent review-class verdict accepted; a produced but unaccepted deliverable adds cost and no value. A review that names deliverables covers only those it names. Rework counts a repeat of the same agent and deliverable path only: a fix by a different agent, to a different file, or with no deliverable path is not counted, so the rework figures are a floor. Compare runs only for like work, using medians of several runs. Source: FinOps Foundation unit-economics KPIs (cost per unit of value, error and retry waste).
 
@@ -93,9 +98,9 @@ Value is counted only for deliverables an independent review-class verdict accep
 
 | Scenario | Basis | AI Credits | USD |
 | -------- | ----- | ----------: | --: |
-| With HVE Squad through 2026-11-26T04:55:50.300Z | complete deduplicated native records; coordinator and descendants included | 4328.42 | 43.2842 |
-| Without HVE Squad: same exact role-request token categories on `claude-sonnet-5.5`, no coordinator or Scribe | calculated counterfactual from exact request tokens | 5305.37 | 53.0537 |
+| With HVE Squad through 2026-11-30T01:35:05.953Z | complete deduplicated native records; coordinator and descendants included | 7877.01 | 78.7701 |
+| Without HVE Squad: same exact role-request token categories on `claude-sonnet-5.5`, no coordinator or Scribe | calculated counterfactual from exact request tokens | 7242.88 | 72.4288 |
 
-HVE Squad is **9.7695 USD (18.4%) lower** than the same exact role traffic on `claude-sonnet-5.5`.
+HVE Squad is **6.3413 USD (8.8%) higher** than the same exact role traffic on `claude-sonnet-5.5`.
 
-> The HVE Squad row is exact as of 2 accumulated native session snapshots: 1128 complete accounting records, cumulative digest `D7D19A55B8E9E0BF3B6E81004A205DA25BFB1A900D1AB0155DAA6548BDF72B31`. The without-Squad row is not an observed alternate run; it holds every exact role request's uncached input, cache read, cache write, and output counts constant, reprices them on one model, and excludes coordinator/Scribe overhead. It therefore measures routing savings on identical traffic and does not invent context growth, rework, or behavioral differences for a hypothetical manual run.
+> The HVE Squad row is exact as of 3 accumulated native session snapshots: 1669 complete accounting records, cumulative digest `B47C4DC5D089DAA5AA8782126DB17C04C0735A0934EC59B005254B5FB73CAE4F`. The without-Squad row is not an observed alternate run; it holds every exact role request's uncached input, cache read, cache write, and output counts constant, reprices them on one model, and excludes coordinator/Scribe overhead. It therefore measures routing savings on identical traffic and does not invent context growth, rework, or behavioral differences for a hypothetical manual run.

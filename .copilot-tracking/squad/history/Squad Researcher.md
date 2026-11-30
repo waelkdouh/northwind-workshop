@@ -31,3 +31,27 @@ Each entry records a request this agent handled, the findings or outcome it retu
   "basis": "estimated"
 }
 ```
+
+### 2026-11-29T23:59:03Z Research the scope, counts, tags, link targets and ADO constraints for publishin
+
+* Turn: 30
+* Request: Research the scope, counts, tags, link targets and ADO constraints for publishing the approved releases to Azure DevOps (preview only)
+* Deliverable: `.copilot-tracking/research/2026-11-29/azure-devops-publish-research.md`
+* Outcome: 232 items inventoried (27 epics, 58 features, 147 stories); planning-ready with gaps; no tracker writes
+
+#### Consumption
+
+```json
+{
+  "model": "claude-sonnet-5.5",
+  "model_source": "agent-pinned",
+  "priced_as": "Claude Sonnet 5.5",
+  "model_tier": "default",
+  "internal_turns": 12,
+  "input_tokens": 148800,
+  "cached_tokens": 595200,
+  "cache_write_tokens": 84000,
+  "output_tokens": 15000,
+  "basis": "estimated"
+}
+```

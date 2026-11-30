@@ -701,3 +701,315 @@ Each entry records a request this agent handled, the findings or outcome it retu
   "basis": "tier-default"
 }
 ```
+
+### 2026-11-29T23:59:03Z Coordinator hand-off, turn 30
+
+* Turn: 30
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Researcher.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T00:06:14Z Coordinator hand-off, turn 31
+
+* Turn: 31
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Lead.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T00:15:58Z Coordinator hand-off, turn 32
+
+* Turn: 32
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Functional Planner.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T00:28:31Z Coordinator hand-off, turn 33
+
+* Turn: 33
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Reviewer.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T00:43:51Z Coordinator hand-off, turn 34
+
+* Turn: 34
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `decisions.md`, `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T00:56:20Z Coordinator hand-off, turn 35
+
+* Turn: 35
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:03:42Z Coordinator hand-off, turn 36
+
+* Turn: 36
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `decisions.md`, `state.json`, `consumption.md`, `history/Functional Planner.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:06:10Z Coordinator hand-off, turn 37
+
+* Turn: 37
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:11:13Z Coordinator hand-off, turn 38
+
+* Turn: 38
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `decisions.md`, `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:20:15Z Coordinator hand-off, turn 39
+
+* Turn: 39
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:28:06Z Coordinator hand-off, turn 40
+
+* Turn: 40
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:31:25Z Coordinator hand-off, turn 41
+
+* Turn: 41
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:35:06Z Coordinator hand-off, turn 42
+
+* Turn: 42
+* Request: Coordinator hand-off recorded deterministically through scripts/Write-SquadHandoff.ps1.
+* Deliverable: `state.json`, `consumption.md`, `history/Squad Backlog Executor.md`
+* Outcome: Recorded 1 dispatch entry and advanced state.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```

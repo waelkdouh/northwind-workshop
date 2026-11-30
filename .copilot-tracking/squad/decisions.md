@@ -51,3 +51,31 @@ Entries are appended below in chronological order. Each entry records the decisi
 
 * Permits Downstream Dispatch: yes (Ready-With-Gaps)
 * Blocking Gaps Outstanding: 0
+
+## Roster Expansion 2026-11-30T00:41:52.3788400+00:00
+
+* Run: azure-devops-publish-preview
+* Turn retained: 33
+* Added packs: (none)
+* Added roles: backlog-executor
+* Already present: (none)
+* Previous provenance: product
+* Provenance: product
+* Pack resources: (none)
+* Rationale: User confirmed adding the Squad Backlog Executor so the approved Azure DevOps publication can run behind the Impactful-Action Gate.
+* Accounting: no model or Scribe dispatch; consumption.md, consumption-sessions.json when present, state.json, rates, notifications, and history are preserved byte-for-byte.
+
+## 2026-11-30T00:43:51Z Approve publication of items.json 62e583953756 to waelconsulting/northwind-workshop (DEC-21 option A, no overrides)
+
+* Turn: 34
+* Rationale: User approved the hash-bound preview with defaults DEC-01..DEC-20 and DEC-21 A; roster expanded with Squad Backlog Executor; approval released the Impactful-Action Gate for pilot batch B0 only, later batches wait for a proceed after the pilot read-back.
+
+## 2026-11-30T01:03:42Z Escape angle brackets in ADO descriptions and acceptance criteria; re-issue payload as items-v2.json c08ea70a483d
+
+* Turn: 36
+* Rationale: Azure DevOps strips angle-bracket tokens even inside code spans (EP-AZ-05 id 122 lost <yyyymmdd>). User chose to escape < and > as &lt; and &gt; in 22 affected items, correct item 122 and approve the v2 hash by that answer.
+
+## 2026-11-30T01:11:13Z Accept ADO storing double quotes as &quot; and continue all batches
+
+* Turn: 38
+* Rationale: User chose accept after item 130 showed Azure DevOps encodes double quotes (75 items, 228 quotes); tolerance rule covers quote entity, tag re-sorting, verified lt/gt entity round trip and process defaults; any other difference stops the batch.

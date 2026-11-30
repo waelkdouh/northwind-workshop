@@ -247,3 +247,51 @@ Each entry records a request this agent handled, the findings or outcome it retu
   "basis": "tier-default"
 }
 ```
+
+### 2026-11-30T00:15:58Z Build the exact review-only preview of the Azure DevOps publication of the appro
+
+* Turn: 32
+* Request: Build the exact review-only preview of the Azure DevOps publication of the approved releases
+* Deliverable: `.copilot-tracking/plans/2026-11-29/azure-devops-publish-preview-summary.md`
+* Outcome: 232-item preview (27/58/147), 465 acceptance criteria, 62 document links; checks C-01..C-18 pass; no tracker writes
+
+#### Consumption
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 35,
+  "input_tokens": 1134000,
+  "cached_tokens": 4536000,
+  "cache_write_tokens": 264000,
+  "output_tokens": 70000,
+  "basis": "tier-default"
+}
+```
+
+### 2026-11-30T01:03:42Z Re-issue the approved publication payload with escaped angle-bracket tokens afte
+
+* Turn: 36
+* Request: Re-issue the approved publication payload with escaped angle-bracket tokens after Azure DevOps stripped them
+* Deliverable: `.copilot-tracking/plans/2026-11-29/azure-devops-publish-preview-v2-notes.md`
+* Outcome: items-v2.json sha256 c08ea70a483d15626557a0f712f7c4017790c3ccf50b0455bd4d883be700ade7; 22 items affected; checks pass; generator script run by the coordinator and one false C-17 FAIL (ordered-dict compare) fixed
+
+#### Consumption
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 35,
+  "input_tokens": 1134000,
+  "cached_tokens": 4536000,
+  "cache_write_tokens": 264000,
+  "output_tokens": 70000,
+  "basis": "tier-default"
+}
+```
