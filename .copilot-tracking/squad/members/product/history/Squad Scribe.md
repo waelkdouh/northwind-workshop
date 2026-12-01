@@ -1013,3 +1013,10 @@ Each entry records a request this agent handled, the findings or outcome it retu
   "basis": "tier-default"
 }
 ```
+
+### 2026-12-01T19:37:17.9411180+00:00 Federation promotion
+
+* Turn: 43
+* Request: Promote the existing single squad into a federation.
+* Deliverable: federation state
+* Outcome: Deterministic coordinator transaction; no model or Scribe dispatch and no added consumption.
