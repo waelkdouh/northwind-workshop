@@ -1,13 +1,15 @@
 {
   "schemaVersion": "1.3",
-  "updated": "2026-12-02T01:37:16.8038540\u002B00:00",
-  "turn": 2,
-  "mode": "interactive",
+  "updated": "2026-12-02T05:34:41Z",
+  "turn": 3,
+  "mode": "autopilot",
   "subSquads": [
     "product",
     "azure-migration"
   ],
-  "activeSubSquads": [],
+  "activeSubSquads": [
+    "azure-migration"
+  ],
   "openEscalations": [],
   "currentRun": {
     "sessionModel": "auto",

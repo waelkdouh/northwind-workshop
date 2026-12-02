@@ -1,15 +1,17 @@
 {
   "schemaVersion": "1.4",
-  "updated": "2026-12-02T01:37:14.5719350+00:00",
-  "turn": 1,
-  "mode": "interactive",
-  "activeRoles": [],
+  "updated": "2026-12-02T05:30:17Z",
+  "turn": 17,
+  "mode": "autopilot",
+  "activeRoles": [
+    "Squad Reviewer"
+  ],
   "openEscalations": [],
   "currentRun": {
     "sessionModel": "auto",
     "modelOverrides": {},
-    "estCostUsd": 0.2035,
-    "estCreditsTotal": 20.35,
+    "estCostUsd": 41.2139,
+    "estCreditsTotal": 4121.39,
     "costPreflight": {
       "runId": "",
       "roundId": "",
