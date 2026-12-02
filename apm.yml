@@ -1,0 +1,26 @@
+name: northwind-workshop
+version: 1.0.0
+description: APM project for northwind-workshop
+author: Wael Kdouh
+# Which agent platforms to deploy to.
+# Resolution order: --target flag > this field > auto-detect from filesystem.
+# Accepted values: agent-skills, antigravity, claude, codex, copilot, cursor, gemini, grok-build, kiro, opencode, vscode, windsurf
+targets:
+  - copilot
+dependencies:
+  apm:
+    - microsoft/azure-skills/.github/plugins/azure-cost/skills/cost-estimation#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/.github/plugins/azure-cost/skills/cost-optimization#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/.github/plugins/azure-cost/skills/cost-analysis#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/.github/plugins/azure-cost/skills/cost-governance#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-diagnostics#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-compliance#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-resource-lookup#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-resource-visualizer#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-reliability#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-quotas#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-cloud-migrate#65922d293cba61a40d5edf61a9eb4b6b0e799788
+    - microsoft/azure-skills/skills/azure-upgrade#65922d293cba61a40d5edf61a9eb4b6b0e799788
+  mcp: []
+includes: auto
+scripts: {}

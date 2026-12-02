@@ -1,20 +1,19 @@
 {
   "schemaVersion": "1.3",
-  "updated": "2026-12-01T19:37:17.9411180+00:00",
-  "turn": 1,
+  "updated": "2026-12-02T01:37:16.8038540\u002B00:00",
+  "turn": 2,
   "mode": "interactive",
   "subSquads": [
-    "product"
+    "product",
+    "azure-migration"
   ],
-  "activeSubSquads": [
-    "product"
-  ],
+  "activeSubSquads": [],
   "openEscalations": [],
   "currentRun": {
     "sessionModel": "auto",
     "modelOverrides": {},
-    "estCostUsd": 78.7701,
-    "estCreditsTotal": 7877.01,
+    "estCostUsd": 79.1771,
+    "estCreditsTotal": 7917.71,
     "costPreflight": {
       "runId": "",
       "roundId": "",
@@ -33,11 +32,6 @@
   },
   "notify": {
     "approvalChannel": "in-chat",
-    "enabled": false,
-    "email": "",
-    "github": {
-      "handle": "",
-      "repo": ""
-    }
+    "enabled": false
   }
 }
