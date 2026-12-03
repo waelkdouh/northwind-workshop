@@ -6,7 +6,10 @@
 
 How to run (Graphviz must be installed, for example `brew install graphviz`):
 
-    uv run --with "diagrams>=0.25.1" python docs/architecture/low-level-design.py
+    python3 -m venv .venv-diagrams && .venv-diagrams/bin/pip install "diagrams>=0.25.1"
+    .venv-diagrams/bin/python docs/architecture/low-level-design.py
+
+(`uv run --with "diagrams>=0.25.1" python docs/architecture/low-level-design.py` also works.)
 
 It writes low-level-design.png and low-level-design.svg next to this script,
 whatever the current directory is (ES-38, ES-08). The StockPilot exchange sequence
@@ -20,6 +23,8 @@ rows of the resource table in low-level-design.md.
 """
 
 from pathlib import Path
+
+from embed_svg_icons import embed_icons
 
 from diagrams import Cluster, Diagram, Edge
 from diagrams.azure.appservices import AppServicePlans, AppServices
@@ -202,3 +207,6 @@ with Diagram(
     vault >> Edge(color=OPS, style="dotted") >> workspace
     gateway >> Edge(color=OPS, style="dotted") >> workspace
     workspace >> Edge(color=OPS) >> alerts
+
+# Graphviz links icons by absolute path; embed them so the SVG is self-contained.
+embed_icons(OUTPUT.with_suffix(".svg"))

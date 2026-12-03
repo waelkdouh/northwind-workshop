@@ -19,6 +19,7 @@
 | [decisions/README.md](decisions/README.md) | Index of the decision records ADR-001 to ADR-016 (all Proposed) |
 | [decisions/adr-001-web-hosting-platform.md](decisions/adr-001-web-hosting-platform.md) to [decisions/adr-016-secrets-and-key-vault.md](decisions/adr-016-secrets-and-key-vault.md) | One decision record per decision (16 files, `adr-001` to `adr-016`) |
 | [high-level-design.py](high-level-design.py) | Generator for the high-level diagram (edge labels moved off the cluster titles, 2026-12-01) |
+| [embed_svg_icons.py](embed_svg_icons.py) | Helper the three scripts call after rendering: embeds the icon PNGs in each SVG as base64 so the SVG is self-contained (2026-12-03) |
 | [low-level-design.py](low-level-design.py) | Generator for the low-level diagram (network, private endpoints, identities, both VPN connections) |
 | [low-level-design-exchange.py](low-level-design-exchange.py) | Generator for the StockPilot exchange sequence diagram |
 | `high-level-design.png`, `.svg`, `low-level-design.png`, `.svg`, `low-level-design-exchange.png`, `.svg` | Generated outputs, committed next to the scripts (ES-38). **Not present yet** (see below) |
@@ -66,7 +67,7 @@ python3 -m venv .venv-diagrams
 .venv-diagrams/bin/python docs/architecture/low-level-design-exchange.py
 ```
 
-Do not commit the virtual environment. Known cosmetic point: in the low-level picture a few edges pass close to node text. The earlier syntax and class-name checks (61 imported names, none missing against release 0.25.1) were not re-run separately; the successful render confirms every import resolves.
+Do not commit the virtual environment. The SVG files embed their icons (the scripts call `embed_svg_icons.py` after rendering); without that step Graphviz links each icon by an absolute path inside the Python environment, and the SVG shows no icons once that environment is gone. Known cosmetic point: in the low-level picture a few edges pass close to node text. The earlier syntax and class-name checks (61 imported names, none missing against release 0.25.1) were not re-run separately; the successful render confirms every import resolves.
 
 ## Naming and folder conventions (differences from the plan, with reason)
 

@@ -6,7 +6,10 @@
 
 How to run (Graphviz must be installed, for example `brew install graphviz`):
 
-    uv run --with "diagrams>=0.25.1" python docs/architecture/low-level-design-exchange.py
+    python3 -m venv .venv-diagrams && .venv-diagrams/bin/pip install "diagrams>=0.25.1"
+    .venv-diagrams/bin/python docs/architecture/low-level-design-exchange.py
+
+(`uv run --with "diagrams>=0.25.1" python docs/architecture/low-level-design-exchange.py` also works.)
 
 It writes low-level-design-exchange.png and low-level-design-exchange.svg next to this
 script, whatever the current directory is (ES-38, ES-08).
@@ -18,6 +21,8 @@ US-AZ-009, US-AZ-035 to US-AZ-039.
 """
 
 from pathlib import Path
+
+from embed_svg_icons import embed_icons
 
 from diagrams import Cluster, Diagram, Edge
 from diagrams.azure.compute import FunctionApps
@@ -118,3 +123,6 @@ with Diagram(
     export_timer >> Edge(label="E6 heartbeat event", color=OPS) >> insights
     import_timer >> Edge(label="I4 heartbeat event", color=OPS) >> insights
     insights >> Edge(color=OPS) >> alerts
+
+# Graphviz links icons by absolute path; embed them so the SVG is self-contained.
+embed_icons(OUTPUT.with_suffix(".svg"))
