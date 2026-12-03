@@ -82,7 +82,7 @@ Out of scope for this stage: the portal (BA-02), claims (BA-03), customer identi
 
 ![High-level design: Order Desk on Azure](high-level-design.png)
 
-*Generated from [high-level-design.py](high-level-design.py) (ES-38). The first render is pending until the environment can download the `diagrams` library; the picture appears here once the coordinator has committed the PNG and SVG (see the [README](README.md)).*
+*Generated from [high-level-design.py](high-level-design.py) (ES-38). Rendered 2026-12-03 with `diagrams` 0.25.1 and Graphviz (see the [README](README.md)).*
 
 How to read it: blue arrows are staff sign-in, green arrows are data inside Azure, orange arrows are the StockPilot files, purple arrows are the one-off copy from Lyon, grey arrows are monitoring and secrets. Production names are shown; the test environment has the same shape with `tst` and smaller sizes.
 

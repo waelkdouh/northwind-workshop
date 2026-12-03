@@ -18,7 +18,7 @@ Rule used in every table (ES-02, ES-03, ES-04): a row ends with its sources; a v
 
 ## 1. Diagrams
 
-The pictures are generated from the scripts next to this file (ES-38). The first render is pending until the library can be downloaded (see [README](README.md)); the links below work once the coordinator has committed the files.
+The pictures are generated from the scripts next to this file (ES-38). Rendered 2026-12-03 with `diagrams` 0.25.1 and Graphviz (see [README](README.md)).
 
 | Picture | Script | What it shows |
 |---|---|---|
@@ -540,6 +540,8 @@ The full lists are in the HLD (sections 11 and 12). The ones that can still chan
 | Item | Source | Resolution | Files changed |
 |---|---|---|---|
 | SFTP-key edge label collides with the VNet cluster label | Coordinator request | Removed the "SFTP key" label (the vault node text now says "SFTP key (read by the exchange)"); also removed the "telemetry, run heartbeat" label that landed on the same title (the Application Insights node text carries it); VNet and subscription cluster titles right-justified; Entra sign-in edge label shortened. In `low-level-design.py` the three identical "diagnostic settings" labels became one; in `low-level-design-exchange.py` the "IPsec tunnel" label moved into the gateway node text. **Verification status (corrected, review fix F-04):** the scripts were syntax-checked (`python3 -m py_compile`) and their `diagrams.*` class names checked against the library source, release 0.25.1; **layout previews were made in scratch folders outside the repository, from earlier versions of the scripts; the current scripts have not been rendered anywhere, and no preview output was copied into the repository; the official render is pending** (the coordinator renders it when the network allows). No layout test claim is made for the current scripts. Residual cosmetic risk: a few edge lines may pass near node text in the low-level picture | `high-level-design.py`, `low-level-design.py`, `low-level-design-exchange.py` |
+
+**Update 2026-12-03:** the three scripts were rendered with `python3` from a virtual environment (`pip install "diagrams>=0.25.1"`, Graphviz `dot`); the six PNG and SVG files are committed next to the scripts. The "not rendered" statements in this section and in 17.6 describe the state before that date. In the low-level picture a few edges still pass close to node text (cosmetic).
 
 ### 17.5 New or changed OPEN items (ES-04)
 

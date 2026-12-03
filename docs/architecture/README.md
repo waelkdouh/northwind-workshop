@@ -6,7 +6,7 @@
 | Location | `docs/architecture/` (ES-08) |
 | Date / stage | 2026-12-01, target architecture (high-level and low-level design, decision records, diagram scripts), `depth=quick`; reconciled 2026-12-01 (LLD section 17); review fixes 2026-12-01 (LLD section 17.6) |
 | Rules applied | ES-02 (sources), ES-03 (assumptions), ES-04 (open items), ES-20 to ES-26 (Azure), ES-38 (diagrams) |
-| Status | Draft for review - decision records are Proposed; **the first render of the diagrams is pending** (see below) |
+| Status | Draft for review - decision records are Proposed; diagrams rendered 2026-12-03 (see below) |
 
 ## Files
 
@@ -42,7 +42,7 @@ Each command writes a PNG and an SVG next to the script, from any working direct
 
 ## Reconciliation 2026-12-01
 
-The design was reconciled with the migration plan, the application-changes list, the Bicep and the cost estimate (`depth=quick`; ADRs stay Proposed). The table of items, sources, resolutions and files changed is **LLD section 17**. The headline changes: BACPAC is the copy method (DMS dropped unless a temporary SQL login is accepted, OPEN); the copy-time gate uses the slowest rehearsal copy; the cut-over target is Sunday 30 May 2027 (decision: Marc Dubois); `dbo.ExchangeFile` is created and seeded at cut-over; a visible Azure restore point is required before the 11:00 point of no return; rollback keeps order numbers; serverless in prd (option A2) is struck; `/health` must not query the database in `tst`; the HLD carries the priced verdict (base EUR 1,133, low 1,024, high 1,458 a month, PASS / PASS / MIXED against 1,350, portal cost not included). Three label collisions in the diagram scripts were removed. **Verification status (review fix F-04):** the scripts were syntax-checked and their class names checked against the library source 0.25.1; layout previews were made in scratch folders outside the repository from earlier versions of the scripts; the current scripts have not been rendered (no output copied here); **the official render is pending**. See also "Review fixes 2026-12-01" below.
+The design was reconciled with the migration plan, the application-changes list, the Bicep and the cost estimate (`depth=quick`; ADRs stay Proposed). The table of items, sources, resolutions and files changed is **LLD section 17**. The headline changes: BACPAC is the copy method (DMS dropped unless a temporary SQL login is accepted, OPEN); the copy-time gate uses the slowest rehearsal copy; the cut-over target is Sunday 30 May 2027 (decision: Marc Dubois); `dbo.ExchangeFile` is created and seeded at cut-over; a visible Azure restore point is required before the 11:00 point of no return; rollback keeps order numbers; serverless in prd (option A2) is struck; `/health` must not query the database in `tst`; the HLD carries the priced verdict (base EUR 1,133, low 1,024, high 1,458 a month, PASS / PASS / MIXED against 1,350, portal cost not included). Three label collisions in the diagram scripts were removed. **Verification status (review fix F-04):** the scripts were syntax-checked and their class names checked against the library source 0.25.1; layout previews were made in scratch folders outside the repository from earlier versions of the scripts; the scripts were then rendered on 2026-12-03 (see "Render status"). See also "Review fixes 2026-12-01" below.
 
 ## Review fixes 2026-12-01
 
@@ -52,9 +52,21 @@ The review `azure-r1-review.md` was answered finding by finding; the table (find
 
 The request behind this folder was a **full-move plan for the release tagged `azure-r1`**, so the design covers the whole move. **`azure-r1` itself delivers the `tst` foundation (stories `US-AZ-001` to `US-AZ-025`, `docs/product/releases/azure-r1.md`).** The design **carries forward** data and integration to `azure-r2` and the `prd` build and cut-over to `azure-r3`. **That extension beyond the approved r1 is PROPOSED input for r2 and r3; it is not an approved change to the r1 release file** (`docs/product/` was not edited). **OPEN DO-26** (owner Lena Varga, with Ahmed Benali): decide whether the r2 and r3 release files adopt it (HLD sections 1 and 12).
 
-## Pending: first render
+## Render status
 
-**The first render is still pending.** The coordinator renders the three diagrams with `uv run --with "diagrams>=0.25.1"` once the network allows (the package host `files.pythonhosted.org` is blocked in the stage environment), commits the PNG and SVG files and updates this note. Until then the image links in the design documents show no picture. The scripts were syntax-checked (`python3 -m py_compile` passed for all three) and every `diagrams.*` import was checked against the library source (release 0.25.1, 61 names, none missing) in the earlier reconcile pass; **the 2026-12-01 review-fix pass edited no script and did not re-run those checks or render anything.** Layout previews were made only in scratch folders outside the repository, from earlier versions of the scripts; the current scripts have not been rendered.
+**Rendered on 2026-12-03.** The three scripts were run with `python3` from a virtual environment (Python 3.14, `pip install "diagrams>=0.25.1"`, which installed diagrams 0.25.1 and graphviz 0.20.3; Graphviz 16.1.1 `dot` on the PATH). Each wrote its PNG and SVG next to itself: `high-level-design`, `low-level-design` and `low-level-design-exchange`. The earlier `uv` route failed because `files.pythonhosted.org` was unreachable.
+
+To regenerate (Graphviz installed, for example `brew install graphviz`):
+
+```
+python3 -m venv .venv-diagrams
+.venv-diagrams/bin/pip install "diagrams>=0.25.1"
+.venv-diagrams/bin/python docs/architecture/high-level-design.py
+.venv-diagrams/bin/python docs/architecture/low-level-design.py
+.venv-diagrams/bin/python docs/architecture/low-level-design-exchange.py
+```
+
+Do not commit the virtual environment. Known cosmetic point: in the low-level picture a few edges pass close to node text. The earlier syntax and class-name checks (61 imported names, none missing against release 0.25.1) were not re-run separately; the successful render confirms every import resolves.
 
 ## Naming and folder conventions (differences from the plan, with reason)
 
