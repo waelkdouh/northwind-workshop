@@ -19,6 +19,17 @@ namespace Northwind.OrderDesk.Core.Services
         {
         }
 
+        public OrderService(IOrderRepository orders, PricingService pricing, IErrorLogger logger, IBusinessClock clock)
+            : this(orders, pricing, logger, ClockFunc(clock))
+        {
+        }
+
+        private static Func<DateTime> ClockFunc(IBusinessClock clock)
+        {
+            if (clock == null) throw new ArgumentNullException("clock");
+            return () => clock.Now;
+        }
+
         public OrderService(IOrderRepository orders, PricingService pricing, IErrorLogger logger, Func<DateTime> clock)
         {
             if (orders == null) throw new ArgumentNullException("orders");

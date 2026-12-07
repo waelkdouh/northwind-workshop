@@ -1,29 +1,34 @@
 using System;
 using System.Collections.Generic;
-using System.Configuration;
 using System.Data;
-using System.Data.SqlClient;
+using Microsoft.Data.SqlClient;
+using Northwind.OrderDesk.Core.Configuration;
 using Northwind.OrderDesk.Core.Domain;
 
 namespace Northwind.OrderDesk.Core.Data
 {
     /// <summary>
-    /// ADO.NET data access for the NorthwindOrders database on NWSQL01.
-    /// The connection string "OrderDesk" is read from Web.config (Integrated Security).
+    /// ADO.NET data access for the NorthwindOrders database.
+    /// The connection string "ConnectionStrings:OrderDesk" holds the server and database only; the access token
+    /// comes from an <see cref="IAccessTokenProvider"/> (see <see cref="SqlConnectionFactory"/>).
     /// </summary>
     public class SqlOrderDeskStore : IOrderRepository, IProductCatalog, IPriceAgreementSource
     {
-        private readonly string _connectionString;
+        private readonly SqlConnectionFactory _connections;
 
-        public SqlOrderDeskStore()
+        public SqlOrderDeskStore(string connectionString, IAccessTokenProvider tokenProvider, OrderDeskOptions options = null)
+            : this(new SqlConnectionFactory(
+                connectionString,
+                tokenProvider,
+                options == null ? (bool?)null : options.SqlEncrypt,
+                options == null ? (bool?)null : options.SqlTrustServerCertificate))
         {
-            var setting = ConfigurationManager.ConnectionStrings["OrderDesk"];
-            if (setting == null)
-            {
-                throw new ConfigurationErrorsException("Connection string 'OrderDesk' is missing from Web.config.");
-            }
+        }
 
-            _connectionString = setting.ConnectionString;
+        public SqlOrderDeskStore(SqlConnectionFactory connections)
+        {
+            if (connections == null) throw new ArgumentNullException("connections");
+            _connections = connections;
         }
 
         public Order GetOrder(int orderId)
@@ -265,7 +270,7 @@ namespace Northwind.OrderDesk.Core.Data
 
         private SqlConnection Open()
         {
-            var connection = new SqlConnection(_connectionString);
+            var connection = _connections.Create();
             connection.Open();
             return connection;
         }

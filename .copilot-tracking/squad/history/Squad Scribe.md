@@ -123,3 +123,51 @@ description: Append-only orchestration history
   "basis": "tier-default"
 }
 ```
+
+### 2026-12-07T02:24:15Z Federation coordinator, turn 6
+
+* Turn: 6
+* Request: Federation routing of dotnet-r1 modernization to dotnet-modernization (explicit squad= target, routing=off)
+* Deliverable: federation state (decisions.md, history/dotnet-modernization.md, state.json)
+* Outcome: Coordinator overhead; the scripted federation handoff refused (exit 2, cold reconciliation required) and the cold federation write followed. Estimator floor, not measured or billed telemetry.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```
+
+### 2026-12-07T02:24:15Z Squad Scribe cold federation root write, turn 6
+
+* Turn: 6
+* Request: Cold federation root write after Write-SquadFederationHandoff.ps1 exited 2 (prior federation totals do not cover baseline member totals)
+* Deliverable: federation state (decisions.md, history/dotnet-modernization.md, history/Squad Scribe.md, state.json); no member file touched
+* Outcome: Root re-summed from the verified member totals plus helper-priced root orchestration overhead. Estimator floor, not measured or billed telemetry.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "claude-haiku-5.5",
+  "model_source": "agent-pinned",
+  "priced_as": "Claude Haiku 5.5",
+  "model_tier": "fast",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "estimated"
+}
+```

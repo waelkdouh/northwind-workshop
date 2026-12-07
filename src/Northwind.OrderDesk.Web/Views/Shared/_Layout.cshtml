@@ -9,7 +9,15 @@
 <body>
     <header>
         <a href="@Url.Action("Index", "Home")">Northwind Order Desk</a>
-        <span>@User.Identity.Name</span>
+        <span>
+            @User.Identity.Name
+            @if (User.Identity.IsAuthenticated)
+            {
+                <form asp-controller="Account" asp-action="SignOut" method="post" style="display:inline">
+                    <button type="submit">Sign out</button>
+                </form>
+            }
+        </span>
     </header>
     <main>
         @if (TempData["Message"] != null)

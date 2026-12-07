@@ -1,5 +1,4 @@
 using System;
-using System.Configuration;
 using System.Globalization;
 using System.IO;
 
@@ -9,20 +8,16 @@ namespace Northwind.OrderDesk.Core.Invoices
     /// Reads invoice PDFs written by the finance system to the invoice share.
     /// Path layout: {InvoiceSharePath}\{year}\{invoiceNumber}.pdf
     /// </summary>
-    public class InvoiceStore
+    public class InvoiceStore : IInvoiceStore
     {
         private readonly string _sharePath;
 
-        public InvoiceStore()
-            : this(ConfigurationManager.AppSettings["InvoiceSharePath"])
-        {
-        }
-
+        /// <param name="sharePath">The invoice share, from setting OrderDesk:InvoiceSharePath.</param>
         public InvoiceStore(string sharePath)
         {
             if (string.IsNullOrWhiteSpace(sharePath))
             {
-                throw new ConfigurationErrorsException("appSettings 'InvoiceSharePath' is not configured.");
+                throw new InvalidOperationException("Setting 'OrderDesk:InvoiceSharePath' is not configured.");
             }
 
             _sharePath = sharePath;

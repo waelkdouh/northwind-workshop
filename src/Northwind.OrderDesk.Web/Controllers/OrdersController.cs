@@ -1,60 +1,96 @@
 using System;
-using System.Configuration;
-using System.Globalization;
-using System.Web.Mvc;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Options;
+using Northwind.OrderDesk.Core.Configuration;
+using Northwind.OrderDesk.Core.Data;
 using Northwind.OrderDesk.Core.Domain;
-using Northwind.OrderDesk.Web.Infrastructure;
+using Northwind.OrderDesk.Core.Drafts;
+using Northwind.OrderDesk.Core.Identity;
+using Northwind.OrderDesk.Core.Invoices;
+using Northwind.OrderDesk.Core.Services;
 using Northwind.OrderDesk.Web.Models;
 
 namespace Northwind.OrderDesk.Web.Controllers
 {
     public class OrdersController : Controller
     {
-        private const string DraftSessionKey = "DraftOrder";
+        /// <summary>CreatedBy / ChangedBy are NVARCHAR(100) (US-NET-020 AC3).</summary>
+        private const int AuditNameMaxLength = 100;
 
-        public ActionResult Index(int customerId)
+        private readonly IOrderRepository _orders;
+        private readonly OrderService _orderService;
+        private readonly IInvoiceStore _invoices;
+        private readonly IDraftOrderStore _drafts;
+        private readonly IUserContext _user;
+        private readonly IBusinessClock _clock;
+        private readonly OrderDeskOptions _options;
+
+        public OrdersController(
+            IOrderRepository orders,
+            OrderService orderService,
+            IInvoiceStore invoices,
+            IDraftOrderStore drafts,
+            IUserContext user,
+            IBusinessClock clock,
+            IOptions<OrderDeskOptions> options)
         {
-            var store = ServiceFactory.CreateStore();
-            var customer = store.GetCustomer(customerId);
+            _orders = orders;
+            _orderService = orderService;
+            _invoices = invoices;
+            _drafts = drafts;
+            _user = user;
+            _clock = clock;
+            _options = options.Value;
+        }
+
+        public IActionResult Index(int customerId)
+        {
+            var customer = _orders.GetCustomer(customerId);
             if (customer == null)
             {
-                return HttpNotFound();
+                return NotFound();
             }
 
-            var months = int.Parse(ConfigurationManager.AppSettings["OrderHistoryMonths"], CultureInfo.InvariantCulture);
+            var months = _options.OrderHistoryMonths.Value;
             var model = new OrderListViewModel
             {
                 Customer = customer,
                 HistoryMonths = months,
-                Orders = store.GetOrdersForCustomer(customerId, DateTime.Today.AddMonths(-months))
+                Orders = _orders.GetOrdersForCustomer(customerId, _clock.Today.AddMonths(-months))
             };
             return View(model);
         }
 
-        public ActionResult Details(int id)
+        public IActionResult Details(int id)
         {
-            var order = ServiceFactory.CreateStore().GetOrder(id);
+            var order = _orders.GetOrder(id);
             if (order == null)
             {
-                return HttpNotFound();
+                return NotFound();
             }
 
             return View(order);
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Copy(int id, int customerId)
+        public IActionResult Copy(int id, int customerId)
         {
-            var store = ServiceFactory.CreateStore();
-            var draft = ServiceFactory.CreateOrderService(store).CopyOrder(id, customerId);
-            Session[DraftSessionKey] = draft;
+            var key = _user.UserName;
+            if (string.IsNullOrWhiteSpace(key))
+            {
+                TempData["Message"] = NoNameMessage;
+                return RedirectToAction("Index", "Home");
+            }
+
+            var draft = _orderService.CopyOrder(id, customerId);
+            _drafts.Save(key, draft);
             return RedirectToAction("Draft");
         }
 
-        public ActionResult Draft()
+        [HttpGet]
+        public IActionResult Draft()
         {
-            var draft = Session[DraftSessionKey] as Order;
+            var draft = _drafts.Get(_user.UserName);
             if (draft == null)
             {
                 return RedirectToAction("Index", "Home");
@@ -64,13 +100,20 @@ namespace Northwind.OrderDesk.Web.Controllers
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult Draft(DraftOrderInput input)
+        public IActionResult Draft(DraftOrderInput input)
         {
-            var draft = Session[DraftSessionKey] as Order;
+            var key = _user.UserName;
+            var draft = _drafts.Get(key);
             if (draft == null)
             {
                 return RedirectToAction("Index", "Home");
+            }
+
+            string problem;
+            if (!IsValidAuditName(key, out problem))
+            {
+                ModelState.AddModelError(string.Empty, problem);
+                return View(draft);
             }
 
             for (var i = 0; i < draft.Lines.Count && i < input.Quantities.Count; i++)
@@ -85,27 +128,34 @@ namespace Northwind.OrderDesk.Web.Controllers
 
             try
             {
-                var store = ServiceFactory.CreateStore();
-                var saved = ServiceFactory.CreateOrderService(store).Submit(draft, input.Channel, User.Identity.Name);
-                Session.Remove(DraftSessionKey);
+                var saved = _orderService.Submit(draft, input.Channel, key);
+                _drafts.Remove(key);
                 TempData["Message"] = "Order " + saved.OrderNumber + " was created.";
                 return RedirectToAction("Details", new { id = saved.Id });
             }
             catch (InvalidOperationException ex)
             {
+                // The old session object kept the edits after a refused submit; keep them in the store too.
+                _drafts.Save(key, draft);
                 ModelState.AddModelError(string.Empty, ex.Message);
                 return View(draft);
             }
         }
 
         [HttpPost]
-        [ValidateAntiForgeryToken]
-        public ActionResult ChangeStatus(int id, OrderStatus status)
+        public IActionResult ChangeStatus(int id, OrderStatus status)
         {
-            var store = ServiceFactory.CreateStore();
+            var user = _user.UserName;
+            string problem;
+            if (!IsValidAuditName(user, out problem))
+            {
+                TempData["Message"] = problem;
+                return RedirectToAction("Details", new { id });
+            }
+
             try
             {
-                ServiceFactory.CreateOrderService(store).ChangeStatus(id, status, User.Identity.Name);
+                _orderService.ChangeStatus(id, status, user);
             }
             catch (InvalidOperationException ex)
             {
@@ -115,21 +165,41 @@ namespace Northwind.OrderDesk.Web.Controllers
             return RedirectToAction("Details", new { id });
         }
 
-        public ActionResult Invoice(int id)
+        public IActionResult Invoice(int id)
         {
-            var order = ServiceFactory.CreateStore().GetOrder(id);
+            var order = _orders.GetOrder(id);
             if (order == null || order.Status != OrderStatus.Delivered || string.IsNullOrEmpty(order.InvoiceNumber))
             {
-                return HttpNotFound();
+                return NotFound();
             }
 
-            var stream = ServiceFactory.CreateInvoiceStore().OpenInvoice(order.InvoiceNumber, order.OrderDate);
+            var stream = _invoices.OpenInvoice(order.InvoiceNumber, order.OrderDate);
             if (stream == null)
             {
-                return HttpNotFound();
+                return NotFound();
             }
 
             return File(stream, "application/pdf", order.InvoiceNumber + ".pdf");
+        }
+
+        private const string NoNameMessage = "Your sign-in has no user name, so nothing was saved.";
+
+        private static bool IsValidAuditName(string name, out string problem)
+        {
+            if (string.IsNullOrWhiteSpace(name))
+            {
+                problem = NoNameMessage;
+                return false;
+            }
+
+            if (name.Length > AuditNameMaxLength)
+            {
+                problem = "Your sign-in name is longer than " + AuditNameMaxLength + " characters, so nothing was saved.";
+                return false;
+            }
+
+            problem = null;
+            return true;
         }
     }
 }

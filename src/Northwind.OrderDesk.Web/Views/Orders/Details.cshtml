@@ -38,7 +38,7 @@
 {
     @Html.AntiForgeryToken()
     <label for="status">Change status</label>
-    @Html.DropDownList("status", EnumHelper.GetSelectList(typeof(OrderStatus)))
+    @Html.DropDownList("status", Html.GetEnumSelectList<OrderStatus>())
     <button type="submit">Apply</button>
 }
 <p>@Html.ActionLink("Back to customer orders", "Index", new { customerId = Model.CustomerId })</p>
