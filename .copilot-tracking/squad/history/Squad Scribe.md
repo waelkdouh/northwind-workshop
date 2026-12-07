@@ -75,3 +75,51 @@ description: Append-only orchestration history
   "basis": "estimated"
 }
 ```
+
+### 2026-12-06T22:23:56Z Squad Scribe cold federation root repair, turn 4
+
+* Turn: 4
+* Request: Human-approved cold federation root accounting repair (chat, 2026-12-06) so the root covers the registered member totals before the next Init/Expansion
+* Deliverable: federation state (decisions.md, history/Squad Scribe.md, state.json); no member file touched
+* Outcome: Root re-summed from the verified member totals (119.9840 USD / 11998.40 credits) plus recorded root orchestration overhead (0.4573 USD / 45.73 credits, folded from the three root blocks in this file) plus this dispatch's estimate (0.0748 USD / 7.48 credits). Root total 120.5161 USD / 12051.61 credits, previously 79.1771 USD / 7917.71 credits. The overhead and this dispatch are estimates, not measured or billed telemetry.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "claude-haiku-5.5",
+  "model_source": "agent-pinned",
+  "priced_as": "Claude Haiku 5.5",
+  "model_tier": "fast",
+  "internal_turns": 22,
+  "input_tokens": 360800,
+  "cached_tokens": 1443200,
+  "cache_write_tokens": 124000,
+  "output_tokens": 17600,
+  "basis": "estimated"
+}
+```
+
+### 2026-12-06T22:27:40.5070950+00:00 Federation expansion
+
+* Turn: 5
+* Request: Confirmed federation expansion
+* Deliverable: federation state
+* Outcome: Coordinator-only deterministic expansion; no Scribe dispatch.
+
+#### Consumption — Orchestration
+
+```json
+{
+  "model": "unknown",
+  "model_source": "unresolved",
+  "priced_as": "Claude Sonnet 4.6",
+  "model_tier": "default",
+  "internal_turns": 4,
+  "input_tokens": 15600,
+  "cached_tokens": 62400,
+  "cache_write_tokens": 24000,
+  "output_tokens": 3200,
+  "basis": "tier-default"
+}
+```

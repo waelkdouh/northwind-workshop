@@ -2,6 +2,194 @@ lockfile_version: '1'
 generated_at: '2026-12-01T22:14:21.409537+00:00'
 apm_version: 0.29.0
 dependencies:
+- repo_url: dotnet/skills
+  name: migrate-dotnet9-to-dotnet10
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/migrate-dotnet9-to-dotnet10
+  - .agents/skills/migrate-dotnet9-to-dotnet10/SKILL.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/aspnet-core-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/containers-interop-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/core-libraries-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/cryptography-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/csharp-compiler-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/efcore-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/extensions-hosting-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/sdk-msbuild-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/serialization-networking-dotnet9to10.md
+  - .agents/skills/migrate-dotnet9-to-dotnet10/references/winforms-wpf-dotnet9to10.md
+  deployed_file_hashes:
+    .agents/skills/migrate-dotnet9-to-dotnet10/SKILL.md: sha256:f3f6993993ff7b33df6ae8950b61ed4ab72bc2c053e099a1eb1d5a1452655ff9
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/aspnet-core-dotnet9to10.md: sha256:5d21ef7d5bf416628b4af58e6e06fb46954c5f37307ea8cfc013c0cf15cddb89
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/containers-interop-dotnet9to10.md: sha256:4f64e899e98fc4e9cc45b6fff6cffdb6fc732a684d0b40e0858e43f1f536c49b
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/core-libraries-dotnet9to10.md: sha256:76744765e0886d8ffa68b7852dbbd25c492eb37cd7c6820f2501bf567a79b517
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/cryptography-dotnet9to10.md: sha256:718e4accfcb5bb7f7ed38ad52b92a12e616c2bc2416b605ae1ced0468cbec022
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/csharp-compiler-dotnet9to10.md: sha256:a6a158726c4b98d89323fe3139368bcc0833404a636282732b0717a5b45ee8fa
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/efcore-dotnet9to10.md: sha256:8864ae3710386eae2d1ef7201ad067904b9f7f022fa2649c4541e8b561438488
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/extensions-hosting-dotnet9to10.md: sha256:6a762de960712fcd83f6bee173ee85db5e098d60d4e2a553c7fcf41322f28a7d
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/sdk-msbuild-dotnet9to10.md: sha256:ffcab567221a4a6439944be69f3e9d131e37b5f4afcfe4af377c7ef679155312
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/serialization-networking-dotnet9to10.md: sha256:8f935a471ea2da9c132763851bff73f9b011facd26255579bc0bf8448975bee5
+    .agents/skills/migrate-dotnet9-to-dotnet10/references/winforms-wpf-dotnet9to10.md: sha256:d82418368d9f0967a9d72606ec6270b040b74721f5255a644a43e31b42526658
+  content_hash: sha256:f833d36f55a7feb1a50fa8a47f8dedccedc248568e36792b01b16f78787e5cc0
+- repo_url: dotnet/skills
+  name: msbuild-modernization
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet-msbuild/skills/msbuild-modernization
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/msbuild-modernization
+  - .agents/skills/msbuild-modernization/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/msbuild-modernization/SKILL.md: sha256:5329062e9a28f072771f5a36b17a36c9c7db894ad32eb20dfe7bd3bb8370b74a
+  content_hash: sha256:a9cb711b0bb69b40c5948ffc26f4b645b214093550f1e92dc7fe4d114ffe3ef8
+- repo_url: dotnet/skills
+  name: migrate-vstest-to-mtp
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/migrate-vstest-to-mtp
+  - .agents/skills/migrate-vstest-to-mtp/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/migrate-vstest-to-mtp/SKILL.md: sha256:e4984767f47f06b9cdebdc14f001deb7116e0df2113f034c87d13fe30221a40d
+  content_hash: sha256:392061ac9f6b92f839031f6e0cce156676360c99c5cdb33055d64093f1fbec4c
+- repo_url: dotnet/skills
+  name: test-value-evidence
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet-test/skills/test-value-evidence
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/test-value-evidence
+  - .agents/skills/test-value-evidence/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/test-value-evidence/SKILL.md: sha256:25199cc2c189957da34fd9fa417c582a0033d75cfb1772b91caac7d4a135b634
+  content_hash: sha256:1d351dff7d6216fecb5456ebb89e89ed9779a13527d67be399d9ec644c24a216
+- repo_url: dotnet/skills
+  name: coverage-analysis
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet-test/skills/coverage-analysis
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/coverage-analysis
+  - .agents/skills/coverage-analysis/SKILL.md
+  - .agents/skills/coverage-analysis/references/guidelines.md
+  - .agents/skills/coverage-analysis/references/output-format.md
+  - .agents/skills/coverage-analysis/references/report-generation.md
+  - .agents/skills/coverage-analysis/references/setup-discovery.md
+  - .agents/skills/coverage-analysis/scripts/Compute-CrapScores.ps1
+  - .agents/skills/coverage-analysis/scripts/CoverageData.ps1
+  - .agents/skills/coverage-analysis/scripts/Extract-MethodCoverage.ps1
+  deployed_file_hashes:
+    .agents/skills/coverage-analysis/SKILL.md: sha256:ce960ce57da398846d219bd4e952fd9ad6b9772f3b17d544d9fb59bfd41603f4
+    .agents/skills/coverage-analysis/references/guidelines.md: sha256:1482e2cd12389047c7f1aa6e1c4420967aafc430b25156d9246b1147fedfe071
+    .agents/skills/coverage-analysis/references/output-format.md: sha256:6731a634c278988f9b9c0c83defb3dfe8574176b9ad34a74ce9207069db8ce75
+    .agents/skills/coverage-analysis/references/report-generation.md: sha256:f2583a688de77f950bc18446913531f603ca528839b35c3c394a77981eafd7bb
+    .agents/skills/coverage-analysis/references/setup-discovery.md: sha256:f3fadd68d68b67baa3c3c05d947a30a654223a157e9fd97edbe96aa8e266f9c6
+    .agents/skills/coverage-analysis/scripts/Compute-CrapScores.ps1: sha256:4bb24fea35e692cdf593781667989d1fb28c7327a76c7460eab4f6bc34813d21
+    .agents/skills/coverage-analysis/scripts/CoverageData.ps1: sha256:2ec0e439cd68bf3f291d45ca2da246090fb7b93f1e02141ef93fe177d208550f
+    .agents/skills/coverage-analysis/scripts/Extract-MethodCoverage.ps1: sha256:ed9f4e3d2dd4b99fcded11154f7b8600fbb8ba7a7128146a2d280a75eb933e33
+  content_hash: sha256:97ccb8dfdb202cfc1ea404153135bc94e40448ddcd9113a9226ba0f1f9bf06c7
+- repo_url: dotnet/skills
+  name: dotnet-breaking-changes
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet/skills/dotnet-breaking-changes
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/dotnet-breaking-changes
+  - .agents/skills/dotnet-breaking-changes/SKILL.md
+  - .agents/skills/dotnet-breaking-changes/references/internals-visible-to.md
+  - .agents/skills/dotnet-breaking-changes/references/multi-targeting.md
+  - .agents/skills/dotnet-breaking-changes/references/public-api.md
+  - .agents/skills/dotnet-breaking-changes/references/source-generation.md
+  deployed_file_hashes:
+    .agents/skills/dotnet-breaking-changes/SKILL.md: sha256:2dccf8ab440b6208557f0391bae7ac30cb5db9fcdd9c966e49541965eccdd2da
+    .agents/skills/dotnet-breaking-changes/references/internals-visible-to.md: sha256:ba039289233134c05aa1b5cc86c73dd8cf54e9281a7197b1a77cc493dda75652
+    .agents/skills/dotnet-breaking-changes/references/multi-targeting.md: sha256:d5b60d425020ce75d1cc9fc8c3138694016670eff6e0f5c5bc0ece683bb5e3d0
+    .agents/skills/dotnet-breaking-changes/references/public-api.md: sha256:38e9ba24036b69b9b19c7c50cf4a14723cd8f0968a8204a6a0a9b808693915a6
+    .agents/skills/dotnet-breaking-changes/references/source-generation.md: sha256:90cb491f2fa04d44a81f2a4f19305f602f4f1a3cb0a9cb27c72622e70944c0f5
+  content_hash: sha256:d0aed71c730bf1aa5f4e993eb2229dfdbece7e57d345d43a363d7e7f78e7045f
+- repo_url: dotnet/skills
+  name: csharp-refactoring
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet/skills/csharp-refactoring
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/csharp-refactoring
+  - .agents/skills/csharp-refactoring/SKILL.md
+  - .agents/skills/csharp-refactoring/references/operation-catalog.md
+  deployed_file_hashes:
+    .agents/skills/csharp-refactoring/SKILL.md: sha256:4d7ef3b0abc08f44940565ddc336041fbde95b116c1894ba93abd455a332488c
+    .agents/skills/csharp-refactoring/references/operation-catalog.md: sha256:94311ac23ea1098c130942084ceb07969f73790d59072c90b87967cbdc3b8dfa
+  content_hash: sha256:c9bba7479dc65efa72dd2cbf9f77a98ca36d05f9dc4b6b11e2245e5ca304caeb
+- repo_url: dotnet/skills
+  name: msbuild
+  host: github.com
+  resolved_commit: 2877c712edc20643b72f64e2983b168e6661d607
+  resolved_ref: 2877c712edc20643b72f64e2983b168e6661d607
+  version: unknown
+  virtual_path: plugins/dotnet/skills/msbuild
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/msbuild
+  - .agents/skills/msbuild/SKILL.md
+  - .agents/skills/msbuild/references/antipatterns/additional-antipatterns.md
+  - .agents/skills/msbuild/references/antipatterns/incremental-build-inputs-outputs.md
+  - .agents/skills/msbuild/references/antipatterns/private-assets.md
+  - .agents/skills/msbuild/references/binlog-failure-analysis.md
+  - .agents/skills/msbuild/references/binlog-generation.md
+  - .agents/skills/msbuild/references/build-perf-baseline.md
+  - .agents/skills/msbuild/references/build-perf-diagnostics.md
+  - .agents/skills/msbuild/references/copy-to-output-directory.md
+  - .agents/skills/msbuild/references/eval-performance.md
+  - .agents/skills/msbuild/references/extension-points.md
+  - .agents/skills/msbuild/references/incremental-build.md
+  - .agents/skills/msbuild/references/msbuild-antipatterns.md
+  deployed_file_hashes:
+    .agents/skills/msbuild/SKILL.md: sha256:21a2d7feed0edbe5e1e2c9be7938f0f77f4b779a8526c0c362c9100ef8a97fe2
+    .agents/skills/msbuild/references/antipatterns/additional-antipatterns.md: sha256:e86a52ded9a846f702def7a92003460ebb1b78a769b1da720b1947abbc524057
+    .agents/skills/msbuild/references/antipatterns/incremental-build-inputs-outputs.md: sha256:361f23ef4cd84da9f8bf875151b2b1df27e0a2ab3354b8b6728d88b94db131ad
+    .agents/skills/msbuild/references/antipatterns/private-assets.md: sha256:76ff2c88d729494b21fe3f12078b10e10ffcbc41857161defeb79487b97d829c
+    .agents/skills/msbuild/references/binlog-failure-analysis.md: sha256:11b3962a232ef18ac184be8a52c86de8b35f05e10a3bfc7d5f5b3396f707e5ca
+    .agents/skills/msbuild/references/binlog-generation.md: sha256:f6fc3dfbcb895b3cf5cc4c98dcacd76c3eaaab9d3b1a6e714a3bd596557df512
+    .agents/skills/msbuild/references/build-perf-baseline.md: sha256:7e45dbf46d1912bde691c2ff2e184d0ce7f1521c30f21658a730cee815ec52fb
+    .agents/skills/msbuild/references/build-perf-diagnostics.md: sha256:c715b1dfa297f898b45e893937e40d96e02f6f44c9c3f508dc4442c6dc7cc2f8
+    .agents/skills/msbuild/references/copy-to-output-directory.md: sha256:01409f41fd8df30189d544d82dd20556690e5b2c0f16993625f1492d7bff09b2
+    .agents/skills/msbuild/references/eval-performance.md: sha256:8a4eeb553ab4e43c9b2b19252fee41bd7a275fca4a8536920e99f9826cb00bdd
+    .agents/skills/msbuild/references/extension-points.md: sha256:d7f6f7068366f893eecaf43a02f6d7a4fe8e2dd4933140f789560d81c58b40a5
+    .agents/skills/msbuild/references/incremental-build.md: sha256:d5a177edfd5010837c799ec15d98930b43d28dd41b5095337a447bdef8236818
+    .agents/skills/msbuild/references/msbuild-antipatterns.md: sha256:841b9a256840ebfd822401c32ac53efdfb4e3ad5d7790863f8031a8da237924e
+  content_hash: sha256:2cd4aae04c9b74c5809d1303105623700936d54b6b71750816976a4e29b1a208
 - repo_url: microsoft/azure-skills
   name: cost-estimation
   host: github.com
@@ -2583,3 +2771,453 @@ deployments:
   - microsoft/azure-skills/.github/plugins/azure-cost/skills/cost-optimization
   active_owner: microsoft/azure-skills/.github/plugins/azure-cost/skills/cost-optimization
   content_hash: sha256:024209413eb686d2e86ea1d4a5a2859e109d4e807b062e133b76270331906763
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:ce960ce57da398846d219bd4e952fd9ad6b9772f3b17d544d9fb59bfd41603f4
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/references/guidelines.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:1482e2cd12389047c7f1aa6e1c4420967aafc430b25156d9246b1147fedfe071
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/references/output-format.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:6731a634c278988f9b9c0c83defb3dfe8574176b9ad34a74ce9207069db8ce75
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/references/report-generation.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:f2583a688de77f950bc18446913531f603ca528839b35c3c394a77981eafd7bb
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/references/setup-discovery.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:f3fadd68d68b67baa3c3c05d947a30a654223a157e9fd97edbe96aa8e266f9c6
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/scripts/Compute-CrapScores.ps1
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:4bb24fea35e692cdf593781667989d1fb28c7327a76c7460eab4f6bc34813d21
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/scripts/CoverageData.ps1
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:2ec0e439cd68bf3f291d45ca2da246090fb7b93f1e02141ef93fe177d208550f
+- kind: project-relative
+  target: agents
+  value: .agents/skills/coverage-analysis/scripts/Extract-MethodCoverage.ps1
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/coverage-analysis
+  content_hash: sha256:ed9f4e3d2dd4b99fcded11154f7b8600fbb8ba7a7128146a2d280a75eb933e33
+- kind: project-relative
+  target: agents
+  value: .agents/skills/csharp-refactoring
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/csharp-refactoring
+  active_owner: dotnet/skills/plugins/dotnet/skills/csharp-refactoring
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/csharp-refactoring/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/csharp-refactoring
+  active_owner: dotnet/skills/plugins/dotnet/skills/csharp-refactoring
+  content_hash: sha256:4d7ef3b0abc08f44940565ddc336041fbde95b116c1894ba93abd455a332488c
+- kind: project-relative
+  target: agents
+  value: .agents/skills/csharp-refactoring/references/operation-catalog.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/csharp-refactoring
+  active_owner: dotnet/skills/plugins/dotnet/skills/csharp-refactoring
+  content_hash: sha256:94311ac23ea1098c130942084ceb07969f73790d59072c90b87967cbdc3b8dfa
+- kind: project-relative
+  target: agents
+  value: .agents/skills/dotnet-breaking-changes
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  active_owner: dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/dotnet-breaking-changes/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  active_owner: dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  content_hash: sha256:2dccf8ab440b6208557f0391bae7ac30cb5db9fcdd9c966e49541965eccdd2da
+- kind: project-relative
+  target: agents
+  value: .agents/skills/dotnet-breaking-changes/references/internals-visible-to.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  active_owner: dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  content_hash: sha256:ba039289233134c05aa1b5cc86c73dd8cf54e9281a7197b1a77cc493dda75652
+- kind: project-relative
+  target: agents
+  value: .agents/skills/dotnet-breaking-changes/references/multi-targeting.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  active_owner: dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  content_hash: sha256:d5b60d425020ce75d1cc9fc8c3138694016670eff6e0f5c5bc0ece683bb5e3d0
+- kind: project-relative
+  target: agents
+  value: .agents/skills/dotnet-breaking-changes/references/public-api.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  active_owner: dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  content_hash: sha256:38e9ba24036b69b9b19c7c50cf4a14723cd8f0968a8204a6a0a9b808693915a6
+- kind: project-relative
+  target: agents
+  value: .agents/skills/dotnet-breaking-changes/references/source-generation.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  active_owner: dotnet/skills/plugins/dotnet/skills/dotnet-breaking-changes
+  content_hash: sha256:90cb491f2fa04d44a81f2a4f19305f602f4f1a3cb0a9cb27c72622e70944c0f5
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:f3f6993993ff7b33df6ae8950b61ed4ab72bc2c053e099a1eb1d5a1452655ff9
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/aspnet-core-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:5d21ef7d5bf416628b4af58e6e06fb46954c5f37307ea8cfc013c0cf15cddb89
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/containers-interop-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:4f64e899e98fc4e9cc45b6fff6cffdb6fc732a684d0b40e0858e43f1f536c49b
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/core-libraries-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:76744765e0886d8ffa68b7852dbbd25c492eb37cd7c6820f2501bf567a79b517
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/cryptography-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:718e4accfcb5bb7f7ed38ad52b92a12e616c2bc2416b605ae1ced0468cbec022
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/csharp-compiler-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:a6a158726c4b98d89323fe3139368bcc0833404a636282732b0717a5b45ee8fa
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/efcore-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:8864ae3710386eae2d1ef7201ad067904b9f7f022fa2649c4541e8b561438488
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/extensions-hosting-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:6a762de960712fcd83f6bee173ee85db5e098d60d4e2a553c7fcf41322f28a7d
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/sdk-msbuild-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:ffcab567221a4a6439944be69f3e9d131e37b5f4afcfe4af377c7ef679155312
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/serialization-networking-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:8f935a471ea2da9c132763851bff73f9b011facd26255579bc0bf8448975bee5
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-dotnet9-to-dotnet10/references/winforms-wpf-dotnet9to10.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  active_owner: dotnet/skills/plugins/dotnet-upgrade/skills/migrate-dotnet9-to-dotnet10
+  content_hash: sha256:d82418368d9f0967a9d72606ec6270b040b74721f5255a644a43e31b42526658
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-vstest-to-mtp
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp
+  active_owner: dotnet/skills/plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/migrate-vstest-to-mtp/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp
+  active_owner: dotnet/skills/plugins/dotnet-test-migration/skills/migrate-vstest-to-mtp
+  content_hash: sha256:e4984767f47f06b9cdebdc14f001deb7116e0df2113f034c87d13fe30221a40d
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild-modernization
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-msbuild/skills/msbuild-modernization
+  active_owner: dotnet/skills/plugins/dotnet-msbuild/skills/msbuild-modernization
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild-modernization/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-msbuild/skills/msbuild-modernization
+  active_owner: dotnet/skills/plugins/dotnet-msbuild/skills/msbuild-modernization
+  content_hash: sha256:5329062e9a28f072771f5a36b17a36c9c7db894ad32eb20dfe7bd3bb8370b74a
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:21a2d7feed0edbe5e1e2c9be7938f0f77f4b779a8526c0c362c9100ef8a97fe2
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/antipatterns/additional-antipatterns.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:e86a52ded9a846f702def7a92003460ebb1b78a769b1da720b1947abbc524057
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/antipatterns/incremental-build-inputs-outputs.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:361f23ef4cd84da9f8bf875151b2b1df27e0a2ab3354b8b6728d88b94db131ad
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/antipatterns/private-assets.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:76ff2c88d729494b21fe3f12078b10e10ffcbc41857161defeb79487b97d829c
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/binlog-failure-analysis.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:11b3962a232ef18ac184be8a52c86de8b35f05e10a3bfc7d5f5b3396f707e5ca
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/binlog-generation.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:f6fc3dfbcb895b3cf5cc4c98dcacd76c3eaaab9d3b1a6e714a3bd596557df512
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/build-perf-baseline.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:7e45dbf46d1912bde691c2ff2e184d0ce7f1521c30f21658a730cee815ec52fb
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/build-perf-diagnostics.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:c715b1dfa297f898b45e893937e40d96e02f6f44c9c3f508dc4442c6dc7cc2f8
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/copy-to-output-directory.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:01409f41fd8df30189d544d82dd20556690e5b2c0f16993625f1492d7bff09b2
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/eval-performance.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:8a4eeb553ab4e43c9b2b19252fee41bd7a275fca4a8536920e99f9826cb00bdd
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/extension-points.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:d7f6f7068366f893eecaf43a02f6d7a4fe8e2dd4933140f789560d81c58b40a5
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/incremental-build.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:d5a177edfd5010837c799ec15d98930b43d28dd41b5095337a447bdef8236818
+- kind: project-relative
+  target: agents
+  value: .agents/skills/msbuild/references/msbuild-antipatterns.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet/skills/msbuild
+  active_owner: dotnet/skills/plugins/dotnet/skills/msbuild
+  content_hash: sha256:841b9a256840ebfd822401c32ac53efdfb4e3ad5d7790863f8031a8da237924e
+- kind: project-relative
+  target: agents
+  value: .agents/skills/test-value-evidence
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/test-value-evidence
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/test-value-evidence
+  content_hash: null
+- kind: project-relative
+  target: agents
+  value: .agents/skills/test-value-evidence/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - dotnet/skills/plugins/dotnet-test/skills/test-value-evidence
+  active_owner: dotnet/skills/plugins/dotnet-test/skills/test-value-evidence
+  content_hash: sha256:25199cc2c189957da34fd9fa417c582a0033d75cfb1772b91caac7d4a135b634

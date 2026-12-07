@@ -1,21 +1,20 @@
 {
   "schemaVersion": "1.3",
-  "updated": "2026-12-02T05:34:41Z",
-  "turn": 3,
+  "updated": "2026-12-06T22:27:40.5070950\u002B00:00",
+  "turn": 5,
   "mode": "autopilot",
   "subSquads": [
     "product",
-    "azure-migration"
+    "azure-migration",
+    "dotnet-modernization"
   ],
-  "activeSubSquads": [
-    "azure-migration"
-  ],
+  "activeSubSquads": [],
   "openEscalations": [],
   "currentRun": {
     "sessionModel": "auto",
     "modelOverrides": {},
-    "estCostUsd": 79.1771,
-    "estCreditsTotal": 7917.71,
+    "estCostUsd": 120.9231,
+    "estCreditsTotal": 12092.31,
     "costPreflight": {
       "runId": "",
       "roundId": "",
